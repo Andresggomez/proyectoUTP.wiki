@@ -5,7 +5,7 @@ En esta wiki se puede encontrar toda la información sobre el Proyecto de Grado 
 También se encuentra toda la información sobre los cursos de Comunicaciones II y administración de sistemas informáticos
 
 ## Bitácora practicas de empresa
-## Comunicaciones II
+## [Comunicaciones II](https://github.com/Andresggomez/proyectoUTP/wiki/Comunicaciones_II)
 ## Administración de sistemas informáticos 
 
 
