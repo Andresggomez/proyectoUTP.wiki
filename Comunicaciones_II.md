@@ -1,6 +1,10 @@
 # COMUNICACIONES II CURSO DE CCNA V7.02
 
-En esta pagina se dejara constancia sobre los temas que se van viendo en el curso durante el semestre asi como breves resumenes, enlaces y actividades realizadas en clase y laboratorios.
+En esta pagina se dejara constancia sobre los temas que se van viendo en el curso durante el semestre ademas de breves resúmenes, enlaces y actividades realizadas en clase y laboratorios realizados en la escuela de [CISCO](https://www.netacad.com/es).
+
+## Breve descripción
+
+Los ingenieros de sistemas deben tener conocimiento sobre modelos de comunicación y como las aplicaciones y servicios de red operan sobre las tecnologías de comunicación, además de los protocolos que intervienen dentro de este proceso y conocimiento sobre el diseño básico de redes de datos.
 
 ## Capítulos y unidades
 
@@ -32,3 +36,26 @@ En esta pagina se dejara constancia sobre los temas que se van viendo en el curs
 6. **Unidad 6. Creación y seguridad de una red pequeña**
  - Capítulo 16. Fundamentos de seguridad de la red.
  - Capítulo 17. Creación una red pequeña.
+
+## Objetivos
+
+Presentar las arquitecturas, los modelos, los protocolos y los elementos de red que conectan a los usuarios, los dispositivos, las aplicaciones y los datos a través de Internet y las redes informáticas modernas, incluidos el direccionamiento IPv4 e IPv6 y los conceptos fundamentales de Ethernet.
+
+Desarrollar las competencias necesarias para que los estudiantes puedan crear redes de área local (LAN) simples que integren esquemas de direccionamiento IP, seguridad de red básica y configuraciones básicas para routers y switches.
+
+Formar profesionales integrales, con principios éticos, morales y democráticos, comprometidos con el desarrollo sostenible a través del diseño e implementación de redes que operen de manera transparente y segura para los usuarios finales.
+
+Desarrollar en los estudiantes las competencias de trabajo en equipo, autoaprendizaje, razonamiento lógico, pensamiento crítico y habilidades comunicativas necesarias en un contexto global a través de la realización de exposiciones, laboratorios y proyectos mediante equipos de trabajo.
+
+Promover la formación de profesionales con capacidades para resolver problemáticas de organizaciones nacionales o extranjeras y de aprendizaje para la vida por medio de la experiencia práctica en la resolución de retos de habilidades en la implementación de redes.
+
+## Resultados de aprendizaje
+
+ - RAP1. Aplica los conocimientos adquiridos para el diseño de redes de computación básicas a nivel de conmutación y enrutamiento.
+ - RAP2. Identifica requerimientos de conectividad y propone el uso de equipos para la solución.
+ - RAP3. Diseña redes básicas con criterios técnicos, de calidad y legal.
+ - RAP5. Desarrolla de manera responsable, eficiente y con calidad el diseño de sistemas de red de comunicación.
+ - RAP6. Identifica problemas de seguridad básicos en una red.
+ - RAP7. Estructura y gestiona un proyecto de curso que resuelve un requerimiento de comunicación de datos a través de la red básica de una organización en condiciones cercanas a la realidad.
+ - RAP8. Se comunica de manera asertiva en idioma español y en una segunda lengua sobre los procesos de diseño e implementación de redes de datos.
+ - RAP9. Desarrolla habilidades interpersonales para trabajo en equipo y de manera individual para atender requerimientos relacionados con el diseño e implementación de redes de datos básicas.
