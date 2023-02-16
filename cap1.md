@@ -1,6 +1,6 @@
 # Capítulo 1 Las redes en la actualidad.
 
-- [x] 1.0 Introducción #8
+- [x] 1.0 Introducción 
 - [ ] 1.1 Las redes afectan nuestras vidas
 - [ ] 1.2 Componentes de la red
 - [ ] 1.3 Topologías y representaciones de red
@@ -12,7 +12,11 @@
 - [ ] 1.9 El profesional de TI
 - [ ] 1.10 Módulo de Práctica y Prueba
 
+
+***
+
 [Comunicaciones II](https://github.com/Andresggomez/proyectoUTP/wiki/Comunicaciones_II)
+
 [Home](https://github.com/Andresggomez/proyectoUTP/wiki)
 
 
