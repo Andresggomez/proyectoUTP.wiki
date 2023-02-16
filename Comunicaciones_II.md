@@ -9,8 +9,8 @@ Los ingenieros de sistemas deben tener conocimiento sobre modelos de comunicaci�
 ## Capítulos y unidades
 
 1. **Unidad 1. Conectividad de red y comunicaciones**
- - Capítulo 1 Las redes en la actualidad.
- - Capítulo 2. Configuración básica de switches y terminales.
+ - [Capítulo 1 Las redes en la actualidad.](https://github.com/Andresggomez/proyectoUTP/wiki/cap1)
+ - [Capítulo 2. Configuración básica de switches y terminales.](https://github.com/Andresggomez/proyectoUTP/wiki/cap2)
  - Capítulo 3. Protocolos y modelos.
 
 2. **Unidad 2. Conceptos de Ethernet**
