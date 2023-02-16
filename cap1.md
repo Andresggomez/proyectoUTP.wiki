@@ -1,6 +1,6 @@
 # Capítulo 1 Las redes en la actualidad.
 
-- [x] 1.0 Introducción 
+- [x] [1.0 Introducción](https://github.com/Andresggomez/proyectoUTP/wiki/1.0Introduccion)
 - [ ] 1.1 Las redes afectan nuestras vidas
 - [ ] 1.2 Componentes de la red
 - [ ] 1.3 Topologías y representaciones de red
