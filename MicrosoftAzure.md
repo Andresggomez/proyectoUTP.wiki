@@ -1,6 +1,13 @@
 # Microsoft Azure Curso AZ-900T00: Aspectos básicos de Microsoft Azure
 ***
+Este curso proporciona conocimientos básicos sobre los conceptos de la nube, los principales servicios de Azure y las características y herramientas de gobernanza y administración de Azure.
 
+Perfil del público
+Este curso es adecuado para el personal de TI que recién comienza a trabajar con Azure. Este curso utiliza principalmente Azure Portal y la interfaz de la línea de comandos para crear recursos. Este curso combina conferencias, demostraciones y laboratorios prácticos. 
+
+Este curso también ayudará a preparar a alguien para el examen AZ-900.
+
+***
 ## Curso Introducción a los aspectos básicos de Microsoft Azure
 
 1. [Descripción de la informática en la nube](https://github.com/Andresggomez/proyectoUTP/wiki/aspectos_basicos_microsoft_azure)
