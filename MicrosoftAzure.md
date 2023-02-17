@@ -1,9 +1,9 @@
-# Microsoft Azure
+# Microsoft Azure Curso AZ-900T00: Aspectos básicos de Microsoft Azure
 ***
 
-## Cursos
+## Curso Introducción a los aspectos básicos de Microsoft Azure
 
-1. [Introducción a los aspectos básicos de Microsoft Azure](https://github.com/Andresggomez/proyectoUTP/wiki/aspectos_b%C3%A1sicos_microsoft_azure)
+1. [Descripción de la informática en la nube](https://github.com/Andresggomez/proyectoUTP/wiki/aspectos_b%C3%A1sicos_microsoft_azure)
 
 ***
 
