@@ -7,7 +7,7 @@
 
 2. [Describir los componentes arquitectónicos principales de Azure](https://github.com/Andresggomez/proyectoUTP/wiki/componentes_arquitectonicos_principales_de_azure)
 
-3. [Descripción de las ventajas de usar servicios en la nube]
+3. [Descripción de las ventajas de usar servicios en la nube](https://github.com/Andresggomez/proyectoUTP/wiki/ventajas_de_servicios_en_la_nube)
 
 ***
 
