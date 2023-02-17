@@ -3,7 +3,7 @@
 
 ## Cursos
 
-- 1. Introducción a los aspectos básicos de Microsoft Azure
+1. Introducción a los aspectos básicos de Microsoft Azure
 
 ***
 
