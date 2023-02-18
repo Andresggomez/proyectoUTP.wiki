@@ -22,6 +22,8 @@ Este curso también ayudará a preparar a alguien para el examen AZ-900.
 
 6. [Descripción de las características y herramientas de Azure para la gobernanza y el cumplimiento](https://github.com/Andresggomez/proyectoUTP/wiki/herramientas_azure_para_gobernanza_cumplimiento)
 
+7. [Descripción de las herramientas de supervisión de Azure](https://github.com/Andresggomez/proyectoUTP/wiki/herramientas_supervisi%C3%B3n_azure)
+
 ***
 
 [Home](https://github.com/Andresggomez/proyectoUTP/wiki)
