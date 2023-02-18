@@ -24,6 +24,8 @@ Este curso también ayudará a preparar a alguien para el examen AZ-900.
 
 7. [Descripción de las herramientas de supervisión de Azure](https://github.com/Andresggomez/proyectoUTP/wiki/herramientas_supervisi%C3%B3n_azure)
 
+8. [Descripción de los tipos de servicio en la nube](https://github.com/Andresggomez/proyectoUTP/wiki/tipos_de_servicio_en_la_nube)
+
 ***
 
 [Home](https://github.com/Andresggomez/proyectoUTP/wiki)
