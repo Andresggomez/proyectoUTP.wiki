@@ -18,6 +18,8 @@ Este curso también ayudará a preparar a alguien para el examen AZ-900.
 
 4. [Descripción de la identidad, el acceso y la seguridad de Azure](https://github.com/Andresggomez/proyectoUTP/wiki/identidad_acceso_seguridad_Azure)
 
+5. [Descripción de las características y herramientas para administrar e implementar recursos de Azure](https://github.com/Andresggomez/proyectoUTP/wiki/administrar_implementar_recursos_azure)
+
 ***
 
 [Home](https://github.com/Andresggomez/proyectoUTP/wiki)
