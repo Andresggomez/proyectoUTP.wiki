@@ -20,6 +20,8 @@ Este curso también ayudará a preparar a alguien para el examen AZ-900.
 
 5. [Descripción de las características y herramientas para administrar e implementar recursos de Azure](https://github.com/Andresggomez/proyectoUTP/wiki/administrar_implementar_recursos_azure)
 
+6. [Descripción de las características y herramientas de Azure para la gobernanza y el cumplimiento](https://github.com/Andresggomez/proyectoUTP/wiki/herramientas_azure_para_gobernanza_cumplimiento)
+
 ***
 
 [Home](https://github.com/Andresggomez/proyectoUTP/wiki)
