@@ -16,6 +16,8 @@ Este curso también ayudará a preparar a alguien para el examen AZ-900.
 
 3. [Descripción de las ventajas de usar servicios en la nube](https://github.com/Andresggomez/proyectoUTP/wiki/ventajas_de_servicios_en_la_nube)
 
+4. [Descripción de la identidad, el acceso y la seguridad de Azure](https://github.com/Andresggomez/proyectoUTP/wiki/identidad_acceso_seguridad_Azure)
+
 ***
 
 [Home](https://github.com/Andresggomez/proyectoUTP/wiki)
