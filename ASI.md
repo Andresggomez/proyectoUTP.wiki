@@ -10,13 +10,13 @@ El propósito que tiene es el estudio de los procedimientos administrativos en e
 
 # Contenido
 
- - [Unidad](https://github.com/Andresggomez/proyectoUTP/wiki/ASI_unidad1) 1:(12h) Definiciones en ambientes empresariales en lo referente al entorno informático. Definición de un administrador, administrador vs Líder, estilos de liderazgo, obligaciones y responsabilidades, niveles y habilidades de un administrador, disciplina de trabajo, su organización, actuación y comunicación.
+ - [Unidad 1](https://github.com/Andresggomez/proyectoUTP/wiki/ASI_unidad1):(12h) Definiciones en ambientes empresariales en lo referente al entorno informático. Definición de un administrador, administrador vs Líder, estilos de liderazgo, obligaciones y responsabilidades, niveles y habilidades de un administrador, disciplina de trabajo, su organización, actuación y comunicación.
 
- - [Unidad](https://github.com/Andresggomez/proyectoUTP/wiki/ASI_unidad2) 2:(12h) Elementos que intervienen en el entorno informático, Organización en centros TIC. Acondicionamiento en centros de servicios. Organigramas funcionales, perfiles y cargos.
+ - [Unidad 2](https://github.com/Andresggomez/proyectoUTP/wiki/ASI_unidad2):(12h) Elementos que intervienen en el entorno informático, Organización en centros TIC. Acondicionamiento en centros de servicios. Organigramas funcionales, perfiles y cargos.
 
- - [Unidad](https://github.com/Andresggomez/proyectoUTP/wiki/ASI_unidad3) 3:(24h) Labores administrativas en implementación de servicios, para recurso tecnológico, plataformas, software, para el recurso humano, para la organización, para los procesos críticos, para la seguridad. 
+ - [Unidad 3](https://github.com/Andresggomez/proyectoUTP/wiki/ASI_unidad3):(24h) Labores administrativas en implementación de servicios, para recurso tecnológico, plataformas, software, para el recurso humano, para la organización, para los procesos críticos, para la seguridad. 
 
- - [Unidad](https://github.com/Andresggomez/proyectoUTP/wiki/ASI_unidad4) 4:(8h) Política empresarial asociada al diseño de una estrategia de servicio según ITIL.
+ - [Unidad 4](https://github.com/Andresggomez/proyectoUTP/wiki/ASI_unidad4):(8h) Política empresarial asociada al diseño de una estrategia de servicio según ITIL.
 
 ## Objetivos
 ***
