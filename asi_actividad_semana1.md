@@ -20,13 +20,14 @@ PREPARE UN ARCHIVO WORD Y ENVÍE AQUI:
  - Nombre completo: JUAN DE JESUS VELOZA MORA
  - correo institucional: veloza@utp.edu.co 
  - Jobis, certificaciones y pasión extra laboral de su profesor:
-  - Ingeniero Electrico - Universidad Tecnológica de Pereira (1985) 
-  - Especialista en Diseño de Sistemas de Auditoría 
-  - Universidad Nacional de Colombia (1996) 
-  -  MSc Instrumentación Física.  Universidad Tecnológica de Pereira (2010)
-  - Ingeniero especializado en Comunicaciones Texins. S. A
-  - Ingeniero Jefe de Sistemas Alcaldia de Pereira 
- **Certificaciones** 
+   - Ingeniero Electrico - Universidad Tecnológica de Pereira (1985) 
+   - Especialista en Diseño de Sistemas de Auditoría 
+   - Universidad Nacional de Colombia (1996) 
+   -  MSc Instrumentación Física.  Universidad Tecnológica de Pereira (2010)
+   - Ingeniero especializado en Comunicaciones Texins. S. A
+   - Ingeniero Jefe de Sistemas Alcaldia de Pereira
+
+**Certificaciones** 
  - SCO-OPEN SERVER 
  - NOVELL NETWARE 
  – 3COM 
@@ -34,26 +35,26 @@ PREPARE UN ARCHIVO WORD Y ENVÍE AQUI:
  - ORACLE. 
 
 ### Como se evaluara este curso :
- **EVALUACION**
+**EVALUACION**
  - PRIMER PARCIAL 30% SEM 6
-  - EXAMEN ESCRITO y TRABAJO DE CLASE  50%, EXAMEN PLATAFORMA 50%
-  - CONTENIDO: TEMAS SEMANAS 1-5
-  - FECHA: SEMANA 6
+   - EXAMEN ESCRITO y TRABAJO DE CLASE  50%, EXAMEN PLATAFORMA 50%
+   - CONTENIDO: TEMAS SEMANAS 1-5
+   - FECHA: SEMANA 6
 
  - SEGUNDO PARCIAL 25% SEM 12
-  - EXAMEN ESCRITO y TRABAJO DE CLASE  50%, EXAMEN PLATAFORMA 50%  
-  - CONTENIDO: TEMAS SEMANAS 7-11  
-  - FECHA: SEMANA 12  
+   - EXAMEN ESCRITO y TRABAJO DE CLASE  50%, EXAMEN PLATAFORMA 50%  
+   - CONTENIDO: TEMAS SEMANAS 7-11  
+   - FECHA: SEMANA 12  
 
  - TERCER PARCIAL 15% SEM 16
-  - REGISTRO DE ASISTENCIA A CLASE SEMANAS 1-16 50%
-  - ACTIVIDADES SEMANAS 13-15 y REALIZACION OVU SOBRE ESTOS TEMAS 50%
-  - FECHA SEMANA 16.
+   - REGISTRO DE ASISTENCIA A CLASE SEMANAS 1-16 50%
+   - ACTIVIDADES SEMANAS 13-15 y REALIZACION OVU SOBRE ESTOS TEMAS 50%
+   - FECHA SEMANA 16.
 
  - EXAMEN FINAL 30% SEM 16-18
-  - EXAMEN ESCRITO 50% y EXAMEN PLATAFORMA 50%
-  - CONTENIDO: TODOS LOS TEMAS.
-  - FECHA: SEMANA 16-18
+   - EXAMEN ESCRITO 50% y EXAMEN PLATAFORMA 50%
+   - CONTENIDO: TODOS LOS TEMAS.
+   - FECHA: SEMANA 16-18
 
 ### Los temas a evaluar para cada parcial y el final:
 
@@ -142,7 +143,7 @@ Mientras que el administrador se enfoca en el control y la eficiencia, el líder
 En resumen, el administrador y el líder tienen diferentes enfoques y responsabilidades, pero ambos son importantes para el éxito de una organización. Un buen administrador puede asegurarse de que la organización funcione eficientemente, mientras que un buen líder puede inspirar y motivar al equipo a alcanzar metas aún mayores. En última instancia, el éxito de una organización depende de la capacidad de sus líderes y administradores para trabajar juntos de manera efectiva.
 
 
-6. Explique que tiene que ver la siguiente frase con este curso: En clase desarrollaremos este tema.
+### 6. Explique que tiene que ver la siguiente frase con este curso: En clase desarrollaremos este tema.
 
 "La soledad del poder es la perdida del contacto con la realidad, por la incertidumbre de la información.
 
