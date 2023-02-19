@@ -6,6 +6,6 @@ También se encuentra toda la información sobre los cursos de Comunicaciones II
 
 ## [Bitácora practicas de empresa](https://github.com/Andresggomez/proyectoUTP/wiki/apostar)
 ## [Comunicaciones II](https://github.com/Andresggomez/proyectoUTP/wiki/Comunicaciones_II)
-## [Administración de sistemas informáticos](https://github.com/Andresggomez/proyectoUTP/wiki/ASI)
+## [Administración de Sistemas de Información.](https://github.com/Andresggomez/proyectoUTP/wiki/ASI)
 
 
