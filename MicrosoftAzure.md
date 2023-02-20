@@ -30,6 +30,8 @@ Este curso también ayudará a preparar a alguien para el examen AZ-900.
 
 10. [Descripción de los servicios de almacenamiento de Azure](https://github.com/Andresggomez/proyectoUTP/wiki/servicios_almacenamiento_azure)
 
+11. [Descripción de la administración de costos en Azure](https://github.com/Andresggomez/proyectoUTP/wiki/administracion_costos_azure)
+
 ***
 
 [Home](https://github.com/Andresggomez/proyectoUTP/wiki)
