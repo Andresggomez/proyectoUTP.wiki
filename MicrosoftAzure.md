@@ -28,6 +28,8 @@ Este curso también ayudará a preparar a alguien para el examen AZ-900.
 
 9. [Descripción de la arquitectura y los servicios de Azure](https://github.com/Andresggomez/proyectoUTP/wiki/arquitectura_y_servicios_de_azure)
 
+10. [Descripción de los servicios de almacenamiento de Azure](https://github.com/Andresggomez/proyectoUTP/wiki/servicios_almacenamiento_azure)
+
 ***
 
 [Home](https://github.com/Andresggomez/proyectoUTP/wiki)
