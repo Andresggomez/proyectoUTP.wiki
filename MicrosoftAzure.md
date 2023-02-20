@@ -2,9 +2,11 @@
 ***
 Obtenga información sobre los conceptos básicos de Azure que necesitará conocer como administrador de Azure. Estas son las rutas de aprendizaje de la serie AZ-104 de Administrador de Azure:
 
-## Modulos del curso 
+## Modulos del curso AZ-104: Requisitos previos
 
 1. [Configuración de los recursos de Azure con herramientas](https://github.com/Andresggomez/proyectoUTP/wiki/configuraci%C3%B3n_-recursos_azure)
+2. [Uso de Azure Resource Manager](https://github.com/Andresggomez/proyectoUTP/wiki/azure_resource_manager)
+
 
 
 ***
