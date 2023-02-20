@@ -56,4 +56,14 @@ Las alertas de costos son una función clave de Cost Management, que le permite 
 
 Las alertas de presupuesto, de crédito y de cuota de gasto de departamento son los tres tipos de alertas que se pueden generar. Además, puede establecer presupuestos basados en una suscripción, un grupo de recursos, un tipo de servicio u otros criterios, y automatizar la suspensión o modificación de recursos una vez que se haya alcanzado una condición del desencadenador.
 
+***
+
+## Unidad 7
+
+Las etiquetas de recursos son una forma de organizar los recursos en la nube. Proporcionan información adicional o metadatos sobre los recursos que son útiles para la administración de recursos, la optimización y administración de costos, la administración de operaciones, la seguridad, la gobernanza y el cumplimiento normativo, y la automatización y optimización de cargas de trabajo. 
+
+Las etiquetas se pueden administrar mediante varias herramientas, como Windows PowerShell, la CLI de Azure, plantillas de Azure Resource Manager, la API REST o Azure Portal. Además, Azure Policy se puede utilizar para aplicar reglas de etiquetado y convenciones. Las etiquetas no se heredan, lo que permite crear esquemas de etiquetado personalizados que cambien según el nivel de organización de los recursos.
+
+
+
 
