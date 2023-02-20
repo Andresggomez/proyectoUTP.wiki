@@ -26,6 +26,8 @@ Este curso también ayudará a preparar a alguien para el examen AZ-900.
 
 8. [Descripción de los tipos de servicio en la nube](https://github.com/Andresggomez/proyectoUTP/wiki/tipos_de_servicio_en_la_nube)
 
+9. [Descripción de la arquitectura y los servicios de Azure](https://github.com/Andresggomez/proyectoUTP/wiki/arquitectura_y_servicios_de_azure)
+
 ***
 
 [Home](https://github.com/Andresggomez/proyectoUTP/wiki)
