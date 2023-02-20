@@ -1,3 +1,13 @@
+# Microsoft Azure [Curso AZ-104: Requisitos previos para administradores de Azure](https://learn.microsoft.com/es-es/training/paths/az-104-administrator-prerequisites/)
+***
+Obtenga información sobre los conceptos básicos de Azure que necesitará conocer como administrador de Azure. Estas son las rutas de aprendizaje de la serie AZ-104 de Administrador de Azure:
+
+## Modulos del curso 
+
+1. [Configuración de los recursos de Azure con herramientas](https://github.com/Andresggomez/proyectoUTP/wiki/configuraci%C3%B3n_-recursos_azure)
+
+
+***
 # Microsoft Azure [Curso AZ-900T00: Aspectos básicos de Microsoft Azure](https://learn.microsoft.com/es-es/training/courses/az-900t00)
 ***
 Este curso proporciona conocimientos básicos sobre los conceptos de la nube, los principales servicios de Azure y las características y herramientas de gobernanza y administración de Azure.
