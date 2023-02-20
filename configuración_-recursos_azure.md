@@ -2,8 +2,7 @@
 
 ## Introducción
 
-**Escenario
-** : Los administradores de Azure usan herramientas para interactuar con el entorno en la nube y completar tareas como las siguientes:
+**Escenario** : Los administradores de Azure usan herramientas para interactuar con el entorno en la nube y completar tareas como las siguientes:
 
  - Implementar decenas o cientos de recursos a la vez.
  - Configuración de servicios individuales mediante scripts.
