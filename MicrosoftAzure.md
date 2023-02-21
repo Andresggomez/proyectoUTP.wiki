@@ -7,6 +7,7 @@ Obtenga información sobre los conceptos básicos de Azure que necesitará conoc
 1. [Configuración de los recursos de Azure con herramientas](https://github.com/Andresggomez/proyectoUTP/wiki/configuraci%C3%B3n_-recursos_azure)
 2. [Uso de Azure Resource Manager](https://github.com/Andresggomez/proyectoUTP/wiki/azure_resource_manager)
 3. [Configuración de recursos con plantillas de Resource Manager](https://github.com/Andresggomez/proyectoUTP/wiki/configuracion_recursos_plantillas_arm)
+4. [Control de los servicios de Azure con la CLI](https://github.com/Andresggomez/proyectoUTP/wiki/Control_servicios_azure_cli)
 
 
 
