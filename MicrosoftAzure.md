@@ -24,7 +24,7 @@ Obtenga información sobre los conceptos básicos de Azure que necesitará conoc
 3. [Configuración de recursos con plantillas de Resource Manager](https://github.com/Andresggomez/proyectoUTP/wiki/configuracion_recursos_plantillas_arm)
 4. [Control de los servicios de Azure con la CLI](https://github.com/Andresggomez/proyectoUTP/wiki/Control_servicios_azure_cli)
 5. [Implementación de la infraestructura de Azure mediante plantillas de ARM de JSON](https://github.com/Andresggomez/proyectoUTP/wiki/azure_mediante_plantillas_json)
-6. [Automatización de tareas de Azure mediante scripts con PowerShell]()
+6. [Automatización de tareas de Azure mediante scripts con PowerShell](https://github.com/Andresggomez/proyectoUTP/wiki/automatizacion_tareas_azure_scripts_powershell)
 
 ***
 # Microsoft Azure [Curso AZ-900T00: Aspectos básicos de Microsoft Azure](https://learn.microsoft.com/es-es/training/courses/az-900t00)
