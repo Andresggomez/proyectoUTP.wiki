@@ -43,3 +43,21 @@ Debe instalar la CLI de Azure para poder usarla para administrar los recursos de
 
 ## Unidad 3
 
+### Windows Aquí instalará la CLI de Azure en Windows con el instalador MSI.
+
+- Vaya a este [link](https://aka.ms/installazurecliwindows) y, en el cuadro de diálogo de seguridad del explorador, seleccioneEjecutar o Abrir archivo.
+- En el instalador, acepte los términos de licencia y después seleccione Instalar.
+- En el cuadro de diálogo Control de cuentas de usuario, seleccione Sí.
+
+***
+
+## Unidad 4
+### Trabajo con la CLI de Azure
+
+La CLI de Azure permite administrar casi todos los recursos de Azure, como grupos de recursos, almacenamiento, máquinas virtuales, Azure Active Directory, contenedores y aprendizaje automático. Los comandos de la CLI se estructuran en grupos y subgrupos, y se puede encontrar comandos específicos utilizando "az find". 
+
+Para crear un recurso de Azure, se necesitan tres pasos: conectarse a la suscripción de Azure, crear el recurso y verificar que se ha creado correctamente. Para crear un grupo de recursos, se usa el comando "group create", y para verificar si se creó correctamente, se puede utilizar el subcomando "list".
+
+***
+
+
