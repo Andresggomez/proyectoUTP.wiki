@@ -1,13 +1,15 @@
 # Curso AZ-104T00: [Microsoft Azure Administrador](https://learn.microsoft.com/es-es/training/courses/az-104t00)
-En esa seccion se encuntran separados por categorias todos los modulos que hacen parte de este curso se AZ-104T00.
+En esa sección se encuentran separados por categorías todos los módulos que hacen parte de este curso se AZ-104T00.
 ### Perfil del público
 En este curso se enseña a los profesionales de TI cómo administrar sus suscripciones de Azure, proteger identidades, administrar la infraestructura, configurar redes virtuales, conectar Azure y sitios locales, administrar el tráfico de red, implementar soluciones de almacenamiento, crear y escalar máquinas virtuales, implementar aplicaciones web y contenedores, haga copias de seguridad y comparta datos, y monitoree su solución.
 
 ***
-## Microsoft Azure [Curso AZ-104: ]() Módulos.
+## Microsoft Azure [Curso AZ-104: Administración de identidades y gobernanza en Azure ](https://learn.microsoft.com/es-es/training/paths/az-104-manage-identities-governance/) Módulos.
+
+Descubra cómo administrar objetos de Azure Active Directory y obtenga más información sobre el control de acceso basado en roles (RBAC), las suscripciones y la gobernanza en Azure.
 
 ***
-1. []()
+1. [Configurar Azure Active Directory]()
 2. []()
 3. []()
 4. []()
@@ -17,7 +19,7 @@ En este curso se enseña a los profesionales de TI cómo administrar sus suscrip
 
 ## Microsoft Azure [Curso AZ-104: Requisitos previos para administradores de Azure](https://learn.microsoft.com/es-es/training/paths/az-104-administrator-prerequisites/) Módulos.
 
-Obtenga información sobre los conceptos básicos de Azure que necesitará conocer como administrador de Azure. Estas son las rutas de aprendizaje de la serie AZ-104 de Administrador de Azure:
+Obtenga información sobre los conceptos básicos de Azure que necesitará conocer como administrador de Azure
 ***
 1. [Configuración de los recursos de Azure con herramientas](https://github.com/Andresggomez/proyectoUTP/wiki/configuraci%C3%B3n_-recursos_azure)
 2. [Uso de Azure Resource Manager](https://github.com/Andresggomez/proyectoUTP/wiki/azure_resource_manager)
@@ -25,18 +27,16 @@ Obtenga información sobre los conceptos básicos de Azure que necesitará conoc
 4. [Control de los servicios de Azure con la CLI](https://github.com/Andresggomez/proyectoUTP/wiki/Control_servicios_azure_cli)
 5. [Implementación de la infraestructura de Azure mediante plantillas de ARM de JSON](https://github.com/Andresggomez/proyectoUTP/wiki/azure_mediante_plantillas_json)
 6. [Automatización de tareas de Azure mediante scripts con PowerShell](https://github.com/Andresggomez/proyectoUTP/wiki/automatizacion_tareas_azure_scripts_powershell)
-
 ***
+
 # Microsoft Azure [Curso AZ-900T00: Aspectos básicos de Microsoft Azure](https://learn.microsoft.com/es-es/training/courses/az-900t00)
 ***
 Este curso proporciona conocimientos básicos sobre los conceptos de la nube, los principales servicios de Azure y las características y herramientas de gobernanza y administración de Azure, es requisito aprender lo básico sobre Azure para continuar la formación de los diferentes cursos y módulos.
 
-Perfil del público
+### Perfil del público
 Este curso es adecuado para el personal de TI que recién comienza a trabajar con Azure. Este curso utiliza principalmente Azure Portal y la interfaz de la línea de comandos para crear recursos. Este curso combina conferencias, demostraciones y laboratorios prácticos. 
-
-Este curso también ayudará a preparar a alguien para el examen AZ-900.
-
 ***
+
 ## Curso Introducción a los aspectos básicos de Microsoft Azure
 
 1. [Descripción de la informática en la nube](https://github.com/Andresggomez/proyectoUTP/wiki/aspectos_basicos_microsoft_azure)
@@ -50,7 +50,6 @@ Este curso también ayudará a preparar a alguien para el examen AZ-900.
 9. [Descripción de la arquitectura y los servicios de Azure](https://github.com/Andresggomez/proyectoUTP/wiki/arquitectura_y_servicios_de_azure)
 10. [Descripción de los servicios de almacenamiento de Azure](https://github.com/Andresggomez/proyectoUTP/wiki/servicios_almacenamiento_azure)
 11. [Descripción de la administración de costos en Azure](https://github.com/Andresggomez/proyectoUTP/wiki/administracion_costos_azure)
-
 ***
 
 [Home](https://github.com/Andresggomez/proyectoUTP/wiki)
