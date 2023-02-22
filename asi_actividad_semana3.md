@@ -103,7 +103,7 @@ Gestión de Proveedores y Relaciones con los Clientes
 *** 
 
 
-6) Observe el siguiente [enlace](https://docs.google.com/document/d/0B7n8RzXasByxVkxqcjdWM0tzY0E/edit?usp=sharing&ouid=111449733795462581040&resourcekey=0-Vc0np59GNxfjlKwfnzz_zA&rtpof=true&sd=true) y explique sobre la recomendación dada:
+# 6. Observe el siguiente [enlace](https://docs.google.com/document/d/0B7n8RzXasByxVkxqcjdWM0tzY0E/edit?usp=sharing&ouid=111449733795462581040&resourcekey=0-Vc0np59GNxfjlKwfnzz_zA&rtpof=true&sd=true) y explique sobre la recomendación dada:
 
 La recomendación dada en "Gotas sobre cómo llegar a ser gerente" es enfatizar en la responsabilidad individual de cada trabajador para desarrollar su propia carrera profesional. El autor, Jeffrey J. Fox, señala que no se debe esperar que el departamento de personal o recursos humanos planee la carrera de uno. En lugar de eso, es importante que cada individuo tenga una visión clara de lo que quiere lograr y trabaje en adquirir las habilidades y conocimientos necesarios para alcanzar sus objetivos profesionales.
 
