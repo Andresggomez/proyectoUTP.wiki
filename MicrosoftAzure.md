@@ -9,7 +9,7 @@ En este curso se enseña a los profesionales de TI cómo administrar sus suscrip
 Descubra cómo administrar objetos de Azure Active Directory y obtenga más información sobre el control de acceso basado en roles (RBAC), las suscripciones y la gobernanza en Azure.
 
 ***
-1. [Configurar Azure Active Directory]()
+1. [Configurar Azure Active Directory](https://github.com/Andresggomez/proyectoUTP/wiki/configurar_azure_ad)
 2. []()
 3. []()
 4. []()
