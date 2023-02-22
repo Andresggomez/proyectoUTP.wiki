@@ -25,12 +25,12 @@ La implementación de **Azure Active Directory (Azure AD)** protege los recursos
 - Aplicaciones en la nube desarrolladas para la organización.
 
 ### Características destacadas de Azure AD.
-**Azure AD** ofrece acceso mediante inicio de sesión único (SSO) seguro a las aplicaciones web en la nube y en las aplicaciones locales.
-**Compatibilidad con dispositivos omnipresente** para una experiencia común en todos los dispositivos. 
-**Acceso remoto seguro** para aplicaciones web locales.
-**Extensibilidad a la nube** para administrar un conjunto coherente de usuarios, grupos, contraseñas y dispositivos en todos los entornos.
-**Protección de datos confidenciales** para supervisar la actividad de inicio de sesión sospechosa y posibles vulnerabilidades.
-**Soporte mediante autoservicio** para delegar tareas a los empleados y mejorar la seguridad.
+- **Azure AD** ofrece acceso mediante inicio de sesión único (SSO) seguro a las aplicaciones web en la nube y en las aplicaciones locales.
+- **Compatibilidad con dispositivos omnipresente** para una experiencia común en todos los dispositivos. 
+- **Acceso remoto seguro** para aplicaciones web locales.
+- **Extensibilidad a la nube** para administrar un conjunto coherente de usuarios, grupos, contraseñas y dispositivos en todos los entornos.
+- **Protección de datos confidenciales** para supervisar la actividad de inicio de sesión sospechosa y posibles vulnerabilidades.
+- **Soporte mediante autoservicio** para delegar tareas a los empleados y mejorar la seguridad.
 
 El uso de las características de Azure AD requiere considerar ciertos aspectos para aprovechar al máximo sus ventajas en los escenarios corporativos. Es importante habilitar el inicio de sesión único (SSO) para que los usuarios puedan conectarse a la nube y a las aplicaciones locales con el mismo conjunto de credenciales. Además, es recomendable diseñar una experiencia de usuario coherente y compatible con todos los dispositivos y puntos de acceso de directorio.
 
