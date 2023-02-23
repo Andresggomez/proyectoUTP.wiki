@@ -62,8 +62,10 @@ Las propiedades Actions y NotActions se pueden adaptar para conceder y denegar l
 
 
 
-| Rol integrado |  Acción  * | NotActions *|
+| Rol integrado |  Acción | NotActions |
 | --------- | --------- | --------- |
-| Propietario (se permiten todas las acciones) |  "*" | |
-| Colaborador (se permiten todas las acciones, excepto escribir o eliminar asignaciones de roles) |  "*" | Microsoft.Authorization/*/Delete, ‎Microsoft.Authorization/*/Write, Microsoft.Authorization/elevateAccess/Action‎|
+| Propietario (se permiten todas las acciones) |  * | |
+| Colaborador (se permiten todas las acciones, excepto escribir o eliminar asignaciones de roles) |  * | Microsoft.Authorization/*/Delete,
+‎Microsoft.Authorization/*/Write, 
+Microsoft.Authorization/elevateAccess/Action‎|
 | Lector (se permiten todas las acciones de lectura) |  */read | |
