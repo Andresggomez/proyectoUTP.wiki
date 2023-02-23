@@ -13,8 +13,9 @@ Descubra cómo administrar objetos de Azure Active Directory y obtenga más info
 2. [Configuración de cuentas de usuario y de grupo](https://github.com/Andresggomez/proyectoUTP/wiki/configuraci%C3%B3n_cuentas_usuario_y_grupo)
 3. [Creación de usuarios y grupos de Azure en Azure Active Directory](https://github.com/Andresggomez/proyectoUTP/wiki/creacion_usuarios_grupos_azure_ad)
 4. [Protección de los recursos de Azure con el control de acceso basado en roles de Azure (Azure RBAC)](https://github.com/Andresggomez/proyectoUTP/wiki/control_acceso_basado_en_roles_azure)
-5. []()
-
+5. [Configuración del control de acceso basado en rol](https://github.com/Andresggomez/proyectoUTP/wiki/configuraci%C3%B3n_control_de_acceso_basado_en_rol)
+6. []()
+7. []()
 ***
 
 ## Microsoft Azure [Curso AZ-104: Requisitos previos para administradores de Azure](https://learn.microsoft.com/es-es/training/paths/az-104-administrator-prerequisites/) Módulos.
