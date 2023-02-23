@@ -54,3 +54,21 @@ Los administradores pueden descargar plantillas CSV para completar con los datos
 ## Unidad 5
 ### Creación de cuentas de grupo
 
+Azure Active Directory permite crear dos tipos de cuentas de grupo: grupos de seguridad y grupos de Microsoft 365. Los grupos de seguridad se utilizan para administrar el acceso a los recursos compartidos de un grupo de usuarios y se pueden crear para una directiva de seguridad específica. Por otro lado, los grupos de Microsoft 365 se utilizan para la colaboración y los miembros tienen acceso a recursos compartidos como buzones, calendarios y archivos.
+
+Cuando se agregan miembros a un grupo, se pueden asignar derechos de acceso de diferentes maneras. Los derechos de acceso asignado permiten agregar usuarios específicos con permisos únicos, mientras que el usuario dinámico utiliza reglas de pertenencia dinámicas para agregar y quitar miembros automáticamente. Por último, el dispositivo dinámico (solo para grupos de seguridad) utiliza reglas de grupos dinámicos para agregar y quitar automáticamente dispositivos en grupos de seguridad.
+
+Es importante tener en cuenta que solo un administrador de Azure AD puede implementar grupos de seguridad, mientras que tanto los usuarios normales como los administradores pueden usar grupos de Microsoft 365. Además, al agregar miembros a un grupo, se debe considerar qué grupos son necesarios para el funcionamiento de la organización y qué derechos de acceso se deben aplicar a los miembros del grupo.
+
+
+## Unidad 6
+### Crear unidades administrativas
+
+Al diseñar una estrategia para la administración de identidades y la gobernanza en Azure, puede ser útil planificar la administración completa de la infraestructura de Azure Active Directory mediante la creación de unidades administrativas. 
+
+Estas unidades pueden ayudar a restringir el ámbito administrativo y a dividir roles y responsabilidades en organizaciones con múltiples divisiones independientes. Al trabajar con unidades administrativas, es importante considerar herramientas de administración, requisitos de rol en Azure Portal y el ámbito de las unidades administrativas. 
+
+Los miembros y administradores de una unidad administrativa pueden ejercer sus permisos de usuario predeterminados para examinar otros usuarios, grupos o recursos fuera de su unidad administrativa.
+
+
+
