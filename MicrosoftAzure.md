@@ -11,7 +11,7 @@ Descubra cómo administrar objetos de Azure Active Directory y obtenga más info
 ***
 1. [Configurar Azure Active Directory](https://github.com/Andresggomez/proyectoUTP/wiki/configurar_azure_ad)
 2. [Configuración de cuentas de usuario y de grupo](https://github.com/Andresggomez/proyectoUTP/wiki/configuraci%C3%B3n_cuentas_usuario_y_grupo)
-3. []()
+3. [Creación de usuarios y grupos de Azure en Azure Active Directory](https://github.com/Andresggomez/proyectoUTP/wiki/creacion_usuarios_grupos_azure_ad)
 4. []()
 5. []()
 
