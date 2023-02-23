@@ -1,4 +1,4 @@
-# Capítulo 1 Las redes en la actualidad.
+# Capítulo 1 Las redes en la actualidad. CURSO CCNA V7.02
 
 - [x] [1.0 Introducción](https://github.com/Andresggomez/proyectoUTP/wiki/1.0Introduccion)
 - [x] [1.1 Las redes afectan nuestras vidas](https://github.com/Andresggomez/proyectoUTP/wiki/1.1)
@@ -11,6 +11,13 @@
 - [ ] [1.8 Seguridad de la red](https://github.com/Andresggomez/proyectoUTP/wiki/1.8)
 - [ ] [1.9 El profesional de TI](https://github.com/Andresggomez/proyectoUTP/wiki/1.9)
 - [ ] [1.10 Módulo de Práctica y Prueba](https://github.com/Andresggomez/proyectoUTP/wiki/1.10)
+
+## Laboratorios y guias de instrucciones packet tracer 
+
+- [] [Laboratorio]()
+
+
+## 
 
 
 ***
