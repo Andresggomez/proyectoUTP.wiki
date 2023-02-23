@@ -77,6 +77,21 @@ Existen varios estándares de la industria para comunicaciones de datos inalámb
 
 Las LAN inalámbricas (WLAN) requieren un punto de acceso inalámbrico (AP) para concentrar las señales inalámbricas de los usuarios y adaptadores NIC inalámbricos para proporcionar capacidad de comunicaciones inalámbricas a los hosts de red. Es importante desarrollar y aplicar políticas y procesos de seguridad estrictos para proteger las WLAN del acceso no autorizado y los daños.
 
+***
+
+# Packet Tracer 4.6.5: conecte una LAN alámbrica e inalámbrica
+
+
+***
+
+
+# Packet Tracer 4.7.1 Rastreador de paquetes - Exploración de capas físicas - Modo físico
+
+***
+
+
+[Home](https://github.com/Andresggomez/proyectoUTP/wiki)
+
 
 
 
