@@ -65,5 +65,72 @@ Las propiedades Actions y NotActions se pueden adaptar para conceder y denegar l
 | Rol integrado |  Acción | NotActions |
 | --------- | --------- | --------- |
 | Propietario (se permiten todas las acciones) |  * | |
-| Colaborador (se permiten todas las acciones, excepto escribir o eliminar asignaciones de roles) |  * | Microsoft.Authorization/*/Delete,‎Microsoft.Authorization/*/Write,Microsoft.Authorization/elevateAccess/Action‎|
+| Colaborador (se permiten todas las acciones, excepto escribir o eliminar asignaciones de roles) |  * | Microsoft.Authorization/*/Delete, <br>‎Microsoft.Authorization/*/Write, <br>Microsoft.Authorization/elevateAccess/Action‎|
 | Lector (se permiten todas las acciones de lectura) |  */read | |
+
+
+Definición del ámbito del rol
+Después de definir las propiedades Actions y NotActions, debe definir el ámbito del rol.
+
+La propiedad AssignableScopes del rol especifica el ámbito del rol. El ámbito puede ser suscripciones, grupos de recursos o recursos.
+```
+* /subscriptions/[subscription id]
+* /subscriptions/[subscription id]/resourceGroups/[resource group name]
+* /subscriptions/[subscription id]/resourceGroups/[resource group name]/[resource]
+```
+
+### Ejemplo 1 Poner un rol disponible para su asignación en dos suscripciones
+
+```
+“/subscriptions/c276fc76-9cd4-44c9-99a7-4fd71546436e”, “/subscriptions/e91d47c4-76f3-4271-a796-21b4ecfe3624”
+```
+
+### Ejemplo 2 Hace que un rol esté disponible para la asignación solo en el grupo de recursos de red.
+```
+“/subscriptions/c276fc76-9cd4-44c9-99a7-4fd71546436e/resourceGroups/Network”
+```
+
+## Unidad 4
+### Crear una asignación de rol
+
+Una asignación de roles es el proceso de establecer el ámbito de una definición de roles para un usuario, un grupo, una entidad de servicio o identidad administrada. El propósito de la asignación de roles es conceder acceso. El acceso se revoca quitando una asignación de roles.
+***
+
+## Unidad 5
+### Comparación de los roles de Azure con los roles de Azure Active Directory
+
+El artículo describe los roles de administrador en Azure y Azure Active Directory (Azure AD). Inicialmente, solo había tres roles de administrador en Azure, pero luego se agregó el control de acceso basado en roles (RBAC) de Azure para una administración más detallada. 
+
+RBAC incluye muchos roles integrados y le permite crear sus propios roles personalizados. Además, hay varios roles de administrador de Azure AD para administrar recursos de Azure AD, como usuarios, grupos y dominios. En términos generales, los roles de RBAC de Azure controlan los permisos para administrar recursos de Azure, mientras que los roles de administrador de Azure AD controlan los permisos para administrar recursos de Azure AD. 
+
+Los roles de RBAC de Azure se pueden asignar en diferentes ámbitos, mientras que el ámbito de los roles de Azure AD está en el nivel de inquilino. La información de roles se puede acceder a través de varios medios, como Azure Portal, Azure PowerShell, Azure Resource Manager y API REST para los roles de RBAC de Azure, y el portal de administración de Azure, Microsoft Graph y PowerShell para los roles de Azure AD.
+
+***
+
+## Unidad 6
+### Aplicación del control de acceso basado en roles
+
+RBAC incluye muchos roles integrados, puede asignarse en distintos ámbitos y le permite crear sus propios roles personalizados. Para administrar recursos de Azure AD, como usuarios, grupos y dominios, hay varios roles de administrador de Azure AD.
+
+En el diagrama siguiente se muestra en qué se diferencian los roles de administrador de Azure AD de los de Azure RBAC. Los roles de administrador de Azure AD se utilizan para administrar recursos en Azure AD como usuarios, grupos y dominios. Los roles de Azure RBAC proporcionan una administración de acceso más detallada a los recursos de Azure.
+
+***
+
+## Unidad 7 
+### Determinación de los roles de control de acceso basado en roles
+
+Azure incluye varios roles integrados que puede usar. Existen cuatro roles integrados fundamentales. Los tres primeros se aplican a todos los tipos de recursos.
+
+- **Propietario.** Tiene acceso total a todos los recursos, incluido el derecho a delegar este acceso a otros. Al administrador de servicios y a los coadministradores se les asigna el rol Propietario en el ámbito de la suscripción.
+- **Colaborador.** Puede crear y administrar todos los tipos de recursos de Azure, pero no puede conceder acceso a otros. 
+- **Lector.** Puede ver los recursos existentes de Azure.
+- **Administrador de acceso de usuario.** Permite administrar el acceso de usuario a los recursos de Azure.
+
+### Otros aspectos que debe conocer
+
+- Hay otros roles integrados. Por ejemplo, el rol Colaborador de máquina virtual permite al usuario crear y administrar máquinas virtuales.
+- Si los roles integrados no satisfacen las necesidades específicas de su organización, puede crear sus propios roles personalizados.
+- Los roles pueden conceder acceso a los datos de un objeto. Por ejemplo, si un usuario tiene acceso para leer datos de una cuenta de almacenamiento, podrá leer los blobs o mensajes de esa cuenta de almacenamiento.
+***
+
+
