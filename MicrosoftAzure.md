@@ -16,7 +16,7 @@ Descubra cómo administrar objetos de Azure Active Directory y obtenga más info
 5. [Configuración del control de acceso basado en rol](https://github.com/Andresggomez/proyectoUTP/wiki/configuraci%C3%B3n_control_de_acceso_basado_en_rol)
 6. [Configuración de Azure Policy](https://github.com/Andresggomez/proyectoUTP/wiki/configuraci%C3%B3n_azure_policy)
 7. [Uso del autoservicio de restablecimiento de contraseña de Azure Active Directory para permitir a los usuarios restablecer sus contraseñas](https://github.com/Andresggomez/proyectoUTP/wiki/restablecimiento_contrase%C3%B1a_azure_ad)
-8. []()
+8. [Configuración de suscripciones](https://github.com/Andresggomez/proyectoUTP/wiki/configuraci%C3%B3n_suscripciones)
 ***
 
 ## Microsoft Azure [Curso AZ-104: Requisitos previos para administradores de Azure](https://learn.microsoft.com/es-es/training/paths/az-104-administrator-prerequisites/) Módulos.
