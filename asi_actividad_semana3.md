@@ -4,11 +4,11 @@
 Recuerde manuscritos sobre actividad de esta semana. Prepare en un archivo word y envíe [aquí](https://plataforma.utp.edu.co/mod/assign/view.php?id=14365&action=editsubmission):
 ***
 
-# 1. Realizar explicación sobre el caso de estudio "Labor administrativa  Vs Labor administrativa".
+### 1. Realizar explicación sobre el caso de estudio "Labor administrativa  Vs Labor administrativa".
 
 ***
 
-# 2. Elabore un ensayo de máximo 2 páginas que contenga la función operativa del CIO, incluidas sus [habilidades](https://plataforma.utp.edu.co/mod/url/view.php?id=4007), las cuales se muestran en los mapas publicados.
+### 2. Elabore un ensayo de máximo 2 páginas que contenga la función operativa del CIO, incluidas sus [habilidades](https://plataforma.utp.edu.co/mod/url/view.php?id=4007), las cuales se muestran en los mapas publicados.
 
 **El CIO (Chief Information Officer)** es un puesto importante en cualquier empresa que se centre en la tecnología. El CIO es responsable de liderar la estrategia tecnológica y la gestión de la infraestructura tecnológica de la empresa. En este ensayo, se explorará la función operativa del CIO y las habilidades necesarias para desempeñar este papel crítico.
 
@@ -23,7 +23,7 @@ El CIO también debe tener habilidades de planificación para poder gestionar m�
 En conclusión, la función operativa del CIO es crítica para el éxito de la empresa. El CIO es responsable de liderar la estrategia tecnológica y la gestión de la infraestructura tecnológica de la empresa. Las habilidades necesarias para desempeñar este papel incluyen conocimientos del shell, habilidades de análisis de código fuente, capacidad para resolver problemas y cambios frecuentes, habilidades de planificación y responsabilidad en la actuación. Un CIO efectivo puede marcar una gran diferencia en la capacidad de la empresa para competir en el mercado actual.
 ***
 
-# 3. Investigue en internet sobre el termino DEVOPS
+### 3. Investigue en internet sobre el termino DEVOPS
 
 DevOps es una cultura, filosofía o práctica que busca mejorar la colaboración y comunicación entre los equipos de desarrollo de software (Dev) y los equipos de operaciones de tecnología de la información (Ops) para lograr una entrega de software más rápida y confiable. El objetivo de DevOps es automatizar y optimizar todo el ciclo de vida del software, desde la planificación, el desarrollo y la prueba, hasta el despliegue, la entrega y el monitoreo continuo.
 
@@ -34,7 +34,7 @@ Las prácticas comunes en un entorno DevOps incluyen la integración continua, l
 En resumen, DevOps es una cultura que busca mejorar la colaboración entre los equipos de desarrollo y operaciones, para lograr una entrega de software más rápida y confiable. Esta filosofía se basa en la automatización y optimización del ciclo de vida del software, y ha ganado popularidad en la industria del software en los últimos años.
 ***
 
-# 4. Investigar en internet por lo menos dos organigramas funcionales empresariales, haciendo el siguiente análisis:
+### 4. Investigar en internet por lo menos dos organigramas funcionales empresariales, haciendo el siguiente análisis:
 
 NOMBRE DE LA EMPRESA, ENLACE DONDE SE ENCUENTRA EL DIAGRAMA FUNCIONAL. COMO ES LLAMADA EL AREA DE TIC, DE QUIEN DEPENDE FUNCIONALMENTE ESTA AREA.
 
@@ -65,7 +65,7 @@ En ambos casos, el área de TIC es responsable de liderar la estrategia tecnoló
 
 Ambos departamentos dependen funcionalmente de un líder, el Director de Información (CIO) en el caso de Coca-Cola y el Vicepresidente Ejecutivo de la División de Experiencias y Dispositivos en el caso de Microsoft. La posición de liderazgo de estas áreas es fundamental en la implementación de estrategias tecnológicas y la gestión de la infraestructura para garantizar el éxito en el mercado actual.
 
-# 5.  Investigar en internet por lo menos dos organigramas funcionales internos en áreas de TIC, haciendo el siguiente análisis:
+### 5.  Investigar en internet por lo menos dos organigramas funcionales internos en áreas de TIC, haciendo el siguiente análisis:
 
 NOMBRE DE LA EMPRESA, ENLACE DONDE SE ENCUENTRA EL DIAGRAMA FUNCIONAL DEL CENTRO TIC. COMO ES LLAMADA CADA AREA DENTRO DEL CENTRO TIC
 
@@ -103,7 +103,7 @@ Gestión de Proveedores y Relaciones con los Clientes
 *** 
 
 
-# 6. Observe el siguiente [enlace](https://docs.google.com/document/d/0B7n8RzXasByxVkxqcjdWM0tzY0E/edit?usp=sharing&ouid=111449733795462581040&resourcekey=0-Vc0np59GNxfjlKwfnzz_zA&rtpof=true&sd=true) y explique sobre la recomendación dada:
+### 6. Observe el siguiente [enlace](https://docs.google.com/document/d/0B7n8RzXasByxVkxqcjdWM0tzY0E/edit?usp=sharing&ouid=111449733795462581040&resourcekey=0-Vc0np59GNxfjlKwfnzz_zA&rtpof=true&sd=true) y explique sobre la recomendación dada:
 
 La recomendación dada en "Gotas sobre cómo llegar a ser gerente" es enfatizar en la responsabilidad individual de cada trabajador para desarrollar su propia carrera profesional. El autor, Jeffrey J. Fox, señala que no se debe esperar que el departamento de personal o recursos humanos planee la carrera de uno. En lugar de eso, es importante que cada individuo tenga una visión clara de lo que quiere lograr y trabaje en adquirir las habilidades y conocimientos necesarios para alcanzar sus objetivos profesionales.
 
