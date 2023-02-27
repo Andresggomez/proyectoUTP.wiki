@@ -10,7 +10,7 @@ En este curso se enseña a los profesionales de TI a administrar cargas de traba
 Conozca los aspectos básicos de Active Directory Domain Services y, luego, aprenda a configurar y administrar AD DS, los objetos de directiva de grupo y cómo implementar una identidad híbrida con Windows Server.
 ***
 1. [Introducción a AD DS](https://github.com/Andresggomez/proyectoUTP/wiki/introducci%C3%B3n_ad_ds)
-2. []()
+2. [Administración de controladores de dominio de AD DS y roles de FSMO](https://github.com/Andresggomez/proyectoUTP/wiki/administraci%C3%B3n_controladores_de_dominio_adds)
 3. []()
 4. []()
 5. []()
