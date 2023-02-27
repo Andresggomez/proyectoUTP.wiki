@@ -1,4 +1,4 @@
-# Curso AZ-800T00: Administering Windows Server Hybrid Core Infrastructure
+# [Curso AZ-800T00: Administering Windows Server Hybrid Core Infrastructure](https://learn.microsoft.com/es-es/training/courses/az-800t00)
 
 
 En este curso se enseña a los profesionales de TI a administrar cargas de trabajo y servicios principales Windows Server mediante tecnologías locales, híbridas y en la nube. En este curso se enseña a los profesionales de TI a implementar y administrar soluciones híbridas e locales, como identidad, administración, proceso, redes y almacenamiento en un entorno híbrido de Windows Server.
