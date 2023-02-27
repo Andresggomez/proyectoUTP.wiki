@@ -1,13 +1,34 @@
+# Curso AZ-800T00: Administering Windows Server Hybrid Core Infrastructure
+
+
+En este curso se enseña a los profesionales de TI a administrar cargas de trabajo y servicios principales Windows Server mediante tecnologías locales, híbridas y en la nube. En este curso se enseña a los profesionales de TI a implementar y administrar soluciones híbridas e locales, como identidad, administración, proceso, redes y almacenamiento en un entorno híbrido de Windows Server.
+***
+
+##  Microsoft Azure [Curso AZ-800: Implementación y administración de la infraestructura de identidad](https://learn.microsoft.com/es-es/training/paths/deploy-manage-identity-infrastructure/)
+
+### Módulos.
+Conozca los aspectos básicos de Active Directory Domain Services y, luego, aprenda a configurar y administrar AD DS, los objetos de directiva de grupo y cómo implementar una identidad híbrida con Windows Server.
+***
+1. [Introducción a AD DS](https://github.com/Andresggomez/proyectoUTP/wiki/introducci%C3%B3n_ad_ds)
+2. []()
+3. []()
+4. []()
+5. []()
+6. []()
+
+***
 # Curso AZ-104T00: [Microsoft Azure Administrador](https://learn.microsoft.com/es-es/training/courses/az-104t00)
+
+
 En esa sección se encuentran separados por categorías todos los módulos que hacen parte de este curso se AZ-104T00.
 ### Perfil del público
 En este curso se enseña a los profesionales de TI cómo administrar sus suscripciones de Azure, proteger identidades, administrar la infraestructura, configurar redes virtuales, conectar Azure y sitios locales, administrar el tráfico de red, implementar soluciones de almacenamiento, crear y escalar máquinas virtuales, implementar aplicaciones web y contenedores, haga copias de seguridad y comparta datos, y monitoree su solución.
 
 ***
-## Microsoft Azure [Curso AZ-104: Administración de identidades y gobernanza en Azure ](https://learn.microsoft.com/es-es/training/paths/az-104-manage-identities-governance/) Módulos.
+## Microsoft Azure [Curso AZ-104: Administración de identidades y gobernanza en Azure ](https://learn.microsoft.com/es-es/training/paths/az-104-manage-identities-governance/) 
 
+### Módulos.
 Descubra cómo administrar objetos de Azure Active Directory y obtenga más información sobre el control de acceso basado en roles (RBAC), las suscripciones y la gobernanza en Azure.
-
 ***
 1. [Configurar Azure Active Directory](https://github.com/Andresggomez/proyectoUTP/wiki/configurar_azure_ad)
 2. [Configuración de cuentas de usuario y de grupo](https://github.com/Andresggomez/proyectoUTP/wiki/configuraci%C3%B3n_cuentas_usuario_y_grupo)
@@ -19,8 +40,9 @@ Descubra cómo administrar objetos de Azure Active Directory y obtenga más info
 8. [Configuración de suscripciones](https://github.com/Andresggomez/proyectoUTP/wiki/configuraci%C3%B3n_suscripciones)
 ***
 
-## Microsoft Azure [Curso AZ-104: Requisitos previos para administradores de Azure](https://learn.microsoft.com/es-es/training/paths/az-104-administrator-prerequisites/) Módulos.
+## Microsoft Azure [Curso AZ-104: Requisitos previos para administradores de Azure](https://learn.microsoft.com/es-es/training/paths/az-104-administrator-prerequisites/)
 
+### Módulos.
 Obtenga información sobre los conceptos básicos de Azure que necesitará conocer como administrador de Azure
 ***
 1. [Configuración de los recursos de Azure con herramientas](https://github.com/Andresggomez/proyectoUTP/wiki/configuraci%C3%B3n_-recursos_azure)
