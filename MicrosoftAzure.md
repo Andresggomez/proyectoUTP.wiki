@@ -22,7 +22,7 @@ Conozca los aspectos básicos de Active Directory Domain Services y, luego, apre
 Conozca los aspectos básicos de Active Directory Domain Services y, luego, aprenda a configurar y administrar AD DS y los Servicios de certificados de Active Directory. También se incluye información sobre cómo administrar objetos de directiva de grupo.
 ***
 
-1. [Implementación y administración de Servicios de certificados de Active Directory]()
+1. [Implementación y administración de Servicios de certificados de Active Directory](https://github.com/Andresggomez/proyectoUTP/wiki/implementacion_dministracion_servicios_certificados_ad)
 
 ***
 # Curso AZ-104T00: [Microsoft Azure Administrador](https://learn.microsoft.com/es-es/training/courses/az-104t00)
