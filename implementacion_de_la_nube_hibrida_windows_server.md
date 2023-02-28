@@ -108,7 +108,8 @@ A menos que Azure AD DS esté habilitado para el inquilino, Azure AD no generar�
 ## Unidad 12
 ### Creación y configuración de una instancia de Azure Active Directory Domain Services
 
-[En esta demostración, descubrirá cómo hacer lo siguiente:](https://learn.microsoft.com/es-es/training/modules/implement-hybrid-identity-windows-server/12-create-configure-azure-active-directory-domain-services-instance)
+En esta demostración, descubrirá cómo hacer lo siguiente:
+- [Implementar una instancia de AD DS mediante Azure Portal](https://learn.microsoft.com/es-es/training/modules/implement-hybrid-identity-windows-server/12-create-configure-azure-active-directory-domain-services-instance)
 ***
 
 ## Unidad 13
