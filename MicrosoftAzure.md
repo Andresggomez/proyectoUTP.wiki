@@ -12,7 +12,7 @@ Conozca los aspectos básicos de Active Directory Domain Services y, luego, apre
 1. [Introducción a AD DS](https://github.com/Andresggomez/proyectoUTP/wiki/introducci%C3%B3n_ad_ds)
 2. [Administración de controladores de dominio de AD DS y roles de FSMO](https://github.com/Andresggomez/proyectoUTP/wiki/administraci%C3%B3n_controladores_de_dominio_adds)
 3. [Implementación de objetos de directiva de grupo](https://github.com/Andresggomez/proyectoUTP/wiki/implementacion_objetos_directiva_grupo)
-4. []()
+4. [Administración de características avanzadas de AD DS](https://github.com/Andresggomez/proyectoUTP/wiki/administracion_caracteristicas_avanzadas_adds)
 5. []()
 6. []()
 
