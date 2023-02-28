@@ -13,8 +13,8 @@
    - Microsoft Azure [Curso AZ-900T00: Aspectos básicos de Microsoft Azure](https://learn.microsoft.com/es-es/training/courses/az-900t00)
    - Microsoft Azure [Curso AZ-800T00: Administering Windows Server Hybrid Core Infrastructure](https://learn.microsoft.com/es-es/training/courses/az-800t00)
      - [Implementación y administración de la infraestructura de identidad](https://learn.microsoft.com/es-es/training/paths/deploy-manage-identity-infrastructure/)
-  - [Microsoft Azure](Servicios de dominio de Active Directory)
-    - [Implementación y administración de Servicios de certificados de Active Directory]()
+  - Microsoft Azure[Servicios de dominio de Active Directory](https://learn.microsoft.com/es-es/training/paths/active-directory-domain-services/)
+    - [Implementación y administración de Servicios de certificados de Active Directory](https://learn.microsoft.com/es-es/training/paths/active-directory-domain-services/)
 ***
 - Ciberseguridad
 - Directorio activo
