@@ -14,7 +14,7 @@ Conozca los aspectos básicos de Active Directory Domain Services y, luego, apre
 3. [Implementación de objetos de directiva de grupo](https://github.com/Andresggomez/proyectoUTP/wiki/implementacion_objetos_directiva_grupo)
 4. [Administración de características avanzadas de AD DS](https://github.com/Andresggomez/proyectoUTP/wiki/administracion_caracteristicas_avanzadas_adds)
 5. [Implementación de la nube híbrida con Windows Server](https://github.com/Andresggomez/proyectoUTP/wiki/implementacion_de_la_nube_hibrida_windows_server)
-6. []()
+6. [Implementación y administración de controladores de dominio de Active Directory de IaaS de Azure en Azure](https://github.com/Andresggomez/proyectoUTP/wiki/implementacion_administracion_controladores_dominio)
 
 ***
 # Curso AZ-104T00: [Microsoft Azure Administrador](https://learn.microsoft.com/es-es/training/courses/az-104t00)
