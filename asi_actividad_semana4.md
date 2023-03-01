@@ -14,6 +14,7 @@ En general, los diagramas organizacionales de las entidades públicas suelen mos
 
 **Diagrama organizacional de la alcaldía**
 <br>
+***
 ![galeria21](https://user-images.githubusercontent.com/53285339/222203193-6e109f5e-1f22-4a81-8750-79c44781e03b.jpg)
 <br>
 ***
@@ -21,7 +22,6 @@ En general, los diagramas organizacionales de las entidades públicas suelen mos
 
 
 
-***
 
 ### 2. Haga una lectura detenida del documento de la alcaldía (Clave: ALCALDIA) y responda las siguientes preguntas: 
  - Lista de cargos con sus códigos.
