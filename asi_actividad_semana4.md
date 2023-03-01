@@ -19,13 +19,22 @@ En general, los diagramas organizacionales de las entidades públicas suelen mos
 <br>
 ***
 
-
-
-
-
 ### 2. Haga una lectura detenida del documento de la alcaldía (Clave: ALCALDIA) y responda las siguientes preguntas: 
  - Lista de cargos con sus códigos.
+***
+Cantidad | Cargo | Código
+-- | -- | --
+1 | Jefe de departamento | 2150-06-N
+1 | Secretaria | 5130-09-C
+1 | Profesional universitario | 3120-02-C
+3 | Técnicos | 4120-07-C
+1 | Profesional especializado | 1110-01-N
+2 | Profesionales especializados código | 3130-03-C
+***
+
  - Describa la naturaleza de cada cargo con los requisitos mínimos académicos y de experiencia exigidos.
+
+
  - La ultima función especifica descrita para cada cargo.
 
 ***
