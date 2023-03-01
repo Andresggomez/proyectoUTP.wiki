@@ -4,6 +4,18 @@
 En este curso se enseña a los profesionales de TI a administrar cargas de trabajo y servicios principales Windows Server mediante tecnologías locales, híbridas y en la nube. En este curso se enseña a los profesionales de TI a implementar y administrar soluciones híbridas e locales, como identidad, administración, proceso, redes y almacenamiento en un entorno híbrido de Windows Server.
 ***
 
+## Microsoft Azure [Curso AZ-800: Implementación, configuración y administración de Windows Server](https://learn.microsoft.com/es-es/training/paths/windows-server-deployment-configuration-administration/)
+
+### Módulos.
+Obtenga información acerca de cómo configurar y administrar Windows Server 2019 de forma segura con la herramienta de administración adecuada. Aprenda a implementar Windows Server y a configurarlo tras la instalación.
+***
+
+1. [Realización de la administración segura de Windows Server]()
+2. [Descripción de las herramientas de administración de Windows Server]()
+3. [Descripción de las herramientas de administración de Windows Server]()
+4. [Implementación de Windows Server]()
+5. [Seleccionar las ediciones de Windows Server, las opciones de mantenimiento y la activación]()
+
 ##  Microsoft Azure [Curso AZ-800: Implementación y administración de la infraestructura de identidad](https://learn.microsoft.com/es-es/training/paths/deploy-manage-identity-infrastructure/)
 
 ### Módulos.
