@@ -11,7 +11,7 @@ Obtenga información acerca de cómo configurar y administrar Windows Server 201
 ***
 
 1. [Realización de la administración segura de Windows Server](https://github.com/Andresggomez/proyectoUTP/wiki/administracion_segura_windows_server)
-2. [Descripción de las herramientas de administración de Windows Server]()
+2. [Descripción de las herramientas de administración de Windows Server](https://github.com/Andresggomez/proyectoUTP/wiki/herramientas_administracion_windows_server)
 3. [Descripción de las herramientas de administración de Windows Server]()
 4. [Implementación de Windows Server]()
 5. [Seleccionar las ediciones de Windows Server, las opciones de mantenimiento y la activación]()
