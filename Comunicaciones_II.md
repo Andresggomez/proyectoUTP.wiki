@@ -11,13 +11,13 @@ Los ingenieros de sistemas deben tener conocimiento sobre modelos de comunicaci�
 1. **Unidad 1. Conectividad de red y comunicaciones**
  - [Capítulo 1 Las redes en la actualidad.](https://github.com/Andresggomez/proyectoUTP/wiki/cap1)
  - [Capítulo 2. Configuración básica de switches y terminales.](https://github.com/Andresggomez/proyectoUTP/wiki/cap2)
- - Capítulo 3. Protocolos y modelos.
+ - [Capítulo 3. Protocolos y modelos.](https://github.com/Andresggomez/proyectoUTP/wiki/cap3)
 
 2. **Unidad 2. Conceptos de Ethernet**
  - [Capítulo 4. Capa física.](https://github.com/Andresggomez/proyectoUTP/wiki/cap4)
- - Capítulo 5. Sistemas numéricos.
- - Capítulo 6. Capa de enlace de datos.
- - Capítulo 7. Switching Ethernet.
+ - [Capítulo 5. Sistemas numéricos.](https://github.com/Andresggomez/proyectoUTP/wiki/cap5)
+ - [Capítulo 6. Capa de enlace de datos.](https://github.com/Andresggomez/proyectoUTP/wiki/cap6)
+ - [Capítulo 7. Switching Ethernet.](https://github.com/Andresggomez/proyectoUTP/wiki/cap7)
 
 3. **Unidad 3. Comunicación entre redes**
  - Capítulo 8. Capa de red.
