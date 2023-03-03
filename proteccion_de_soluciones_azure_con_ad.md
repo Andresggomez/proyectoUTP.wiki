@@ -56,6 +56,45 @@ Método de autorización | OAuth | No especificado
 Unidades organizativas (UO) | No tiene UO, utiliza grupos y roles | Sí, incluye UO
 Directiva de grupo (GPO) | No tiene GPO, utiliza políticas de acceso y permisos | Sí, incluye GPO
 Estructura | Plana  | 
-
 ***
+
+## Unidad 4
+### Investigación de roles en Azure AD
+
+Puede designar administradores limitados que administren tareas de identidad en roles con menos privilegios. Los administradores se pueden asignar para realizar tareas como agregar usuarios o cambiarlos, asignar roles administrativos, restablecer contraseñas de usuario, administrar licencias de usuario y administrar nombres de dominio. 
+
+Limitación del uso de administradores globales : 
+Los usuarios que tienen asignado el rol Administrador global pueden leer y modificar cada configuración administrativa de la organización de Azure AD. De manera predeterminada, a la persona que se suscribe a Azure se le asigna el rol Administrador global para la organización de Azure AD. Solo los administradores globales y los que tengan un rol con privilegios pueden delegar roles de administrador. 
+
+**Para reducir el riesgo para su negocio, le recomendamos asignar este rol a la menor cantidad posible de personas de su organización.**
+
+### Tabla de roles Azure AD
+
+Rol de Administración | Descripción
+-- | --
+Administrador de aplicaciones | Permite crear y administrar todos los aspectos de las aplicaciones empresariales, registros de aplicaciones y configuración del proxy de aplicación.
+Desarrollador de aplicaciones | Permite crear registros de las aplicaciones independientes de la opción de configuración "Los usuarios pueden registrar aplicaciones".
+Administrador de autenticación | Permite establecer o restablecer cualquier método de autenticación (incluidas las contraseñas) para los usuarios que no son administradores y algunos otros roles. También puede requerir que los usuarios vuelvan a registrarse con credenciales existentes y revocar la autenticación multifactor.
+Administrador de Azure DevOps | Permite administrar la directiva de Azure DevOps para restringir la creación de nuevas organizaciones de Azure DevOps organización a un conjunto de usuarios o grupos configurables.
+Administrador de Azure Information Protection | Tiene todos los permisos en el servicio Azure Information Protection.
+Administrador de flujos de usuario de B2C | Permite crear y administrar flujos de usuario de B2C (también llamados directivas "integradas") en Azure Portal.
+Administrador de atributos de flujos de usuario de B2C | Agrega o elimina atributos personalizados disponibles para todos los flujos de usuario del inquilino.
+Administrador de conjuntos de claves IEF de B2C | Permite crear y administrar claves de directiva y secretos para el cifrado de tokens, las firmas de token y el cifrado y descifrado de notificaciones.
+Administrador de directivas IEF de B2C | Permite crear, leer, actualizar y eliminar todas las directivas personalizadas de Azure AD B2C y tener control total sobre Identity Experience Framework en el inquilino de Azure AD B2C correspondiente.
+Administrador de facturación | Realiza compras, administra suscripciones e incidencias de soporte técnico, y supervisa el estado del servicio.
+Administrador de aplicaciones en la nube | Tiene los mismos permisos que el rol de administrador de la aplicación, excluida la capacidad de administrar el proxy de aplicación.
+Administrador de dispositivos en la nube | Permite habilitar, deshabilitar y eliminar dispositivos en Azure AD y leer las claves de BitLocker de Windows 10 (si están presentes) en Azure Portal.
+Administrador de cumplimiento | Tiene permisos para administrar características relacionadas con el cumplimiento en el centro de cumplimiento de Microsoft 365, el centro de administración de Microsoft 365 y el centro de seguridad y cumplimiento de Microsoft 365.
+Administrador de datos de cumplimiento | Tiene permisos para realizar el seguimiento de los datos del centro de cumplimiento de Microsoft 365, el centro de administración de Microsoft 365 y Azure.
+Administrador del acceso condicional | Permite administrar la configuración de acceso condicional de Azure Active Directory.
+Administrador de Exchange | Tiene permisos globales en Microsoft Exchange Online, cuando el servicio está presente.
+Lectores de directorios | Pueden leer información básica del directorio.
+Administrador global/Administrador de empresa | Tiene acceso a todas las características administrativas de Azure Active Directory, así como a los servicios que usan identidades de Azure Active Directory como el centro de
+***
+
+La seguridad de los recursos empresariales depende de la integridad de las cuentas con privilegios que administran los sistemas de TI, y los ciberatacantes se centran en el acceso con privilegios para obtener información confidencial. Los enfoques tradicionales de seguridad son menos eficaces debido al aumento del uso de aplicaciones SaaS y dispositivos personales en Internet. Por lo tanto, los controles de autenticación y autorización en la capa de identidad de una organización son fundamentales para proteger el acceso con privilegios, y es esencial adoptar un enfoque global para proteger los sistemas de la organización de todo riesgo.
+
+## Unidad 5
+### Implementación de Azure AD Domain Services
+
 
