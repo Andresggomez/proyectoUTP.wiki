@@ -97,4 +97,47 @@ La seguridad de los recursos empresariales depende de la integridad de las cuent
 ## Unidad 5
 ### Implementación de Azure AD Domain Services
 
+Azure Active Directory Domain Services (Azure AD DS) es un servicio de dominio administrado que ofrece características como unión a un dominio, directiva de grupo, LDAP y autenticación Kerberos/NTLM. Es compatible con Windows Server Active Directory y se integra con el inquilino de Azure AD existente. También puede usar los grupos y las cuentas de usuario existentes para proteger el acceso a los recursos, lo que ofrece una mejor migración mediante lift-and-shift de los recursos en el entorno local a Azure.
 
+Azure AD DS replica la información de identidad desde Azure AD, por lo que funciona con los inquilinos de Azure AD que solo están en la nube o se sincronizan con un entorno de Active Directory Domain Services (AD DS) local. Si tiene un entorno de AD DS local, puede sincronizar la información de las cuentas de usuario para proporcionar una identidad coherente para los usuarios.
+
+Las características de Azure AD DS incluyen una experiencia de implementación simplificada, integración con Azure AD, uso de credenciales corporativas, alta disponibilidad y compatibilidad con la autenticación NTLM y Kerberos. También ofrece compatibilidad con un entorno de AD DS tradicional para las operaciones como la unión a un dominio, LDAP seguro (LDAPS), la administración de DNS y directiva de grupo, y el enlace LDAP y la compatibilidad con la lectura.
+
+En resumen, Azure AD DS es una solución útil para proporcionar servicios de identidad a aplicaciones y máquinas virtuales en la nube, ya sea que tenga un entorno de AD DS local o no. Proporciona una experiencia de implementación simplificada y se integra con Azure AD, lo que permite a los usuarios utilizar sus credenciales corporativas para las máquinas de unión al dominio y autenticarse en el dominio administrado de Azure AD DS. Además, ofrece alta disponibilidad y compatibilidad con la autenticación NTLM y Kerberos.
+
+## Unidad 6
+### Creación y administración de usuarios de Azure AD
+
+Este artículo describe cómo crear y administrar usuarios en Azure Active Directory (Azure AD). Los usuarios pueden ser creados o eliminados por un administrador de usuarios o global. 
+
+Para agregar un nuevo usuario, inicie sesión en el portal de Azure como administrador de usuarios y vaya a Azure Active Directory>Usuarios. Luego, seleccione Crear nuevo usuario o Invitar a un usuario externo en el menú, proporcione la información del nuevo usuario y seleccione Crear. También puede invitar a un usuario externo a colaborar con su organización si selecciona Invitar usuario en la página Nuevo usuario. 
+
+Si desea agregar otros usuarios, puede crear manualmente cuentas de consumidor en el directorio de Azure Active Directory B2C o sincronizar los datos de la cuenta de usuario existentes desde Windows Server Active Directory. Para eliminar un usuario, inicie sesión en Azure Portal como administrador de usuarios, vaya a Azure Active Directory>Usuarios, busque y seleccione el usuario que desea eliminar y seleccione Eliminar usuario. 
+
+Tenga en cuenta que cuando se elimina un usuario, las licencias consumidas por el usuario se ponen a disposición de otros usuarios y el usuario eliminado puede ser restaurado durante los próximos 30 días.
+***
+
+## Unidad 7
+### Administración de usuarios con grupos de Azure AD
+
+En resumen, Azure Active Directory (Azure AD) permite administrar el acceso a recursos, aplicaciones y tareas mediante grupos, lo que ayuda a implementar el principio de seguridad de Confianza cero al limitar el acceso solo a los usuarios que necesitan dicho acceso. Los grupos de Azure AD pueden usarse para administrar el acceso a recursos internos y externos, y existen dos tipos de grupos: Seguridad y Microsoft 365. Además, hay tres tipos de pertenencia a grupos: asignado, usuario dinámico y dispositivo dinámico. 
+
+Los grupos de seguridad se usan para administrar el acceso de usuarios y equipos a los recursos compartidos, mientras que los grupos de Microsoft 365 se usan para conceder acceso a un buzón compartido, calendarios, archivos, sitios de SharePoint y más. Los grupos dinámicos permiten agregar y quitar automáticamente miembros del grupo según las reglas de pertenencia establecidas, y es importante tener en cuenta que no se puede crear un grupo de dispositivos basado en los atributos de los propietarios de los dispositivos.
+
+***
+## Unidad 8
+### Configuración de unidades administrativas de Azure AD
+
+Azure AD permite crear unidades administrativas que pueden contener usuarios y grupos, y restringir los permisos de los roles a cualquier parte de la organización que se defina. Las unidades administrativas se utilizan para delegar roles específicos a los especialistas regionales, para que solo puedan administrar los usuarios de su región. 
+
+Para utilizar unidades administrativas, se necesita una licencia de Azure Active Directory Premium para cada administrador de unidad administrativa y licencias gratuitas para los miembros de las unidades administrativas. Los roles disponibles para las unidades administrativas son: Administrador de autenticación, Administrador de grupos, Administrador del departamento de soporte técnico, Administrador de licencias, Administrador de contraseñas y Administrador de usuarios. Cada rol tiene una descripción específica y un conjunto de permisos asignados a la unidad administrativa correspondiente.
+
+## Unidad 9 
+### Implementación de la autenticación sin contraseña
+
+La autenticación sin contraseña es un método de autenticación que sustituye la contraseña por algo que tiene más que ver con la identidad del usuario, como un gesto biométrico o una identificación personal (PIN) específica del dispositivo.
+
+Los métodos de autenticación sin contraseña incluyen Windows Hello para empresas, claves de seguridad FIDO2, la aplicación Microsoft Authenticator, tarjetas inteligentes FIDO2 (versión preliminar) y el pase de acceso temporal (versión preliminar).
+
+Las ventajas de la autenticación sin contraseña incluyen una mayor seguridad al reducir el riesgo de ataques de suplantación de identidad, una mejor experiencia del usuario al proporcionar un acceso cómodo desde cualquier lugar y una sólida información de registro y auditoría de la actividad sin contraseña de los usuarios.
+***
