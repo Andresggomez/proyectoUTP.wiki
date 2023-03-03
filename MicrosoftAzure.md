@@ -1,4 +1,61 @@
-# [Curso AZ-800T00: Administering Windows Server Hybrid Core Infrastructure](https://learn.microsoft.com/es-es/training/courses/az-800t00)
+# Microsoft Azure Examen [AZ-500: Microsoft Azure Security Technologies](https://learn.microsoft.com/es-es/certifications/exams/az-500)
+
+El ingeniero de seguridad de Azure implementa, administra y supervisa la seguridad de los recursos de Azure, además de los entornos multinube e híbridos, como parte de una infraestructura de un extremo a otro. Recomiendan componentes y configuraciones de seguridad para proteger la identidad y el acceso, los datos, las aplicaciones y las redes.
+
+Las responsabilidades de un ingeniero de seguridad de Azure incluyen la administración de la posición de seguridad, la identificación y la corrección de vulnerabilidades, la realización del modelado de amenazas y la implementación de protección contra amenazas. También pueden participar en la respuesta a incidentes de seguridad.
+***
+
+## Microsoft Azure [AZ-500: Administración de identidades y acceso](https://learn.microsoft.com/es-es/training/paths/manage-identity-access/)
+### Módulos.
+Descubra por qué la identidad es el punto de partida para toda la seguridad de su empresa. Aprenda a autenticar y autorizar usuarios y aplicaciones con Azure Active Directory.
+***
+
+1. [Protección de soluciones de Azure con Azure Active Directory]()
+2. [Implementación de la identidad híbrida]()
+3. [Implementación de Azure AD Identity Protection]()
+4. [Configuración de Azure AD Privileged Identity Management]()
+5. [Diseño de una estrategia de gobernanza empresarial]()
+
+***
+## Microsoft Azure [AZ-500: Implementación de la protección de la plataforma](https://learn.microsoft.com/es-es/training/paths/implement-platform-protection/)
+
+### Módulos.
+
+
+***
+
+1. []()
+2. []()
+3. []()
+
+***
+
+## Microsoft Azure [AZ-500: Protección de los datos y las aplicaciones](https://learn.microsoft.com/es-es/training/paths/secure-your-data-applications/)
+
+### Módulos.
+
+
+***
+
+1. []()
+2. []()
+3. []()
+
+***
+## Microsoft Azure [AZ-500: Administración de operaciones de seguridad](https://learn.microsoft.com/es-es/training/paths/manage-security-operation/)
+
+### Módulos.
+
+
+***
+
+1. []()
+2. []()
+3. []()
+
+***
+
+# Microsoft Azure Examen [Curso AZ-800T00: Administering Windows Server Hybrid Core Infrastructure](https://learn.microsoft.com/es-es/training/courses/az-800t00)
 
 
 En este curso se enseña a los profesionales de TI a administrar cargas de trabajo y servicios principales Windows Server mediante tecnologías locales, híbridas y en la nube. En este curso se enseña a los profesionales de TI a implementar y administrar soluciones híbridas e locales, como identidad, administración, proceso, redes y almacenamiento en un entorno híbrido de Windows Server.
@@ -30,7 +87,7 @@ Conozca los aspectos básicos de Active Directory Domain Services y, luego, apre
 5. [Implementación de la nube híbrida con Windows Server](https://github.com/Andresggomez/proyectoUTP/wiki/implementacion_de_la_nube_hibrida_windows_server)
 6. [Implementación y administración de controladores de dominio de Active Directory de IaaS de Azure en Azure](https://github.com/Andresggomez/proyectoUTP/wiki/implementacion_administracion_controladores_dominio)
 ***
-## Microsoft Azure [Curso: Servicios de dominio de Active Directory](https://learn.microsoft.com/es-es/training/paths/active-directory-domain-services/)
+## Microsoft Azure [Curso AZ-800: Servicios de dominio de Active Directory](https://learn.microsoft.com/es-es/training/paths/active-directory-domain-services/)
 
 ### Módulos.
 Conozca los aspectos básicos de Active Directory Domain Services y, luego, aprenda a configurar y administrar AD DS y los Servicios de certificados de Active Directory. También se incluye información sobre cómo administrar objetos de directiva de grupo.
@@ -39,10 +96,9 @@ Conozca los aspectos básicos de Active Directory Domain Services y, luego, apre
 1. [Implementación y administración de Servicios de certificados de Active Directory](https://github.com/Andresggomez/proyectoUTP/wiki/implementacion_dministracion_servicios_certificados_ad)
 
 ***
-# Curso AZ-104T00: [Microsoft Azure Administrador](https://learn.microsoft.com/es-es/training/courses/az-104t00)
-
-
+# Microsoft Azure Examen [Curso AZ-104T00: Microsoft Azure Administrador](https://learn.microsoft.com/es-es/training/courses/az-104t00)
 En esa sección se encuentran separados por categorías todos los módulos que hacen parte de este curso se AZ-104T00.
+
 ### Perfil del público
 En este curso se enseña a los profesionales de TI cómo administrar sus suscripciones de Azure, proteger identidades, administrar la infraestructura, configurar redes virtuales, conectar Azure y sitios locales, administrar el tráfico de red, implementar soluciones de almacenamiento, crear y escalar máquinas virtuales, implementar aplicaciones web y contenedores, haga copias de seguridad y comparta datos, y monitoree su solución.
 
@@ -75,7 +131,7 @@ Obtenga información sobre los conceptos básicos de Azure que necesitará conoc
 6. [Automatización de tareas de Azure mediante scripts con PowerShell](https://github.com/Andresggomez/proyectoUTP/wiki/automatizacion_tareas_azure_scripts_powershell)
 ***
 
-# Microsoft Azure [Curso AZ-900T00: Aspectos básicos de Microsoft Azure](https://learn.microsoft.com/es-es/training/courses/az-900t00)
+# Microsoft Azure Examen [Curso AZ-900T00: Aspectos básicos de Microsoft Azure](https://learn.microsoft.com/es-es/training/courses/az-900t00)
 ***
 Este curso proporciona conocimientos básicos sobre los conceptos de la nube, los principales servicios de Azure y las características y herramientas de gobernanza y administración de Azure, es requisito aprender lo básico sobre Azure para continuar la formación de los diferentes cursos y módulos.
 
