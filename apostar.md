@@ -1,15 +1,14 @@
 # PRACTICAS EMPRESARIALES APOSTAR S.A
 
-### Actividades, tareas y cursos realizados durante la practica universitaria en centro de trabajo [Apostar S.A](https://www.apostar.com.co/inicio)
 
+### Actividades, tareas y cursos realizados durante la practica universitaria en centro de trabajo [Apostar S.A](https://www.apostar.com.co/inicio)
 ***
 
-## Áreas de investigación y cursos y certificaciones.
-
+## Áreas de investigación, cursos y certificaciones.
 - [Microsoft Azure](https://github.com/Andresggomez/proyectoUTP/wiki/MicrosoftAzure). Ver toda la documentación sobre cada Curso
 ***
   - Microsoft Azure [AZ-500: Microsoft Azure Security Technologies](https://learn.microsoft.com/es-es/certifications/exams/az-500)
-    - ** Módulos de estudio y laboratorios.
+    - **Módulos de estudio y laboratorios.**
       - [AZ-500: Administración de identidades y acceso](https://learn.microsoft.com/es-es/training/paths/manage-identity-access/)
       - [AZ-500: Implementación de la protección de la plataforma](https://learn.microsoft.com/es-es/training/paths/implement-platform-protection/)
       - [AZ-500: Protección de los datos y las aplicaciones](https://learn.microsoft.com/es-es/training/paths/secure-your-data-applications/)
@@ -21,7 +20,6 @@
       - [Preparación para AZ-500: implementación de la protección de plataforma (2 de 4)](https://docs.microsoft.com/shows/exam-readiness-zone/preparing-for-az-500-implement-platform-protection-2-of-4)
       - [Preparación para AZ-500: administración de operaciones de seguridad (3 de 4)](https://docs.microsoft.com/shows/exam-readiness-zone/preparing-for-az-500-manage-security-operations-3-of-4)
       - [Preparación para AZ-500: protección de datos y aplicaciones (4 de 4)](https://docs.microsoft.com/shows/exam-readiness-zone/preparing-for-az-500-secure-data-and-applications-4-of-4)
-
 ***
   - Microsoft Azure [Curso AZ-104T00: Microsoft Azure Administrador](https://learn.microsoft.com/es-es/training/courses/az-104t00)
     - [Curso AZ-104: Requisitos previos para administradores de Azure](https://learn.microsoft.com/es-es/training/paths/az-104-administrator-prerequisites/)
@@ -35,7 +33,6 @@
 ***
   - Microsoft Azure [Servicios de dominio de Active Directory](https://learn.microsoft.com/es-es/training/paths/active-directory-domain-services/)
     - [Implementación y administración de Servicios de certificados de Active Directory](https://learn.microsoft.com/es-es/training/paths/active-directory-domain-services/)
-
 ***
 - Ciberseguridad
 - Directorio activo
