@@ -10,7 +10,7 @@ Las responsabilidades de un ingeniero de seguridad de Azure incluyen la administ
 Descubra por qué la identidad es el punto de partida para toda la seguridad de su empresa. Aprenda a autenticar y autorizar usuarios y aplicaciones con Azure Active Directory.
 ***
 
-1. [Protección de soluciones de Azure con Azure Active Directory]()
+1. [Protección de soluciones de Azure con Azure Active Directory](https://github.com/Andresggomez/proyectoUTP/wiki/proteccion_de_soluciones_azure_con_ad)
 2. [Implementación de la identidad híbrida]()
 3. [Implementación de Azure AD Identity Protection]()
 4. [Configuración de Azure AD Privileged Identity Management]()
