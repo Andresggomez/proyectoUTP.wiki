@@ -14,7 +14,7 @@ Descubra por qué la identidad es el punto de partida para toda la seguridad de 
 2. [Implementación de la identidad híbrida](https://github.com/Andresggomez/proyectoUTP/wiki/implementacion_identidad_-hibrida)
 3. [Implementación de Azure AD Identity Protection](https://github.com/Andresggomez/proyectoUTP/wiki/azure_ad_identity_protection)
 4. [Configuración de Azure AD Privileged Identity Management](https://github.com/Andresggomez/proyectoUTP/wiki/configuracion_azure_ad_privileged_identity_management)
-5. [Diseño de una estrategia de gobernanza empresarial]()
+5. [Diseño de una estrategia de gobernanza empresarial](https://github.com/Andresggomez/proyectoUTP/wiki/dise%C3%B1o_estrategia_gobernanza_empresarial)
 
 ***
 ## Microsoft Azure [AZ-500: Implementación de la protección de la plataforma](https://learn.microsoft.com/es-es/training/paths/implement-platform-protection/)
