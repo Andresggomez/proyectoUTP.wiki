@@ -12,7 +12,7 @@ Descubra por qué la identidad es el punto de partida para toda la seguridad de 
 
 1. [Protección de soluciones de Azure con Azure Active Directory](https://github.com/Andresggomez/proyectoUTP/wiki/proteccion_de_soluciones_azure_con_ad)
 2. [Implementación de la identidad híbrida](https://github.com/Andresggomez/proyectoUTP/wiki/implementacion_identidad_-hibrida)
-3. [Implementación de Azure AD Identity Protection]()
+3. [Implementación de Azure AD Identity Protection](https://github.com/Andresggomez/proyectoUTP/wiki/azure_ad_identity_protection)
 4. [Configuración de Azure AD Privileged Identity Management]()
 5. [Diseño de una estrategia de gobernanza empresarial]()
 
