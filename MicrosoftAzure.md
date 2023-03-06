@@ -20,8 +20,7 @@ Descubra por qué la identidad es el punto de partida para toda la seguridad de 
 ## Microsoft Azure [AZ-500: Implementación de la protección de la plataforma](https://learn.microsoft.com/es-es/training/paths/implement-platform-protection/)
 
 ### Módulos.
-
-
+La seguridad debe estar presente en todos los niveles. Vea cómo bloquear la infraestructura y los recursos de red que se ejecutan en su entorno de Azure.
 ***
 
 1. [Implementación de la seguridad perimetral](https://github.com/Andresggomez/proyectoUTP/wiki/implementacion_seguridad_perimetral)
