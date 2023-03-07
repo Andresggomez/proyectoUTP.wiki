@@ -1,9 +1,9 @@
-### ANALISIS ORGANIZACIONAL
+### ANÁLISIS ORGANIZACIONAL
 ***
 ### Prepare en un archivo word (Coloque su nombre en la primera pagina)
-###Recuerde dejar resumen sobre el caso de estudio explicado en clase.
+### Recuerde dejar resumen sobre el caso de estudio explicado en clase.
 
-CASO ALCALDIA  
+CASO ALCALDÍA  
 
 ### 1. Busque en Internet el diagrama organizacional de la alcaldía de Pereira y su centro de tecnología.
 
@@ -19,7 +19,7 @@ En general, los diagramas organizacionales de las entidades públicas suelen mos
 <br>
 ***
 
-### 2. Haga una lectura detenida del documento de la alcaldía (Clave: ALCALDIA) y responda las siguientes preguntas: 
+### 2. Haga una lectura detenida del documento de la alcaldía (Clave: ALCALDÍA) y responda las siguientes preguntas: 
  - Lista de cargos con sus códigos.
 ***
 Cantidad | Cargo | Código
@@ -48,7 +48,7 @@ Cantidad | Cargo | Código
 
 ***
 
-### 5. En sus apuntes de clase prepare una propuesta de cambio organizacional, basada en lo publicado como labor administrativa del cio. Esta propuesta debe contener el diagrama funcional entregado  (punto 3) y el diagrama funcional propuesto en la publicación de tal manera que no se generen nuevos cargos. Al final haga una comparación de su propuesta con la organización actual investigada en el primer punto.
+### 5. En sus apuntes de clase prepare una propuesta de cambio organizacional, basada en lo publicado como labor administrativa del CIO. Esta propuesta debe contener el diagrama funcional entregado  (punto 3) y el diagrama funcional propuesto en la publicación de tal manera que no se generen nuevos cargos. Al final haga una comparación de su propuesta con la organización actual investigada en el primer punto.
 
 
 ***
