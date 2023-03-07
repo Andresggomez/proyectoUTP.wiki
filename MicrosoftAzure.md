@@ -33,13 +33,13 @@ La seguridad debe estar presente en todos los niveles. Vea cómo bloquear la inf
 ## Microsoft Azure [AZ-500: Protección de los datos y las aplicaciones](https://learn.microsoft.com/es-es/training/paths/secure-your-data-applications/)
 
 ### Módulos.
-
-
+La aplicación que se ejecuta en el acceso de Azure debe bloquear los datos confidenciales. Aprenda a proteger las aplicaciones, el almacenamiento, las bases de datos y los almacenes de claves.
 ***
 
-1. []()
-2. []()
-3. []()
+1. [Implementación y protección de Azure Key Vault]()
+2. [Configuración de las características de seguridad de una aplicación]()
+3. [Implementación de la seguridad de almacenamiento]()
+4. [Configuración y administración de la seguridad de bases de datos SQL]()
 
 ***
 ## Microsoft Azure [AZ-500: Administración de operaciones de seguridad](https://learn.microsoft.com/es-es/training/paths/manage-security-operation/)
