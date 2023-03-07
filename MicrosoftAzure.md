@@ -25,7 +25,7 @@ La seguridad debe estar presente en todos los niveles. Vea cómo bloquear la inf
 
 1. [Implementación de la seguridad perimetral](https://github.com/Andresggomez/proyectoUTP/wiki/implementacion_seguridad_perimetral)
 2. [Configuración de la seguridad de red](https://github.com/Andresggomez/proyectoUTP/wiki/configuracion_seguridad_de_red)
-3. [Configuración y administración de la seguridad del host]()
+3. [Configuración y administración de la seguridad del host](https://github.com/Andresggomez/proyectoUTP/wiki/configuracion_administracion_-seguridad_host)
 4. [Habilitación de la seguridad de contenedores]()
 
 ***
