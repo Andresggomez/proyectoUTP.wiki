@@ -37,7 +37,7 @@ La aplicación que se ejecuta en el acceso de Azure debe bloquear los datos conf
 ***
 
 1. [Implementación y protección de Azure Key Vault](https://github.com/Andresggomez/proyectoUTP/wiki/implementacion_proteccion_azure_key_vault)
-2. [Configuración de las características de seguridad de una aplicación]()
+2. [Configuración de las características de seguridad de una aplicación](https://github.com/Andresggomez/proyectoUTP/wiki/configuracion_caracteristicas_seguridad_aplicacion)
 3. [Implementación de la seguridad de almacenamiento]()
 4. [Configuración y administración de la seguridad de bases de datos SQL]()
 
