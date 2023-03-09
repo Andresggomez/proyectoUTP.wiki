@@ -1,6 +1,6 @@
 # Capítulo 9. Resolución de dirección.
 
-## 9.1 MAC e IP}
+## 9.1 MAC e IP
 MAC e IP son dos protocolos fundamentales utilizados en las redes de computadoras. La dirección física de un dispositivo en una red Ethernet se conoce como la dirección MAC y se utiliza para comunicaciones NIC a NIC en la misma red. Por otro lado, la dirección lógica, conocida como la dirección IP, se utiliza para enviar paquetes desde el dispositivo de origen al dispositivo de destino, ya sea en la misma red o en una red remota.
 
 Cuando un host necesita enviar un mensaje a otro dispositivo en la misma red y solo conoce la dirección IP de destino, necesita conocer la dirección MAC de ese dispositivo. La resolución de direcciones es crítica en estos casos, y las direcciones físicas de capa 2 se utilizan para entregar la trama de enlace de datos con el paquete IP encapsulado de una NIC a otra NIC que está en la misma red.
