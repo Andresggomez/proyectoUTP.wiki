@@ -28,9 +28,9 @@ El proceso de resolución de direcciones en IPv6 ND es similar a ARP en IPv4. Lo
 Para comprender mejor el proceso de detección de vecinos IPv6, se puede utilizar Packet Tracer, un simulador de red. En esta actividad, se recopila información de PDU para comprender cómo funciona el proceso de descubrimiento de vecinos IPv6 en una red simulada. No hay puntuación para esta actividad.
 ***
 
-# - [ ] Packet Tracer 9.2.9 Examinar la tabla ARP
+# Packet Tracer 9.2.9 Examinar la tabla ARP
 
 ***
 
-# - [ ] Packet Tracer 9.3.4 Detección de vecinos IPv6
+# Packet Tracer 9.3.4 Detección de vecinos IPv6
 ***
