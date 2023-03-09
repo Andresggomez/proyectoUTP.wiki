@@ -41,10 +41,10 @@ Los ingenieros de sistemas deben tener conocimiento sobre modelos de comunicaci�
 ## Laboratorios y Packet Tracer : Listado de Prácticas en simulación y físicas
 
 ### Packet Tracer
-- [ ] 1.5.5 Representación de la red
-- [ ] 2.9.1 Configuración básica del switch y del dispositivo final
+- [x] 1.5.5 Representación de la red
+- [x] 2.9.1 Configuración básica del switch y del dispositivo final
 - [ ] 3.5.5 Investigación de los modelos TCP/IP y OSI en acción
-- [ ] 4.6.5 Conecte una LAN cableada e inalámbrica
+- [x] 4.6.5 Conecte una LAN cableada e inalámbrica
 - [ ] 4.7.1 Exploración de la capa física
 - [ ] 9.2.9 Examinar la tabla ARP
 - [ ] 9.3.4 Detección de vecinos IPv6
