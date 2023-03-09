@@ -20,9 +20,9 @@ Los ingenieros de sistemas deben tener conocimiento sobre modelos de comunicaci�
  - [Capítulo 7. Switching Ethernet.](https://github.com/Andresggomez/proyectoUTP/wiki/cap7)
 
 3. **Unidad 3. Comunicación entre redes**
- - Capítulo 8. Capa de red.
- - Capítulo 9. Resolución de dirección.
- - Capítulo 10. Configuración básica de un router.
+ - [Capítulo 8. Capa de red.](https://github.com/Andresggomez/proyectoUTP/wiki/cap8)
+ - [Capítulo 9. Resolución de dirección.](https://github.com/Andresggomez/proyectoUTP/wiki/cap9)
+ - [Capítulo 10. Configuración básica de un router.](https://github.com/Andresggomez/proyectoUTP/wiki/cap10)
 
 4. **Unidad 4. Direccionamiento IP**
  - Capítulo 11. Asignación de direcciones IPv4.
