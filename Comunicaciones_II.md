@@ -36,6 +36,36 @@ Los ingenieros de sistemas deben tener conocimiento sobre modelos de comunicaci�
 6. **Unidad 6. Creación y seguridad de una red pequeña**
  - Capítulo 16. Fundamentos de seguridad de la red.
  - Capítulo 17. Creación una red pequeña.
+***
+
+## Laboratorios y Packet Tracer : Listado de Prácticas en simulación y físicas
+
+### Packet Tracer
+- [ ] 1.5.5 Representación de la red
+- [ ] 2.9.1 Configuración básica del switch y del dispositivo final
+- [ ] 3.5.5 Investigación de los modelos TCP/IP y OSI en acción
+- [ ] 4.6.5 Conecte una LAN cableada e inalámbrica
+- [ ] 4.7.1 Exploración de la capa física
+- [ ] 9.2.9 Examinar la tabla ARP
+- [ ] 9.3.4 Detección de vecinos IPv6
+- [ ] 11.9.3 Práctica de Diseño e Implementación de VLSM
+- [ ] 13.2.7 Utilice Ping y Traceroute para probar la conectividad de red
+- [ ] 14.8.1 Comunicaciones de TCP y UDP
+
+### Laboratorios físicos
+- [ ] 2.9.2 Configuración básica de switch y dispositivo final
+- [ ] 3.7.10 Uso de Wireshark para ver el tráfico de la red 
+- [ ] Construcción cable
+- [ ] 7.2.7 Lab - Ver las direcciones MAC del dispositivo de red
+- [ ] 7.3.7 Lab - Visualización de la tabla de direcciones MAC del switch
+- [ ] 10.4.4 Armar una red con un switch y un router
+- [ ] 11.10.2 Diseño e implementación de un esquema de direccionamiento VLSM
+- [ ] 12.9.2 Configuración de direcciones IPv6 en dispositivos de red
+- [ ] 15.4.8 Observar la resolución de nombres DNS
+- [ ] 16.2.6 Investigación de amenazas de seguridad de red
+- [ ] 16.4.7 Configurar dispositivos de red con SSH
+- [ ] 17.8.1 Diseñar y construir una red de empresa pequeña
+***
 
 ## Objetivos
 
