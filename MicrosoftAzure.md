@@ -45,13 +45,13 @@ La aplicación que se ejecuta en el acceso de Azure debe bloquear los datos conf
 ## Microsoft Azure [AZ-500: Administración de operaciones de seguridad](https://learn.microsoft.com/es-es/training/paths/manage-security-operation/)
 
 ### Módulos.
-
+Una vez que haya implementado y protegido su entorno de Azure, aprenda a supervisar, operar y mejorar continuamente la seguridad de las soluciones.
 
 ***
 
-1. []()
-2. []()
-3. []()
+1. [Configuración y administración de Azure Monitor](https://github.com/Andresggomez/proyectoUTP/wiki/configuracion_administracion_azure_monitor)
+2. [Habilitar y administrar Microsoft Defender para la nube]()
+3. [Configuración y supervisión de Microsoft Sentinel]()
 
 ***
 
