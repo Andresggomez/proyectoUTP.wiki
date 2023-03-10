@@ -50,7 +50,7 @@ Una vez que haya implementado y protegido su entorno de Azure, aprenda a supervi
 ***
 
 1. [Configuración y administración de Azure Monitor](https://github.com/Andresggomez/proyectoUTP/wiki/configuracion_administracion_azure_monitor)
-2. [Habilitar y administrar Microsoft Defender para la nube]()
+2. [Habilitar y administrar Microsoft Defender para la nube](https://github.com/Andresggomez/proyectoUTP/wiki/habilitar_administrar_microsoft_defender_nube)
 3. [Configuración y supervisión de Microsoft Sentinel](https://github.com/Andresggomez/proyectoUTP/wiki/configuracion_supervision_microsoft_entinel)
 
 ***
