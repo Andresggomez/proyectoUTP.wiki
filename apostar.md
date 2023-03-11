@@ -7,6 +7,17 @@
 ## Áreas de investigación, cursos y certificaciones.
 - [Microsoft Azure](https://github.com/Andresggomez/proyectoUTP/wiki/MicrosoftAzure). Ver toda la documentación sobre cada Curso
 ***
+ - Microsoft Azure [Aspectos básicos de Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/paths/endpoint-manager-fundamentals/)
+    - **Módulos de estudio y laboratorios.**
+      - [Introducción a Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/modules/intro-to-endpoint-manager/?ns-enrollment-type=learningpath&ns-enrollment-id=learn.endpoint-manager-fundamentals)
+      - [Protección del entorno de puntos de conexión con Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/modules/protect-endpoints-with-endpoint-manager/?ns-enrollment-type=learningpath&ns-enrollment-id=learn.endpoint-manager-fundamentals)
+      - [Descripción de la administración de dispositivos con Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/modules/manage-devices-with-microsoft-endpoint-manager/?ns-enrollment-type=learningpath&ns-enrollment-id=learn.endpoint-manager-fundamentals)
+      - [Descripción de la administración de aplicaciones con Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/modules/app-management-using-microsoft-endpoint-manager/?ns-enrollment-type=learningpath&ns-enrollment-id=learn.endpoint-manager-fundamentals)
+      - [Descripción de las directivas de acceso condicional con Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/modules/policy-security-management-using-microsoft-endpoint-manager/?ns-enrollment-type=learningpath&ns-enrollment-id=learn.endpoint-manager-fundamentals)
+      - [Análisis y resolución de problemas de cumplimiento de Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/modules/compliance-endpoint-manager/?ns-enrollment-type=learningpath&ns-enrollment-id=learn.endpoint-manager-fundamentals)
+      - [Ventajas de Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/modules/benefits-microsoft-endpoint-manager/?ns-enrollment-type=learningpath&ns-enrollment-id=learn.endpoint-manager-fundamentals)
+
+***
   - Microsoft Azure [AZ-500: Microsoft Azure Security Technologies](https://learn.microsoft.com/es-es/certifications/exams/az-500)
     - **Módulos de estudio y laboratorios.**
       - [AZ-500: Administración de identidades y acceso](https://learn.microsoft.com/es-es/training/paths/manage-identity-access/)
