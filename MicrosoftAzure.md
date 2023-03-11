@@ -1,4 +1,23 @@
+# Microsoft Azure [Aspectos básicos de Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/paths/endpoint-manager-fundamentals/)
+
+
+Esta ruta de aprendizaje lo ayudará a saber cómo administrar y proteger los datos, los dispositivos y las aplicaciones de su organización. En el primer módulo, se explican los productos y servicios que constituyen Microsoft Endpoint Manager, así como el valor que cada uno proporciona. Conocerá el entorno de Endpoint Manager y las plataformas que admite, como iOS, Windows y Android. Dentro de la administración de dispositivos, verá las reglas de seguridad, las directivas de cumplimiento y los derechos de acceso. Para la administración de aplicaciones, aprenderá a asignar, administrar y proteger las aplicaciones. También aprenderá a configurar aplicaciones, proteger los datos de las aplicaciones, administrar la asignación de directivas de aplicaciones e implementar reglas de seguridad para las aplicaciones.
+***
+### Módulos.
+
+El uso de Microsoft Endpoint Manager aporta varias ventajas a su organización. Aquí se explican esas ventajas; por ejemplo, la forma en la que Microsoft Endpoint Manager aumenta la seguridad y la productividad, proporciona flexibilidad y maximiza la inversión.
+***
+ 1. [Introducción a Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/modules/intro-to-endpoint-manager/?ns-enrollment-type=learningpath&ns-enrollment-id=learn.endpoint-manager-fundamentals)
+ 2. [Protección del entorno de puntos de conexión con Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/modules/protect-endpoints-with-endpoint-manager/?ns-enrollment-type=learningpath&ns-enrollment-id=learn.endpoint-manager-fundamentals)
+ 3. [Descripción de la administración de dispositivos con Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/modules/manage-devices-with-microsoft-endpoint-manager/?ns-enrollment-type=learningpath&ns-enrollment-id=learn.endpoint-manager-fundamentals)
+ 4. [Descripción de la administración de aplicaciones con Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/modules/app-management-using-microsoft-endpoint-manager/?ns-enrollment-type=learningpath&ns-enrollment-id=learn.endpoint-manager-fundamentals)
+ 5. [Descripción de las directivas de acceso condicional con Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/modules/policy-security-management-using-microsoft-endpoint-manager/?ns-enrollment-type=learningpath&ns-enrollment-id=learn.endpoint-manager-fundamentals)
+ 6. [Análisis y resolución de problemas de cumplimiento de Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/modules/compliance-endpoint-manager/?ns-enrollment-type=learningpath&ns-enrollment-id=learn.endpoint-manager-fundamentals)
+ 7. [Ventajas de Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/modules/benefits-microsoft-endpoint-manager/?ns-enrollment-type=learningpath&ns-enrollment-id=learn.endpoint-manager-fundamentals)
+***
+
 # Microsoft Azure Examen [AZ-500: Microsoft Azure Security Technologies](https://learn.microsoft.com/es-es/certifications/exams/az-500)
+
 
 El ingeniero de seguridad de Azure implementa, administra y supervisa la seguridad de los recursos de Azure, además de los entornos multinube e híbridos, como parte de una infraestructura de un extremo a otro. Recomiendan componentes y configuraciones de seguridad para proteger la identidad y el acceso, los datos, las aplicaciones y las redes.
 
