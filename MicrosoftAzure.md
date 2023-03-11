@@ -7,7 +7,7 @@ Esta ruta de aprendizaje lo ayudará a saber cómo administrar y proteger los da
 
 El uso de Microsoft Endpoint Manager aporta varias ventajas a su organización. Aquí se explican esas ventajas; por ejemplo, la forma en la que Microsoft Endpoint Manager aumenta la seguridad y la productividad, proporciona flexibilidad y maximiza la inversión.
 ***
- 1. [Introducción a Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/modules/intro-to-endpoint-manager/?ns-enrollment-type=learningpath&ns-enrollment-id=learn.endpoint-manager-fundamentals)
+ 1. [Introducción a Microsoft Endpoint Manager](https://github.com/Andresggomez/proyectoUTP/wiki/introduccion_microsoft_endpoint_manager)
  2. [Protección del entorno de puntos de conexión con Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/modules/protect-endpoints-with-endpoint-manager/?ns-enrollment-type=learningpath&ns-enrollment-id=learn.endpoint-manager-fundamentals)
  3. [Descripción de la administración de dispositivos con Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/modules/manage-devices-with-microsoft-endpoint-manager/?ns-enrollment-type=learningpath&ns-enrollment-id=learn.endpoint-manager-fundamentals)
  4. [Descripción de la administración de aplicaciones con Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/modules/app-management-using-microsoft-endpoint-manager/?ns-enrollment-type=learningpath&ns-enrollment-id=learn.endpoint-manager-fundamentals)
