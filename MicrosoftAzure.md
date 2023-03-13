@@ -11,7 +11,7 @@ El uso de Microsoft Endpoint Manager aporta varias ventajas a su organización. 
  2. [Protección del entorno de puntos de conexión con Microsoft Endpoint Manager](https://github.com/Andresggomez/proyectoUTP/wiki/proteccion_entorno_puntos_conexion_microsoft_endpoint_manager)
  3. [Descripción de la administración de dispositivos con Microsoft Endpoint Manager](https://github.com/Andresggomez/proyectoUTP/wiki/administracion_dispositivos_microsoft_endpoint_manager)
  4. [Descripción de la administración de aplicaciones con Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/modules/app-management-using-microsoft-endpoint-manager/?ns-enrollment-type=learningpath&ns-enrollment-id=learn.endpoint-manager-fundamentals)
- 5. [Descripción de las directivas de acceso condicional con Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/modules/policy-security-management-using-microsoft-endpoint-manager/?ns-enrollment-type=learningpath&ns-enrollment-id=learn.endpoint-manager-fundamentals)
+ 5. [Descripción de las directivas de acceso condicional con Microsoft Endpoint Manager](https://github.com/Andresggomez/proyectoUTP/wiki/descripcion_directivas_acceso_condicional_microsoft_endpoint_manager)
  6. [Análisis y resolución de problemas de cumplimiento de Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/modules/compliance-endpoint-manager/?ns-enrollment-type=learningpath&ns-enrollment-id=learn.endpoint-manager-fundamentals)
  7. [Ventajas de Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/modules/benefits-microsoft-endpoint-manager/?ns-enrollment-type=learningpath&ns-enrollment-id=learn.endpoint-manager-fundamentals)
 ***
