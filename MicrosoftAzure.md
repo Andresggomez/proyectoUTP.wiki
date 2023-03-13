@@ -12,7 +12,7 @@ El uso de Microsoft Endpoint Manager aporta varias ventajas a su organización. 
  3. [Descripción de la administración de dispositivos con Microsoft Endpoint Manager](https://github.com/Andresggomez/proyectoUTP/wiki/administracion_dispositivos_microsoft_endpoint_manager)
  4. [Descripción de la administración de aplicaciones con Microsoft Endpoint Manager](https://github.com/Andresggomez/proyectoUTP/wiki/descripcion_administraci%C3%B3n_aplicaciones_microsoft_endpoint_manager)
  5. [Descripción de las directivas de acceso condicional con Microsoft Endpoint Manager](https://github.com/Andresggomez/proyectoUTP/wiki/descripcion_directivas_acceso_condicional_microsoft_endpoint_manager)
- 6. [Análisis y resolución de problemas de cumplimiento de Microsoft Endpoint Manager]()
+ 6. [Análisis y resolución de problemas de cumplimiento de Microsoft Endpoint Manager](https://github.com/Andresggomez/proyectoUTP/wiki/analisis_resolucion_problemas_cumplimiento_microsoft_endpoint_manager)
  7. [Ventajas de Microsoft Endpoint Manager](https://github.com/Andresggomez/proyectoUTP/wiki/ventajas_microsoft_endpoint_manager)
 ***
 
