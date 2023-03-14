@@ -142,8 +142,7 @@ Un UPS (Sistema de Alimentación Ininterrumpida) proporciona energía de respald
 En estos casos, tener un UPS puede ser una necesidad crítica para garantizar la continuidad del negocio y evitar la pérdida de datos. Sin embargo, en hogares o entornos donde los equipos no son críticos, un UPS puede no ser necesario.
 ***
 
-### 16. Referente a como se deben distribuir los circuitos eléctricos en el centro. Observe [Diagrama Unifilar]
-(https://plataforma.utp.edu.co/mod/url/view.php?id=4144)
+### 16. Referente a como se deben distribuir los circuitos eléctricos en el centro. Observe [Diagrama Unifilar](https://plataforma.utp.edu.co/mod/url/view.php?id=4144)
 Es importante tener en cuenta que la distribución de los circuitos eléctricos en un centro de TI puede variar según el tamaño del centro, la cantidad de equipos y la carga eléctrica que se les va a demandar. Por ello, se recomienda que un electricista calificado realice la instalación eléctrica y el diseño del diagrama unifilar.
 ***
 
