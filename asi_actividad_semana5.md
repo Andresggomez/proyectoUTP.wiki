@@ -115,23 +115,72 @@ Los equipos de acondicionamiento de voltaje (EAV) son dispositivos que se utiliz
 4. CORTAPICOS
 ***
 
-### 14. Componentes internas de una [UPS](https://plataforma.utp.edu.co/mod/url/view.php?id=4146).(Posibles puntos de falla)
+### 14. Componentes internas de una [UPS](https://plataforma.utp.edu.co/mod/url/view.php?id=4146). (Posibles puntos de falla)
+Las posibles puntos de falla de las componentes internas de una UPS (Sistema de Alimentación Ininterrumpida) pueden variar dependiendo del modelo y la marca de la UPS. Sin embargo, aquí hay algunas posibles causas de fallas que se aplican a muchas UPS:
+
+1. Problemas de alimentación eléctrica: las fluctuaciones en el suministro de energía eléctrica pueden causar fallas en la UPS, especialmente si el voltaje de entrada está por encima o por debajo de los rangos aceptables de la UPS.
+
+2. Baterías agotadas: la batería de la UPS es esencial para mantener la energía en caso de una interrupción del suministro eléctrico. Las baterías pueden agotarse o fallar después de un uso prolongado o debido a condiciones ambientales adversas, como altas temperaturas.
+
+3. Sobrecarga: las UPS tienen una capacidad de carga máxima, y si se supera, puede causar una falla en la UPS.
+
+4. Fallo del ventilador: las UPS generan calor durante su funcionamiento, y el ventilador interno ayuda a mantener una temperatura segura. Si el ventilador falla, la temperatura interna de la UPS puede aumentar y causar una falla en el sistema.
+
+5. Problemas de cableado: un cableado incorrecto o defectuoso puede causar fallas en la UPS.
+
+6. Problemas de componentes internos: los componentes internos de la UPS, como el inversor, el rectificador o el regulador, pueden fallar debido a problemas de fabricación o desgaste normal.
+
+Es importante que las UPS se mantengan y se revisen regularmente para evitar fallos en el suministro de energía críticos y asegurarse de que los equipos conectados estén protegidos adecuadamente.
 ***
 
 ### 15. Todos los equipos deben tener UPS. Porque si / no
+Un UPS (Sistema de Alimentación Ininterrumpida) proporciona energía de respaldo en caso de una interrupción en el suministro eléctrico. Es especialmente útil en entornos donde la pérdida de datos o la interrupción del funcionamiento del equipo son inaceptables, como en servidores, sistemas de almacenamiento de datos, redes informáticas críticas, centros de datos y otros entornos empresariales.
+
+En estos casos, tener un UPS puede ser una necesidad crítica para garantizar la continuidad del negocio y evitar la pérdida de datos. Sin embargo, en hogares o entornos donde los equipos no son críticos, un UPS puede no ser necesario.
 ***
 
-### 16. Referente a como se deben distribuir los circuitos eléctricos en el centro. (Observe [Diagrama Unifilar(https://plataforma.utp.edu.co/mod/url/view.php?id=4144))
+### 16. Referente a como se deben distribuir los circuitos eléctricos en el centro. Observe [Diagrama Unifilar]
+(https://plataforma.utp.edu.co/mod/url/view.php?id=4144)
+Es importante tener en cuenta que la distribución de los circuitos eléctricos en un centro de TI puede variar según el tamaño del centro, la cantidad de equipos y la carga eléctrica que se les va a demandar. Por ello, se recomienda que un electricista calificado realice la instalación eléctrica y el diseño del diagrama unifilar.
 ***
 
 ### 17. Que es una protección termomagnética. (Observe Diagrama Unifilar)
+Una protección termomagnética es un dispositivo de seguridad utilizado en circuitos eléctricos para proteger los cables y equipos eléctricos de posibles sobrecargas o cortocircuitos. Esta protección combina dos tipos de dispositivos de seguridad eléctrica: un interruptor termomagnético y un interruptor magnético.
+
+El interruptor termomagnético es capaz de detectar y desconectar el circuito eléctrico en caso de que haya una sobrecarga de corriente, es decir, cuando la corriente eléctrica que circula por el circuito excede el valor nominal que puede soportar el cable o el equipo eléctrico. El interruptor termomagnético utiliza una pastilla térmica que se deforma por efecto del calor generado por la sobrecarga eléctrica y desactiva el circuito.
 ***
 
 ### 18. Que es un polo a tierra y sus funciones
+Un polo a tierra es una conexión eléctrica que se realiza entre un equipo o aparato eléctrico y la tierra, con el objetivo de proporcionar una vía de escape para la corriente eléctrica que pueda presentarse en caso de una falla o cortocircuito en el sistema eléctrico.
+
+La función principal del polo a tierra es proteger a las personas y los equipos eléctricos de posibles descargas eléctricas. Si se produce una falla en el aislamiento eléctrico del equipo, y se genera un contacto entre los conductores eléctricos y el chasis o la carcasa del equipo, el polo a tierra permite que la corriente eléctrica fluya hacia la tierra, en lugar de pasar a través del cuerpo de una persona o del equipo, lo que puede causar lesiones graves o incluso la muerte.
+
+**En resumen, las funciones principales del polo a tierra son:**
+
+1. Proteger a las personas de descargas eléctricas.
+2. Proteger a los equipos eléctricos de daños y fallas.
+3. Reducir el ruido eléctrico en los equipos.
 ***
 
 ### 19. En edificaciones donde no es posible el polo a tierra que se hace.
+Es importante contar con un sistema de puesta a tierra en cualquier tipo de edificación, ya que ayuda a proteger a las personas y equipos eléctricos de posibles fallas en el suministro eléctrico.
+
+Si en una edificación no es posible instalar un polo a tierra, es importante considerar otras alternativas para garantizar la seguridad eléctrica. Una opción es la instalación de dispositivos de protección contra sobretensiones, que pueden ayudar a disminuir el riesgo de daños a los equipos eléctricos y electrodomésticos.
+
+También es posible considerar la instalación de sistemas de aislamiento eléctrico, como transformadores de aislamiento o convertidores de frecuencia, para reducir el riesgo de fallas eléctricas.
 ***
 
 ### 20. Describa las principales [premisas de diseño](https://plataforma.utp.edu.co/mod/url/view.php?id=4142) en acondicionamiento eléctrico.
+
+Para el acondicionamiento eléctrico existen varias premisas de diseño que se deben seguir para una correcta instalación de los equipos, su funcionamiento y ademas la protección de estos dispositivos, las siguientes recomendaciones son ideales para proteger los recursos de la organización
+
+1. Un puesto de trabajo debe estar regulado por una toma eléctrica conectada a una UPS y otra en una toma eléctrica normal o no regulada
+
+2. Máximo 6 tomas eléctricas por circuito de para la red regulada
+
+3. Máximo 7 tomas eléctricas normales por cada circuito normal
+
+4. Un tablero parcial regulado y normal por piso
+
+5. Una UPS dimensionada para un consumo de 250-300 VA por estación de trabajo
 ***
