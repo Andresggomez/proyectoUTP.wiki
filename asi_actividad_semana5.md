@@ -1,6 +1,9 @@
 ### Prepare un archivo word y envíe aquí:  Edgar Andrés Guarín G. 1335279681
 
 ### Resumen del  caso de estudio Alcaldía de Pereira : SOBRE ACONDICIONAMIENTO EN CENTROS DE SERVICIOS
+
+### Caso de estudio APOSTAR:
+> En las instalaciones de esta organización en ese tiempo el edificio compartía las el área de trabajo con un hotel, y durante un evento los inquilinos manipularon el cuadro eléctrico de todo el edificio dando así a cortes en la energía y los servidores centrales de apostar presentaron interrupción de electricidad ocasionando así problemas con el servidor pues no pudo volver a levantar, se contactan el equipo de sistemas de la alcaldía de Pereira para ver si podrían ayudar con este problema en restaurar el servidor central.
 ***
 
 ### Observe los temas publicados: 
