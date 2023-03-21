@@ -24,6 +24,8 @@ Los ingenieros de sistemas deben tener conocimiento sobre modelos de comunicaci�
  - [Capítulo 9. Resolución de dirección.](https://github.com/Andresggomez/proyectoUTP/wiki/cap9)
  - [Capítulo 10. Configuración básica de un router.](https://github.com/Andresggomez/proyectoUTP/wiki/cap10)
 
+### - [Guía para configurar un red domestica](https://github.com/Andresggomez/proyectoUTP/wiki/configurarlan)
+
 ### 4. **Unidad 4. Direccionamiento IP**
  - [Capítulo 11. Asignación de direcciones IPv4.](https://github.com/Andresggomez/proyectoUTP/wiki/cap11)
  - [Capítulo 12. Asignación de direcciones IPv6.](https://github.com/Andresggomez/proyectoUTP/wiki/cap12)
@@ -48,17 +50,21 @@ Los ingenieros de sistemas deben tener conocimiento sobre modelos de comunicaci�
 - [ ] 4.7.1 Exploración de la capa física
 - [ ] 9.2.9 Examinar la tabla ARP
 - [ ] 9.3.4 Detección de vecinos IPv6
+### Parcial I
+***
 - [ ] 11.9.3 Práctica de Diseño e Implementación de VLSM
 - [ ] 13.2.7 Utilice Ping y Traceroute para probar la conectividad de red
 - [ ] 14.8.1 Comunicaciones de TCP y UDP
 
 ### Laboratorios físicos
-- [ ] 2.9.2 Configuración básica de switch y dispositivo final
+- [x] 2.9.2 Configuración básica de switch y dispositivo final
 - [ ] 3.7.10 Uso de Wireshark para ver el tráfico de la red 
-- [ ] Construcción cable
-- [ ] 7.2.7 Lab - Ver las direcciones MAC del dispositivo de red
-- [ ] 7.3.7 Lab - Visualización de la tabla de direcciones MAC del switch
+- [x] Construcción cable
+- [ ] 7.2.7 Ver las direcciones MAC del dispositivo de red
+- [ ] 7.3.7 Visualización de la tabla de direcciones MAC del switch
 - [ ] 10.4.4 Armar una red con un switch y un router
+### Parcial I
+***
 - [ ] 11.10.2 Diseño e implementación de un esquema de direccionamiento VLSM
 - [ ] 12.9.2 Configuración de direcciones IPv6 en dispositivos de red
 - [ ] 15.4.8 Observar la resolución de nombres DNS
