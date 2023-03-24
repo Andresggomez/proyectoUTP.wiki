@@ -5,6 +5,13 @@
 ***
 
 ## Áreas de investigación, cursos y certificaciones.
+
+- [Control de versiones usando Git GitHub](https://github.com/Andresggomez/proyectoUTP/wiki/git). Ver toda la documentación sobre cada Curso
+  - **Módulos de estudio .**
+    - [Introducción al control de versiones con Git](https://learn.microsoft.com/es-es/training/paths/intro-to-vc-git/)
+    - []()
+
+***
 - [Microsoft Azure](https://github.com/Andresggomez/proyectoUTP/wiki/MicrosoftAzure). Ver toda la documentación sobre cada Curso
 ***
  - Microsoft Azure [Aspectos básicos de Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/paths/endpoint-manager-fundamentals/)
