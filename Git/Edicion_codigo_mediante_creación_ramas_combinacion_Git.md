@@ -22,4 +22,4 @@ Para crear una rama, se utiliza el comando **```git branch```**, y para cambiar 
 Una vez que se ha terminado de trabajar en una rama, se puede combinar con la rama principal utilizando el comando **```git merge```**. Después de usar estos comandos y resolver los conflictos de combinación, todos los cambios de la rama se encuentran en la rama principal.
 
 El objetivo final es permitir que los desarrolladores trabajen sin interferir unos con otros y terminar con una rama principal que represente los mejores esfuerzos de todos los implicados. Git permite la creación de una rama muy rápida y la conmutación de ramas también es rápida. La combinación en Git no es tan simple, pero es sencilla y a menudo totalmente automática.
-***
+*** 
