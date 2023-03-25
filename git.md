@@ -9,5 +9,5 @@ Git es la herramienta principal de control de versiones, y es esencial para los 
 1. [Introducción a Git](https://github.com/Andresggomez/proyectoUTP/wiki/introduccion_Git#)
 2. [Procedimientos para crear y modificar un proyecto de Git](https://github.com/Andresggomez/proyectoUTP/wiki/crear_modificar_proyecto_Git#)
 3. [Colaboración con Git](https://github.com/Andresggomez/proyectoUTP/wiki/colaboraci%C3%B3n_con_Git#)
-4. [Edición de código mediante creación de ramas y combinación en Git]()
+4. [Edición de código mediante creación de ramas y combinación en Git](https://github.com/Andresggomez/proyectoUTP/wiki/git#introducci%C3%B3n-al-control-de-versiones-con-git)
 ***
