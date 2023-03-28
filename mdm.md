@@ -14,4 +14,4 @@ https://wip.mam.manage.microsoft.com/Enroll
 
 ## Conexión del dispositivo basado en Windows 10 para que funcione mediante un vínculo profundo
 
-ms-device-enrollment:?mode=mdm&username=pruebas.tecnologia@apostar.com.co&servername=https://apostar.com.co
+ms-device-enrollment:?mode=mdm&username=@apostar.com.co&servername=https://apostar.com.co&ownership=3
