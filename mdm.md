@@ -15,3 +15,18 @@ https://wip.mam.manage.microsoft.com/Enroll
 ## Conexión del dispositivo basado en Windows 10 para que funcione mediante un vínculo profundo
 
 ms-device-enrollment:?mode=mdm&username=@apostar.com.co&servername=https://apostar.com.co&ownership=3
+
+***
+
+## Opción 3. PowerShell El dispositivo comenzará a inscribirse en MDM/Intune/Endpoint Manager.
+
+```
+$registryPath = "HKLM:\SOFTWARE\Policies\Microsoft\Windows\CurrentVersion\MDM"
+New-Item -Path $registryPath
+$Name = "AutoEnrollMDM"
+$Name2 = "UseAADCredentialType"
+$value = "1"
+new-ItemProperty -Path $registryPath -Name $name -Value $value -PropertyType DWORD -Force | Out-Null
+new-ItemProperty -Path $registryPath -Name $name2 -Value $value -PropertyType DWORD -Force | Out-Null
+gpupdate /force
+```
