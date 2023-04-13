@@ -47,7 +47,7 @@ Los ingenieros de sistemas deben tener conocimiento sobre modelos de comunicaci�
 - [x] 2.9.1 Configuración básica del switch y del dispositivo final
 - [ ] 3.5.5 Investigación de los modelos TCP/IP y OSI en acción
 - [x] 4.6.5 Conecte una LAN cableada e inalámbrica
-- [ ] 4.7.1 Exploración de la capa física
+- [x] 4.7.1 Exploración de la capa física
 - [ ] 9.2.9 Examinar la tabla ARP
 - [ ] 9.3.4 Detección de vecinos IPv6
 ### Parcial I
@@ -60,7 +60,7 @@ Los ingenieros de sistemas deben tener conocimiento sobre modelos de comunicaci�
 - [x] 2.9.2 Configuración básica de switch y dispositivo final
 - [ ] 3.7.10 Uso de Wireshark para ver el tráfico de la red 
 - [x] Construcción cable
-- [ ] 7.2.7 Ver las direcciones MAC del dispositivo de red
+- [x] 7.2.7 Ver las direcciones MAC del dispositivo de red
 - [ ] 7.3.7 Visualización de la tabla de direcciones MAC del switch
 - [ ] 10.4.4 Armar una red con un switch y un router
 ### Parcial I
