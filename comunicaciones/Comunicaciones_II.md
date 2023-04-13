@@ -42,7 +42,7 @@ Los ingenieros de sistemas deben tener conocimiento sobre modelos de comunicaci�
 
 ## Laboratorios y Packet Tracer : Listado de Prácticas en simulación y físicas
 
-### Packet Tracer
+### Packet Tracer del Parcial I
 - [x] 1.5.5 Representación de la red
 - [x] 2.9.1 Configuración básica del switch y del dispositivo final
 - [ ] 3.5.5 Investigación de los modelos TCP/IP y OSI en acción
@@ -50,21 +50,23 @@ Los ingenieros de sistemas deben tener conocimiento sobre modelos de comunicaci�
 - [x] 4.7.1 Exploración de la capa física
 - [ ] 9.2.9 Examinar la tabla ARP
 - [ ] 9.3.4 Detección de vecinos IPv6
-### Parcial I
+
 ***
+### Packet Tracer del Parcial II
 - [ ] 11.9.3 Práctica de Diseño e Implementación de VLSM
 - [ ] 13.2.7 Utilice Ping y Traceroute para probar la conectividad de red
 - [ ] 14.8.1 Comunicaciones de TCP y UDP
 
-### Laboratorios físicos
+### Laboratorios físicos del Parcial I
 - [x] 2.9.2 Configuración básica de switch y dispositivo final
 - [ ] 3.7.10 Uso de Wireshark para ver el tráfico de la red 
 - [x] Construcción cable
 - [x] 7.2.7 Ver las direcciones MAC del dispositivo de red
 - [ ] 7.3.7 Visualización de la tabla de direcciones MAC del switch
 - [ ] 10.4.4 Armar una red con un switch y un router
-### Parcial I
+
 ***
+Laboratorios físicos del Parcial II
 - [ ] 11.10.2 Diseño e implementación de un esquema de direccionamiento VLSM
 - [ ] 12.9.2 Configuración de direcciones IPv6 en dispositivos de red
 - [ ] 15.4.8 Observar la resolución de nombres DNS
