@@ -1,7 +1,21 @@
 # Examen MD-102: [Administrador de puntos de conexión (beta)](https://learn.microsoft.com/es-es/certifications/exams/md-102)
 
+Se encargan de administrar la identidad, seguridad, acceso, directivas, actualizaciones y aplicaciones en los puntos de conexión, y pueden implementar soluciones para una implementación y administración eficientes de puntos de conexión en varios sistemas operativos, plataformas y tipos de dispositivo.
 
+Además, son responsables de implementar y administrar puntos de conexión a escala mediante herramientas como Microsoft Intune, Windows 365, Windows Autopilot, Microsoft Defender para punto de conexión y Azure Active Directory (Azure AD), que es parte de Microsoft Entra. Trabajan con otros administradores, como los arquitectos, los administradores de Microsoft 365 y los administradores de seguridad, para planear e implementar una estrategia de área de trabajo moderna que satisfaga las necesidades empresariales de una organización.
+***
+### Módulos.
+Los candidatos a este examen tienen experiencia con las tecnologías de Azure AD y Microsoft 365, incluida Intune. Deben tener aptitudes y experiencia sólidas en la implementación, configuración y mantenimiento de dispositivos con cliente Windows y ajenos a Windows.
 
+ 1. [MD-102 Exploración de la administración de puntos de conexión]()
+ 2. [MD-102 Ejecución de la inscripción de dispositivos]()
+ 3. [MD-102 Examine application management]()
+ 4. [MD-102 Administración de la autenticación y del cumplimiento]()
+ 5. [MD-102 Manage endpoint security]()
+ 6. [MD-102 Implementación mediante herramientas basadas en el entorno local]()
+ 7. [MD-102 Implementación mediante herramientas basadas en la nube]()
+
+***
 
 # Microsoft Azure [Aspectos básicos de Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/paths/endpoint-manager-fundamentals/)
 
