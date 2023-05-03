@@ -1,3 +1,8 @@
+# Examen MD-102: [Administrador de puntos de conexión (beta)](https://learn.microsoft.com/es-es/certifications/exams/md-102)
+
+
+
+
 # Microsoft Azure [Aspectos básicos de Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/paths/endpoint-manager-fundamentals/)
 
 
