@@ -1,4 +1,5 @@
-## A) Un resumen sobre el procedimiento para gobierno en claves de acceso administrativos. : Durante esta caso de estudio se da a conocer como una sola persona al tener las claves de acceso a un proceso critico de la organización y que al no estar contento con sus pagos y ser el unico con estas claves, perjudico a la organización, por esto se debe de tener unas politicas sobre claves de acceso a procesos críticos y tener la capacidad para generar o recuperar estas contraseñas. 
+## A) Un resumen sobre el procedimiento para gobierno en claves de acceso administrativos. : 
+Durante esta caso de estudio se da a conocer como una sola persona al tener las claves de acceso a un proceso critico de la organización y que al no estar contento con sus pagos y ser el unico con estas claves, perjudico a la organización, por esto se debe de tener unas politicas sobre claves de acceso a procesos críticos y tener la capacidad para generar o recuperar estas contraseñas. 
 
 ## B) Resolver el siguiente cuestionario basado en el documento "MEJORANDO EL DESEMPEÑO DEL SISTEMA"
 
@@ -76,5 +77,7 @@ Enviar la salida al ejecutar scritp1.
 ### Al ejecutar el script1 se imprimirá lo siguiente:
 
 script1
+
 script1 62472 pagos muchos
+
 script1 62475 dinero menos
