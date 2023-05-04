@@ -63,12 +63,12 @@ Los ingenieros de sistemas deben tener conocimiento sobre modelos de comunicaci�
 - [x] Construcción cable
 - [x] 7.2.7 Ver las direcciones MAC del dispositivo de red
 - [ ] 7.3.7 Visualización de la tabla de direcciones MAC del switch
-- [ ] 10.4.4 Armar una red con un switch y un router
+- [x] 10.4.4 Armar una red con un switch y un router
 
 ***
 Laboratorios físicos del Parcial II
-- [ ] 11.10.2 Diseño e implementación de un esquema de direccionamiento VLSM
-- [ ] 12.9.2 Configuración de direcciones IPv6 en dispositivos de red
+- [x] 11.10.2 Diseño e implementación de un esquema de direccionamiento VLSM
+- [x] 12.9.2 Configuración de direcciones IPv6 en dispositivos de red
 - [ ] 15.4.8 Observar la resolución de nombres DNS
 - [ ] 16.2.6 Investigación de amenazas de seguridad de red
 - [ ] 16.4.7 Configurar dispositivos de red con SSH
