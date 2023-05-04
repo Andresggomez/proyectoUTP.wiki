@@ -7,13 +7,17 @@ Además, son responsables de implementar y administrar puntos de conexión a esc
 ### Módulos.
 Los candidatos a este examen tienen experiencia con las tecnologías de Azure AD y Microsoft 365, incluida Intune. Deben tener aptitudes y experiencia sólidas en la implementación, configuración y mantenimiento de dispositivos con cliente Windows y ajenos a Windows.
 
- 1. [MD-102 Exploración de la administración de puntos de conexión]()
- 2. [MD-102 Ejecución de la inscripción de dispositivos]()
- 3. [MD-102 Examine application management]()
- 4. [MD-102 Administración de la autenticación y del cumplimiento]()
- 5. [MD-102 Manage endpoint security]()
- 6. [MD-102 Implementación mediante herramientas basadas en el entorno local]()
- 7. [MD-102 Implementación mediante herramientas basadas en la nube]()
+### 1. [MD-102 Exploración de la administración de puntos de conexión](#)
+   * 1.1 [Exploración de Enterprise Desktop](https://github.com/Andresggomez/proyectoUTP/wiki/exploracion_enterprise_desktop)
+   * 1.2 [Exploración de ediciones de Windows](https://github.com/Andresggomez/proyectoUTP/wiki/exploración_ediciones_windows)
+   * 1.3 [Descripción de Azure Active Directory](https://github.com/Andresggomez/proyectoUTP/wiki/descripción_azure_ad)
+   * 1.4 [Administración de identidades de Azure Active Directory](https://github.com/Andresggomez/proyectoUTP/wiki/administración_identidades_Azure)
+### 2. [MD-102 Ejecución de la inscripción de dispositivos](#)
+### 3. [MD-102 Examine application management](#)
+### 4. [MD-102 Administración de la autenticación y del cumplimiento](#)
+### 5. [MD-102 Manage endpoint security](#)
+### 6. [MD-102 Implementación mediante herramientas basadas en el entorno local](#)
+### 7. [MD-102 Implementación mediante herramientas basadas en la nube](#)
 
 ***
 
