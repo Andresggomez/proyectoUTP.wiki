@@ -16,11 +16,17 @@ Los candidatos a este examen tienen experiencia con las tecnologías de Azure AD
    * 2.1 [Administración de la autenticación de dispositivos](https://github.com/Andresggomez/proyectoUTP/wiki/administracion_autenticación_dispositivos)
    * 2.2 [Inscripción de dispositivos mediante Microsoft Configuration Manager](https://github.com/Andresggomez/proyectoUTP/wiki/inscripcion_dispositivos_mediante_microsoft_configuration_manager)
    * 2.3 [Inscripción de dispositivos mediante Microsoft Intune](https://github.com/Andresggomez/proyectoUTP/wiki/inscripcion_dispositivos_mediante_microsoft_intune)
-### 3. [MD-102 Examine application management](#)
-### 4. [MD-102 Administración de la autenticación y del cumplimiento](#)
-### 5. [MD-102 Manage endpoint security](#)
-### 6. [MD-102 Implementación mediante herramientas basadas en el entorno local](#)
-### 7. [MD-102 Implementación mediante herramientas basadas en la nube](#)
+
+### 3. [MD-102 Configuración de perfiles para usuarios y dispositivos](#)
+   * 3.1 [Ejecución de perfiles de dispositivo](https://github.com/Andresggomez/proyectoUTP/wiki/ejecucion_perfiles_dispositivo)
+   * 3.2 [Supervisión de perfiles de dispositivo](https://github.com/Andresggomez/proyectoUTP/wiki/supervision_perfile_dispositivo)
+   * 3.3 [Mantenimiento de perfiles de usuario](https://github.com/Andresggomez/proyectoUTP/wiki/mantenimiento_perfiles_usuario)
+
+### 4. [MD-102 Examine application management](#)
+### 5. [MD-102 Administración de la autenticación y del cumplimiento](#)
+### 6. [MD-102 Manage endpoint security](#)
+### 7. [MD-102 Implementación mediante herramientas basadas en el entorno local](#)
+### 8. [MD-102 Implementación mediante herramientas basadas en la nube](#)
 
 ***
 
