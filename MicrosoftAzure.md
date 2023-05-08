@@ -23,6 +23,9 @@ Los candidatos a este examen tienen experiencia con las tecnologías de Azure AD
    * 3.3 [Mantenimiento de perfiles de usuario](https://github.com/Andresggomez/proyectoUTP/wiki/mantenimiento_perfiles_usuario)
 
 ### 4. [MD-102 Examine application management](#)
+   * 4.1 [Ejecución de la administración de aplicaciones móviles](https://github.com/Andresggomez/proyectoUTP/wiki/ejecución_administracion_aplicaciones_moviles)
+   * 4.2 [Implementación y actualización de aplicaciones](https://github.com/Andresggomez/proyectoUTP/wiki/implementacion_actualizacion_aplicaciones)
+   * 4.3 [Administrar aplicaciones de punto de conexión](https://github.com/Andresggomez/proyectoUTP/wiki/administrar_aplicaciones_punto_deconexión)
 ### 5. [MD-102 Administración de la autenticación y del cumplimiento](#)
 ### 6. [MD-102 Manage endpoint security](#)
 ### 7. [MD-102 Implementación mediante herramientas basadas en el entorno local](#)
