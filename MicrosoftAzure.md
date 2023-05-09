@@ -12,6 +12,7 @@ Los candidatos a este examen tienen experiencia con las tecnologías de Azure AD
    * 1.2 [Exploración de ediciones de Windows](https://github.com/Andresggomez/proyectoUTP/wiki/exploración_ediciones_windows)
    * 1.3 [Descripción de Azure Active Directory](https://github.com/Andresggomez/proyectoUTP/wiki/descripción_azure_ad)
    * 1.4 [Administración de identidades de Azure Active Directory](https://github.com/Andresggomez/proyectoUTP/wiki/administración_identidades_Azure)
+
 ### 2. [MD-102 Ejecución de la inscripción de dispositivos](#)
    * 2.1 [Administración de la autenticación de dispositivos](https://github.com/Andresggomez/proyectoUTP/wiki/administracion_autenticación_dispositivos)
    * 2.2 [Inscripción de dispositivos mediante Microsoft Configuration Manager](https://github.com/Andresggomez/proyectoUTP/wiki/inscripcion_dispositivos_mediante_microsoft_configuration_manager)
@@ -26,9 +27,17 @@ Los candidatos a este examen tienen experiencia con las tecnologías de Azure AD
    * 4.1 [Ejecución de la administración de aplicaciones móviles](https://github.com/Andresggomez/proyectoUTP/wiki/ejecución_administracion_aplicaciones_moviles)
    * 4.2 [Implementación y actualización de aplicaciones](https://github.com/Andresggomez/proyectoUTP/wiki/implementacion_actualizacion_aplicaciones)
    * 4.3 [Administrar aplicaciones de punto de conexión](https://github.com/Andresggomez/proyectoUTP/wiki/administrar_aplicaciones_punto_deconexión)
+
 ### 5. [MD-102 Administración de la autenticación y del cumplimiento](#)
+   * 5.1 [Protección de identidades en Azure Active Directory](https://github.com/Andresggomez/proyectoUTP/wiki/[proteccion_identidades_azuread)
+   * 5.2 [Habilitación del acceso organizativo](https://github.com/Andresggomez/proyectoUTP/wiki/habilitacion_acceso_organizativo)
+   * 5.3 [Implementación del cumplimiento de los dispositivos](https://github.com/Andresggomez/proyectoUTP/wiki/implementacion_cumplimiento_dispositivos)
+   * 5.4 [Generación de informes de inventario y cumplimiento](https://github.com/Andresggomez/proyectoUTP/wiki/generacion_informes_inventario_cumplimiento)
+
 ### 6. [MD-102 Manage endpoint security](#)
+
 ### 7. [MD-102 Implementación mediante herramientas basadas en el entorno local](#)
+
 ### 8. [MD-102 Implementación mediante herramientas basadas en la nube](#)
 
 ***
