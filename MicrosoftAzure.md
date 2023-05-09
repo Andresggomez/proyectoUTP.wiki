@@ -29,7 +29,7 @@ Los candidatos a este examen tienen experiencia con las tecnologías de Azure AD
    * 4.3 [Administrar aplicaciones de punto de conexión](https://github.com/Andresggomez/proyectoUTP/wiki/administrar_aplicaciones_punto_deconexión)
 
 ### 5. [MD-102 Administración de la autenticación y del cumplimiento](#)
-   * 5.1 [Protección de identidades en Azure Active Directory](https://github.com/Andresggomez/proyectoUTP/wiki/[proteccion_identidades_azuread)
+   * 5.1 [Protección de identidades en Azure Active Directory](https://github.com/Andresggomez/proyectoUTP/wiki/proteccion_identidades_azuread)
    * 5.2 [Habilitación del acceso organizativo](https://github.com/Andresggomez/proyectoUTP/wiki/habilitacion_acceso_organizativo)
    * 5.3 [Implementación del cumplimiento de los dispositivos](https://github.com/Andresggomez/proyectoUTP/wiki/implementacion_cumplimiento_dispositivos)
    * 5.4 [Generación de informes de inventario y cumplimiento](https://github.com/Andresggomez/proyectoUTP/wiki/generacion_informes_inventario_cumplimiento)
