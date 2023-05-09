@@ -33,7 +33,7 @@ Probablemente disponga de tecnologías que se pueden usar para implementar conex
 Al preparar la implementación de VPN de Always On, asegúrese de que dispone de los siguientes componentes:
 
 * Infraestructura de dominio de Active Directory, incluidos uno o varios servidores del Sistema de nombres de dominio (DNS). Se requieren zonas del Sistema de nombres de dominio (DNS) internas y externas, lo que supone que la zona interna es un subdominio delegado de la zona externa (por ejemplo, corp.contoso.com y contoso.com).
-* * Infraestructura de clave pública (PKI) basada en Active Directory y Servicios de certificados de Active Directory (AD CS).
+* Infraestructura de clave pública (PKI) basada en Active Directory y Servicios de certificados de Active Directory (AD CS).
 * Un servidor, ya existente o nuevo, para instalar el servidor de directivas de redes (NPS). Si ya tiene servidores NPS en la red, puede modificar una configuración de servidor NPS existente en lugar de agregar un nuevo servidor.
 * Acceso remoto como servidor VPN de puerta de enlace RAS con características que admiten conexiones VPN IKEv2 y enrutamiento LAN.
 * Red perimetral que incluye dos firewalls. Asegúrese de que sus firewalls permitan el tráfico necesario para que las comunicaciones VPN y RADIUS funcionen correctamente.
