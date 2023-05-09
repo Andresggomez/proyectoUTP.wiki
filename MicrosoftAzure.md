@@ -37,6 +37,9 @@ Los candidatos a este examen tienen experiencia con las tecnologías de Azure AD
 ### 6. [MD-102 Manage endpoint security](#)
 
 ### 7. [MD-102 Implementación mediante herramientas basadas en el entorno local](#)
+   * 7.1 [Evaluación de la preparación de la implementación](https://github.com/Andresggomez/proyectoUTP/wiki/evaluacion_preparacion_implementacion)
+   * 7.2 [Implementación mediante Microsoft Deployment Toolkit](https://github.com/Andresggomez/proyectoUTP/wiki/implementacion_mediante_microsoft_deployment_toolkit)
+   * 7.3 [Implementación mediante Microsoft Configuration Manager](https://github.com/Andresggomez/proyectoUTP/wiki/implementacion_mediante_microsoft_configuration_manager)
 
 ### 8. [MD-102 Implementación mediante herramientas basadas en la nube](#)
 
