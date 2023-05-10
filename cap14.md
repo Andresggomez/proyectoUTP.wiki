@@ -280,7 +280,7 @@ e. Abra la ficha Detalles de PDU saliente y busque la sección UDP de los format
 **¿Por qué no hay números de secuencia y reconocimiento?**
 
 * SOURCE PORT:1027
-* DESTINATION PORT: 21
+* DESTINATION PORT: 53
 
 <img width="374" alt="Captura de pantalla 2023-05-10 a la(s) 12 50 17 a m" src="https://github.com/Andresggomez/proyectoUTP/assets/53285339/29196e77-ab6d-41cc-87da-7746beb72ac5">
 
@@ -353,7 +353,8 @@ i. Hay una segunda PDU de un color diferente que E-Mail Client hha preparado par
 <img width="378" alt="Captura de pantalla 2023-05-10 a la(s) 1 13 16 a m" src="https://github.com/Andresggomez/proyectoUTP/assets/53285339/b614090e-c77f-4641-ada9-77742a575fd9">
 
 ***
-**FLAGS:0b00011000 = PSH+ACK. **
+
+**FLAGS:0b00011000 = PSH+ACK.**
 Tanto el número de secuencia como el de reconocimiento son 1.
 
 **¿Qué protocolo de correo electrónico se relaciona con el puerto TCP 25? ¿Qué protocolo se relaciona con el 
