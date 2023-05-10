@@ -69,7 +69,7 @@ Laboratorios físicos del Parcial II
 - [x] 10.4.4 Armar una red con un switch y un router
 - [x] 11.10.2 Diseño e implementación de un esquema de direccionamiento VLSM
 - [x] 12.9.2 Configuración de direcciones IPv6 en dispositivos de red
-- [ ] 15.4.8 Observar la resolución de nombres DNS
+- [x] 15.4.8 Observar la resolución de nombres DNS
 - [ ] 16.2.6 Investigación de amenazas de seguridad de red
 - [ ] 16.4.7 Configurar dispositivos de red con SSH
 - [ ] 17.8.1 Diseñar y construir una red de empresa pequeña
