@@ -119,6 +119,7 @@ Multiplexación, pues se trasmiten varios datos o tramas por un mismo medio uno 
 Aparece una variedad de PDU en la lista de eventos en el Panel de simulación. 
 
 **¿Cuál es el significado de los diferentes colores?**
+
 Representan diferentes protocolos y se muestran con colores diferentes.
 
 ## Parte 2: Examinar la funcionalidad de los protocolos TCP y UDP
@@ -126,14 +127,16 @@ Representan diferentes protocolos y se muestran con colores diferentes.
 ### Paso 1: Examinar el tráfico HTTP cuando los clientes se comunican con el servidor.
 
 a. Haga clic en Reset Simulation (Restablecer simulación).
-b. Filtrar el tráfico que se muestra actualmente sólo a las PDU HTTP y TCP . Para filtrar el tráfico que se muestra actualmente:
+b. Filtrar el tráfico que se muestra actualmente sólo a las PDU **HTTP y TCP** . Para filtrar el tráfico que se muestra actualmente:
 
 Haga clic en Edit Filters y alternar el botón Show All/None .
-Seleccione HTTP y TCP. Haga clic en la «x» roja en la esquina superior derecha del cuadro Editar filtros para cerrarla. Los eventos visibles ahora deberían mostrar solo las PDU HTTP y TCP .
+Seleccione **HTTP y TCP**. Haga clic en la «x» roja en la esquina superior derecha del cuadro Editar filtros para cerrarla. Los eventos visibles ahora deberían mostrar solo las PDU **HTTP y TCP** .
+
 c. Abra el navegador en HTTP Client e ingrese 168.1.254 en el campo URL. Haga clic en Ir para conectarse al servidor a través de HTTP. Minimize the HTTP Client window.
 d. Haga clic en Capturar/Reenviar hasta que aparezca una PDU para HTTP. Tenga en cuenta que el color del envolvente de la ventana de topología coincide con el código de color de la PDU HTTP del Panel de simulación.
 
 **¿Por qué tardó tanto en aparecer la PDU HTTP?**
+
 Porque TCP primero debe establecer la conexión para que el tráfico HTTP pueda comenzar.
 
 e. Haga clic en el sobre de la PDU para mostrar los detalles de la PDU. Haga clic enOutbound PDU Details y desplácese hacia abajo hasta la segunda sección.
@@ -154,16 +157,18 @@ Sí, TCP está en uso.
 * ACKNOWLEDGEMENT NUMBER:1 
 * FLAGS:0b00 011000 
 
-f. Mire el valor en el campo Indicadores, que se encuentra junto al campo Ventana. Los valores a la derecha de la «b» representan los indicadores TCP que se establecen para esta etapa de la conversación de datos. Cada uno de los seis lugares corresponde a una bandera. La presencia de un «1» en cualquier lugar indica que el indicador está establecido. Se puede configurar más de una bandera a la vez. Los valores de las banderas se muestran a continuación.
+f. Mire el valor en el campo Indicadores, que se encuentra junto al campo Ventana. Los valores a la derecha de la «b» representan los indicadores TCP que se establecen para esta etapa de la conversación de datos. Cada uno de los seis lugares corresponde a una bandera. La presencia de un «1» en cualquier lugar indica que el indicador está establecido. 
 
+Se puede configurar más de una bandera a la vez. Los valores de las banderas se muestran a continuación.
 
 
 Lugar de la bandera | 6 | 5 | 4 | 3 | 2 | 1
 -- | -- | -- | -- | -- | -- | --
 Valor | URG | ACK | PSH | RST | SYN | FIN
-FLAGS:0b00 | 0 | 1 | 1 | 0 | 0 | 0
+FLAGS: | 0 | 1 | 1 | 0 | 0 | 0
 
 **¿Qué indicadores TCP se establecen en esta PDU?**
+
 **ACK y PSH**
 
 g. Cierre la PDU y haga clic en Capture/Forward hasta que una PDU con una marca de verificación regrese al HTTP Client.
@@ -171,6 +176,7 @@ g. Cierre la PDU y haga clic en Capture/Forward hasta que una PDU con una marca 
 h. Cierre el sobre de PDU y seleccione Inbound PDU Details.
 
 **¿En qué cambiaron los números de puerto y de secuencia?**
+
 * SOURCE PORT:80 
 * DESTINATION PORT:1027 
 * SEQUENCE NUMBER:1 
@@ -190,31 +196,33 @@ Los puertos de origen y destino se invierten, los indicadores son **ACK+FIN.**
 j. Restablecer la simulación.
 
 ### Paso 2: Examinar el tráfico FTP cuando los clientes se comunican con el servidor.
-a. Abra el símbolo del sistema en el escritorio del cliente FTP. Inicie una conexión FTP ingresando ftp 192.168.1.254.
+a. Abra el símbolo del sistema en el escritorio del cliente FTP. Inicie una conexión FTP ingresando ftp 192.168.1.254
 
 b. En el Panel de simulación, cambie Edit Filters para mostrar solo FTP y TCP.
-
 c. Haga clic en Capture/Forward. Haga clic en el segundo sobre PDU para abrirlo.
 
 Haga clic en la pestaña Outbound PDU Details y desplácese hacia abajo hasta la sección TCP.
 
 **¿Se consideran confiables estas comunicaciones?**
-Sí.
+
+Sí, TCP se caracteriza por ser confiable
 
 d. Registre los valores de SRC PORT (PUERTO DE ORIGEN), DEST PORT (PUERTO DE DESTINO), SEQUENCE NUM (NÚMERO DE SECUENCIA) y ACK NUM (NÚMERO DE RECONOCIMIENTO).
 
 **¿Cuál es el valor en el campo de bandera?**
+
 * SOURCE PORT:1027 
 * DESTINATION PORT:21
 * SEQUENCE NUMBER:0
 * ACKNOWLEDGEMENT NUMBER:0
-* FLAGS:0b00000010 = SYN
+* FLAGS:0b00 000010 = SYN
 
 e. Cierre la PDU y haga clic en Capture/Forward hasta que una PDU vuelva a FTP Client con una marca de verificación.
 
 f. Cierre el sobre de PDU y seleccione Inbound PDU Details.
 
 **¿En qué cambiaron los números de puerto y de secuencia?**
+
 * SOURCE PORT:21
 * DESTINATION PORT: 1027
 * SEQUENCE NUMBER:0
@@ -224,8 +232,9 @@ Los puertos de origen y destino están invertidos, y el número de reconocimient
 
 g. Haga clic en la ficha de detalles de la PDU saliente.
 
-¿En qué se diferencian los números de puerto y secuencia de los resultados anteriores?
-* SOURCE PORT:1072
+**¿En qué se diferencian los números de puerto y secuencia de los resultados anteriores?**
+
+* SOURCE PORT:1027
 * DESTINATION PORT: 21
 * SEQUENCE NUMBER:1
 * ACKNOWLEDGEMENT NUMBER:1
@@ -236,15 +245,15 @@ h. Cierre la PDU y haga clic en Capture/Forward hasta que una segunda PDU vuelva
 
 i. Abra la PDU y seleccione Inbound PDU Details. Desplácese hasta después de la sección TCP.
 
-¿Cuál es el mensaje del servidor?
+**¿Cuál es el mensaje del servidor?**
+
 Message:Welcome to PT Ftp server 
 
 j. Haga clic en Reset Simulation (Restablecer simulación).
 
 #### Paso 3: Examinar el tráfico DNS cuando los clientes se comunican con el servidor.
 a. Repita los pasos de la Parte 1 para crear tráfico DNS.
-
-b. En el panel de simulación, modifique las opciones de Edit Filters para que solo se muestren DNS y UDP.
+b. En el panel de simulación, modifique las opciones de Edit Filters para que solo se muestren **DNS y UDP.**
 c. Haga clic en el sobre de PDU para abrirlo.
 d. Mire los detalles del modelo OSI para la PDU saliente.
 
@@ -254,11 +263,12 @@ UDP
 
 ¿Se consideran confiables estas comunicaciones?
 
-No
+No, UDP no es confiable pues no reenvia paquetes ni informa si la información llego al destino
 
 e. Abra la ficha Detalles de PDU saliente y busque la sección UDP de los formatos de PDU. Registre los valores de SRC PORT y DEST PORT .
 
-¿Por qué no hay números de secuencia y reconocimiento?
+**¿Por qué no hay números de secuencia y reconocimiento?**
+
 * SOURCE PORT:1027
 * DESTINATION PORT: 21
 <img width="374" alt="Captura de pantalla 2023-05-10 a la(s) 12 50 17 a m" src="https://github.com/Andresggomez/proyectoUTP/assets/53285339/29196e77-ab6d-41cc-87da-7746beb72ac5">
@@ -269,10 +279,14 @@ f. Cierre la PDU y haga clic en Capture/Forward hasta que una PDU con una marca 
 g. Cierre el sobre de PDU y seleccione Inbound PDU Details.
 
 **¿En qué cambiaron los números de puerto y de secuencia?**
+
 Los puertos de origen y destino están invertidos.
+
 <img width="374" alt="Captura de pantalla 2023-05-10 a la(s) 12 52 36 a m" src="https://github.com/Andresggomez/proyectoUTP/assets/53285339/e37c2ea4-4c40-41c8-8592-7d15c5d32004">
 
-¿Cómo se llama la última sección de la PDU? ¿Cuál es la dirección IP para el nombre multiserver.pt.ptu?
+¿Cómo se llama la última sección de la PDU? 
+¿Cuál es la dirección IP para el nombre multiserver.pt.ptu?
+
 <img width="373" alt="Captura de pantalla 2023-05-10 a la(s) 12 53 37 a m" src="https://github.com/Andresggomez/proyectoUTP/assets/53285339/6aea9bb5-ca96-48ce-bfc8-e1c83d697382">
 
 h. Haga clic en Reset Simulation (Restablecer simulación).
@@ -280,7 +294,7 @@ h. Haga clic en Reset Simulation (Restablecer simulación).
 ### Paso 4: Examinar el tráfico de correo electrónico cuando los clientes se comunican con el servidor.
 a. Repita los pasos de la Parte 1 para enviar un correo electrónico a user@multiserver.pt.ptu.
 
-b. En el panel de simulación, modifique las opciones de Edit Filters para que solo se muestren POP3, SMTP y TCP.
+b. En el panel de simulación, modifique las opciones de Edit Filters para que solo se muestren **POP3, SMTP y TCP.**
 c. Haga clic en el primer sobre de la PDU para abrirlo.
 d. Haga clic en la pestaña Outbound PDU Details y desplácese hacia abajo hasta la última sección.
 
@@ -290,11 +304,12 @@ TCP
 
 **¿Se consideran confiables estas comunicaciones?**
 
-Sí.
+Sí. Este protocolo es confiable ya que es orientado a conexión 
 
 e. Registre los valores de SRC PORT (PUERTO DE ORIGEN), DEST PORT (PUERTO DE DESTINO), SEQUENCE NUM (NÚMERO DE SECUENCIA) y ACK NUM (NÚMERO DE RECONOCIMIENTO). 
 
 **¿Cuál es el valor del campo de bandera?**
+
 <img width="373" alt="Captura de pantalla 2023-05-10 a la(s) 1 06 23 a m" src="https://github.com/Andresggomez/proyectoUTP/assets/53285339/e427cdfe-72e7-411f-8a07-4dcb4726d6b3">
 * FLAGS:0b00000010 = SYN
 
@@ -302,6 +317,7 @@ f. Cierre la PDU y haga clic en Capture/Forward hasta que una PDU regrese al E-M
 g. Haga clic en el sobre TCP PDU y seleccione Inbound PDU Details.
 
 **¿En qué cambiaron los números de puerto y de secuencia?**
+
 <img width="373" alt="Captura de pantalla 2023-05-10 a la(s) 1 09 45 a m" src="https://github.com/Andresggomez/proyectoUTP/assets/53285339/6a19121d-e20c-4434-8fca-30fc95220062">
 * FLAGS:0b00010010 =SYN+ACK
 
@@ -312,19 +328,21 @@ h. Haga clic en la ficha de detalles de la PDU saliente.
 **¿En qué se diferencian los números de puerto y de secuencia con respecto a los dos resultados anteriores?**
 <img width="373" alt="Captura de pantalla 2023-05-10 a la(s) 1 11 25 a m" src="https://github.com/Andresggomez/proyectoUTP/assets/53285339/b7adac63-717e-4665-a5b5-262388b3397a">
 * FLAGS:0b00010000 = ACK
-Los puertos de origen y destino están invertidos, y tanto el número de secuencia como el de reconocimiento son 1. ACK
+Los puertos de origen y destino están invertidos, y tanto el número de secuencia como el de reconocimiento son 1.
+
 
 
 i. Hay una segunda PDU de un color diferente que E-Mail Client hha preparado para enviar a MultiServer. Este es el comienzo de la comunicación de correo electrónico. Haga clic en este segundo sobre de PDU y seleccione Outbound PDU Details.
 
 **¿En qué se diferencian los números de puerto y de secuencia con respecto a las dos PDU anteriores?**
+
 <img width="378" alt="Captura de pantalla 2023-05-10 a la(s) 1 13 16 a m" src="https://github.com/Andresggomez/proyectoUTP/assets/53285339/b614090e-c77f-4641-ada9-77742a575fd9">
 
 **FLAGS:0b00011000 = PSH+ACK. **
-Los puertos de origen y destino están invertidos, y tanto el número de secuencia como el de reconocimiento son 1.
+Tanto el número de secuencia como el de reconocimiento son 1.
 
+**¿Qué protocolo de correo electrónico se relaciona con el puerto TCP 25? ¿Qué protocolo se relaciona con el 
+puerto TCP 110?**
 
-**¿Qué protocolo de correo electrónico se relaciona con el puerto TCP 25? ¿Qué protocolo se relaciona con el puerto TCP 110?**
-
-**TCP 25 : SMTP**
-**TCP 110 : POP3**
+* **TCP 25 : SMTP**
+* **TCP 110 : POP3**
