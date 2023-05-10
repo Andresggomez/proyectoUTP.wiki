@@ -54,6 +54,7 @@ TCP es un protocolo que garantiza la entrega de paquetes en orden correcto y ree
 TCP tiene la capacidad de reordenar los segmentos en el destino para que se ensamblen en el orden original. TCP también proporciona métodos para administrar la pérdida de segmentos, como la retransmisión de segmentos para los datos sin reconocimiento. El número de secuencia y el número de acuse de recibo se utilizan juntos para confirmar la recepción de los bytes de datos contenidos en los segmentos transmitidos. Antes de mejoras posteriores, TCP solo podía reconocer el siguiente byte esperado, lo que podría provocar retrasos, congestión e ineficiencias.
 
 ## Comunicación UDP
+UDP (User Datagram Protocol) es un protocolo de comunicación de red sin conexión, lo que significa que no se establece una conexión previa entre el emisor y el receptor antes de enviar los datos.
 
 UDP es perfecto para comunicaciones que necesitan ser rápidas y no requieren una conexión previa negociada. A diferencia de TCP, UDP no realiza un seguimiento de los números de secuencia y no tiene forma de reordenar datagramas en el orden en que se transmiten. 
 
@@ -280,6 +281,7 @@ e. Abra la ficha Detalles de PDU saliente y busque la sección UDP de los format
 
 * SOURCE PORT:1027
 * DESTINATION PORT: 21
+
 <img width="374" alt="Captura de pantalla 2023-05-10 a la(s) 12 50 17 a m" src="https://github.com/Andresggomez/proyectoUTP/assets/53285339/29196e77-ab6d-41cc-87da-7746beb72ac5">
 
 Porque UDP no necesita establecer una conexión confiable.
@@ -320,6 +322,7 @@ e. Registre los valores de SRC PORT (PUERTO DE ORIGEN), DEST PORT (PUERTO DE DES
 **¿Cuál es el valor del campo de bandera?**
 
 <img width="373" alt="Captura de pantalla 2023-05-10 a la(s) 1 06 23 a m" src="https://github.com/Andresggomez/proyectoUTP/assets/53285339/e427cdfe-72e7-411f-8a07-4dcb4726d6b3">
+
 * FLAGS:0b00000010 = SYN
 
 f. Cierre la PDU y haga clic en Capture/Forward hasta que una PDU regrese al E-Mail Client con una marca de verificación.
@@ -328,6 +331,7 @@ g. Haga clic en el sobre TCP PDU y seleccione Inbound PDU Details.
 **¿En qué cambiaron los números de puerto y de secuencia?**
 
 <img width="373" alt="Captura de pantalla 2023-05-10 a la(s) 1 09 45 a m" src="https://github.com/Andresggomez/proyectoUTP/assets/53285339/6a19121d-e20c-4434-8fca-30fc95220062">
+
 * FLAGS:0b00010010 =SYN+ACK
 
 Los puertos de origen y destino están invertidos, y el número de reconocimiento es 1.
@@ -335,10 +339,11 @@ Los puertos de origen y destino están invertidos, y el número de reconocimient
 h. Haga clic en la ficha de detalles de la PDU saliente.
 
 **¿En qué se diferencian los números de puerto y de secuencia con respecto a los dos resultados anteriores?**
+
 <img width="373" alt="Captura de pantalla 2023-05-10 a la(s) 1 11 25 a m" src="https://github.com/Andresggomez/proyectoUTP/assets/53285339/b7adac63-717e-4665-a5b5-262388b3397a">
+
 * FLAGS:0b00010000 = ACK
 Los puertos de origen y destino están invertidos, y tanto el número de secuencia como el de reconocimiento son 1.
-
 
 
 i. Hay una segunda PDU de un color diferente que E-Mail Client hha preparado para enviar a MultiServer. Este es el comienzo de la comunicación de correo electrónico. Haga clic en este segundo sobre de PDU y seleccione Outbound PDU Details.
@@ -347,6 +352,7 @@ i. Hay una segunda PDU de un color diferente que E-Mail Client hha preparado par
 
 <img width="378" alt="Captura de pantalla 2023-05-10 a la(s) 1 13 16 a m" src="https://github.com/Andresggomez/proyectoUTP/assets/53285339/b614090e-c77f-4641-ada9-77742a575fd9">
 
+***
 **FLAGS:0b00011000 = PSH+ACK. **
 Tanto el número de secuencia como el de reconocimiento son 1.
 
