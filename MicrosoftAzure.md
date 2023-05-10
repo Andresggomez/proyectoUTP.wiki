@@ -35,6 +35,10 @@ Los candidatos a este examen tienen experiencia con las tecnologías de Azure AD
    * 5.4 [Generación de informes de inventario y cumplimiento](https://github.com/Andresggomez/proyectoUTP/wiki/generacion_informes_inventario_cumplimiento)
 
 ### 6. [MD-102 Manage endpoint security](#)
+   * 6.1 [Implementación de la protección de datos del dispositivo](https://github.com/Andresggomez/proyectoUTP/wiki/implementacion_proteccion_datos_dispositivo)
+   * 6.2 [Administración de Microsoft Defender para punto de conexión](https://github.com/Andresggomez/proyectoUTP/wiki/administracion_microsoft_defender_punto_deconexion)
+   * 6.3 [Administración de Microsoft Defender for Cloud Apps](https://github.com/Andresggomez/proyectoUTP/wiki/administracion_microsoft_efender_cloud_apps)
+   * 6.4 [Administración de Microsoft Defender en un cliente Windows](https://github.com/Andresggomez/proyectoUTP/wiki/administracion_microsoft_defender_cliente_windows)
 
 ### 7. [MD-102 Implementación mediante herramientas basadas en el entorno local](#)
    * 7.1 [Evaluación de la preparación de la implementación](https://github.com/Andresggomez/proyectoUTP/wiki/evaluacion_preparacion_implementacion)
