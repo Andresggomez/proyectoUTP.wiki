@@ -293,10 +293,15 @@ Room-312(config)#ip default-gateway 172.31.103.65
 ```
 
 ### Paso 3: Configure el direccionamiento IP en PC-D, incluida la puerta de enlace predeterminada.
+
 ***
 <img width="316" alt="Captura de pantalla 2023-05-10 a la(s) 12 59 24 p m" src="https://github.com/Andresggomez/proyectoUTP/assets/53285339/be88c70a-8311-481f-8d28-19ef12be2370">
 ***
+
 ### Paso 4: Verificar la conectividad.
 
 Solo puede verificar la conectividad desde Branch1, Room-312 y ERROR: VARIABLE NOT FOUND [[nombrePC4Name]]. Sin embargo, debería poder hacer ping a todas las direcciones IP enumeradas en la Tabla de direcciones .
+
+<img width="621" alt="Captura de pantalla 2023-05-10 a la(s) 1 01 57 p m" src="https://github.com/Andresggomez/proyectoUTP/assets/53285339/a78046dd-12f6-463c-a9cf-bcb76cbb5d06">
+
 
