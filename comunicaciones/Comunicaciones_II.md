@@ -51,22 +51,22 @@ Los ingenieros de sistemas deben tener conocimiento sobre modelos de comunicaci�
 - [ ] 9.2.9 Examinar la tabla ARP
 - [ ] 9.3.4 Detección de vecinos IPv6
 
-***
-### Packet Tracer del Parcial II
-- [ ] 11.9.3 Práctica de Diseño e Implementación de VLSM
-- [ ] 13.2.7 Utilice Ping y Traceroute para probar la conectividad de red
-- [ ] 14.8.1 Comunicaciones de TCP y UDP
-
 ### Laboratorios físicos del Parcial I
 - [x] 2.9.2 Configuración básica de switch y dispositivo final
 - [ ] 3.7.10 Uso de Wireshark para ver el tráfico de la red 
 - [x] Construcción cable
 - [x] 7.2.7 Ver las direcciones MAC del dispositivo de red
 - [ ] 7.3.7 Visualización de la tabla de direcciones MAC del switch
-- [x] 10.4.4 Armar una red con un switch y un router
 
 ***
+
+### Packet Tracer del Parcial II
+- [x] 11.9.3 Práctica de Diseño e Implementación de VLSM
+- [x] 13.2.7 Utilice Ping y Traceroute para probar la conectividad de red
+- [x] 14.8.1 Comunicaciones de TCP y UDP
+
 Laboratorios físicos del Parcial II
+- [x] 10.4.4 Armar una red con un switch y un router
 - [x] 11.10.2 Diseño e implementación de un esquema de direccionamiento VLSM
 - [x] 12.9.2 Configuración de direcciones IPv6 en dispositivos de red
 - [ ] 15.4.8 Observar la resolución de nombres DNS
