@@ -283,14 +283,19 @@ Branch1(config-if)#no shutdown
 
 ### Paso 2: Configure el direccionamiento IP en Room-312, cambie incluyendo la default gateway.
 ```
-
+Room-312>en
+Room-312#configure terminal 
+Room-312(config)#interface vlan 1
+Room-312(config-if)#ip address 172.31.103.66 255.255.255.240
+Room-312(config-if)#no shutdown
+Room-312(config-if)#exit
+Room-312(config)#ip default-gateway 172.31.103.65
 ```
 
 ### Paso 3: Configure el direccionamiento IP en PC-D, incluida la puerta de enlace predeterminada.
-
-```
-
-```
+***
+<img width="316" alt="Captura de pantalla 2023-05-10 a la(s) 12 59 24 p m" src="https://github.com/Andresggomez/proyectoUTP/assets/53285339/be88c70a-8311-481f-8d28-19ef12be2370">
+***
 ### Paso 4: Verificar la conectividad.
 
 Solo puede verificar la conectividad desde Branch1, Room-312 y ERROR: VARIABLE NOT FOUND [[nombrePC4Name]]. Sin embargo, debería poder hacer ping a todas las direcciones IP enumeradas en la Tabla de direcciones .
