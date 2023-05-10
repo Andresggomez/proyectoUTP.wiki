@@ -54,6 +54,9 @@ TCP es un protocolo que garantiza la entrega de paquetes en orden correcto y ree
 TCP tiene la capacidad de reordenar los segmentos en el destino para que se ensamblen en el orden original. TCP también proporciona métodos para administrar la pérdida de segmentos, como la retransmisión de segmentos para los datos sin reconocimiento. El número de secuencia y el número de acuse de recibo se utilizan juntos para confirmar la recepción de los bytes de datos contenidos en los segmentos transmitidos. Antes de mejoras posteriores, TCP solo podía reconocer el siguiente byte esperado, lo que podría provocar retrasos, congestión e ineficiencias.
 
 ## Comunicación UDP
+UDP es perfecto para comunicaciones que necesitan ser rápidas y no requieren una conexión previa negociada. A diferencia de TCP, UDP no realiza un seguimiento de los números de secuencia y no tiene forma de reordenar datagramas en el orden en que se transmiten. 
+
+UDP simplemente reensambla los datos en el orden en que se recibieron y los envía a la aplicación. A las aplicaciones de servidor basadas en UDP se les asignan números de puerto conocidos o registrados y cuando UDP recibe un datagrama destinado a uno de esos puertos, envía los datos de aplicación a la aplicación adecuada en base a su número de puerto. Los procesos de cliente UDP seleccionan dinámicamente un número de puerto del intervalo de números de puerto y lo utilizan como puerto de origen para la conversación. Para la devolución de datos del servidor al cliente, se invierten los números de puerto de origen y destino en el encabezado del datagrama.
 
 # 14.8.1 Packet Tracer: Comunicaciones de TCP y UDP Respuestas
 
