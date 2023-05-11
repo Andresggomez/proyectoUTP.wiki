@@ -6,6 +6,9 @@ En esta pagina se dejara constancia sobre los temas que se van viendo en el curs
 
 Los ingenieros de sistemas deben tener conocimiento sobre modelos de comunicación y como las aplicaciones y servicios de red operan sobre las tecnologías de comunicación, además de los protocolos que intervienen dentro de este proceso y conocimiento sobre el diseño básico de redes de datos.
 
+## Proyecto Final
+ - [Documentación](https://github.com/Andresggomez/proyectoUTP/wiki/proyectofinal)
+
 ## Capítulos y unidades
 
 ### 1. **Unidad 1. Conectividad de red y comunicaciones**
