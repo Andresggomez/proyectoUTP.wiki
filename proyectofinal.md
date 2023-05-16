@@ -33,6 +33,22 @@ Investigar, diseñar e implementar el enrutamiento entre las sedes para la comun
 
 # 1. Introducción
 
+El objetivo principal de este proyecto de comunicaciones es garantizar la conectividad entre los diversos hosts y funcionarios que trabajan en la sede A la sede B. Para lograrlo, implementaremos soluciones de enrutamiento y configuraremos las políticas de seguridad adecuadas para garantizar una comunicación fluida y segura.
+
+En el entorno actual de las nuevas tecnologías, donde la comunicación efectiva y la colaboración son fundamentales, la creación de una red de computadoras confiable y segura se vuelve crucial para garantizar la conectividad entre diferentes departamentos de una empresa en diferentes ciudades o edificios. En este proyecto, se enfoca en diseñar una red que conecte la SEDE A, con sus dos subredes, LAN 1 con 650 y LAN 2 con 450 hosts, con la SEDE B, que cuenta con una subred LAN 3 de 150 hosts y una subred de Servicios que incluye un Web-Server y un servidor de correo que usa SMTP y POP3.
+
+Para lograrlo, se utilizará el método de Máscara de Subred de Longitud Variable (VLSM), lo que permitirá subdividir las direcciones IP disponibles de la red principal de IPv4 **172.16.96.0/20** e IPv6 **2001:dba:aca9** en subredes más pequeñas y adaptar las máscaras de subred para satisfacer las necesidades específicas de cada uno de los segmentos de red de esta mediana empresa. Esto garantizará una asignación eficiente de direcciones IP y permitirá un crecimiento futuro sin problemas gracias al doble stack de direccionamiento para IPv4 e IPv6.
+
+La capacitación sobre de Cisco CCNA v7 será de vital importancia para implementar y administrar la red ya que a través de la configuración de dispositivos como routers y switches, estableceremos las rutas de comunicación necesarias para asegurar la conectividad entre las sedes usando Routing Information Protocol versión 2 (RIPv2), este protocolo de enrutamiento se utiliza para intercambiar información de enrutamiento entre routers.
+
+Además, será crucial implementar tanto IPv4 como IPv6 para asegurar la compatibilidad y el aprovechamiento de las ventajas de ambos protocolos. Esto nos permitirá utilizar el amplio espacio de direccionamiento de IPv6, así como las características mejoradas de seguridad y calidad de servicio (QoS), al tiempo que aseguramos la interoperabilidad con las aplicaciones y servicios existentes basados en IPv4.
+
+A lo largo de este informe, se abordara los pasos necesarios para diseñar y configurar la red, comenzando por el análisis de los requisitos de conectividad entre las sedes y las subredes requeridas. Luego, se aplicará el método de Subnetting con VLSM para asignar direcciones IP específicas a cada subred y estableceremos las configuraciones de enrutamiento y seguridad utilizando lo aprendido durante el curso de Cisco CCNA v7.
+
+También consideraremos la implementación de los servicios adicionales, como el Web-Server y el servidor de correo en la subred de servicios de la SEDE B, asegurándonos de que estén correctamente configurados y accesibles para los funcionarios de ambas sedes.
+
+En resumen, este proyecto se enfoca en la creación de una red empresarial de más de 1200 hosts con un crecimiento del 5% utilizando VLSM para garantizar la conectividad entre la SEDE A y la SEDE B, incluyendo subredes específicas y servicios adicionales. Al finalizar este proyecto, los funcionarios de ambas sedes podrán comunicarse y colaborar de manera efectiva, lo que mejorará la eficiencia y la productividad de la empresa.
+
 ***
 
 # 2. Descripción de requerimientos
