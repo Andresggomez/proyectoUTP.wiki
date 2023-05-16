@@ -54,25 +54,272 @@ Investigar, diseñar e implementar el enrutamiento entre las sedes para la comun
 
 
 
-### Configuracion LAN 3
+## Configuración Router SEDE A-B
+### **Router SEDE A**
+```
+en
+conf t
+hostname SEDE-A
+interface gi0/0.10
+encapsulation dot1q 10
+ip ad 172.16.99.254 255.255.252.0
+exit
 
+interface gi0/0
+no sh
+
+exit
+interface gi0/1.20
+encapsulation dot1q 20
+ip ad 172.16.101.254 255.255.254.0
+exit
+
+interface gi0/1
+no sh
+
+exit
+
+interface se0/1/0
+ip ad 172.16.103.145 255.255.255.252
+clock rate 64000
+no sh
+
+ip route 0.0.0.0 0.0.0.0 172.16.103.146
+```
+
+### **Router SEDE B**
+
+```
+en
+conf t
+hostname SEDE-B
+
+interface gi0/0.30
+encapsulation dot1q 30
+ip ad 172.16.102.254 255.255.255.0
+exit
+interface gi0/0
+no sh
+exit
+interface se0/1/0
+ip ad 172.16.103.146 255.255.255.252
+no sh
+exit
+
+ip route 0.0.0.0 0.0.0.0 172.16.103.145
+```
+
+## **Configuración Switch Troncal A LAN 1**
+
+```
+en
+conf t
+hostname ALAN1
+vlan 10
+name vlan10
+exit
+interface range gi0/1
+switchport mode trunk
+exit
+
+interface range gi1/1
+switchport mode trunk
+exit
+interface range gi2/1
+switchport mode trunk
+exit
+interface range gi3/1
+switchport mode trunk
+exit
+interface range gi4/1
+switchport mode trunk
+exit
+interface range gi5/1
+switchport mode trunk
+exit
+interface range gi6/1
+switchport mode trunk
+exit
+```
+
+## **Configuración Switch A LAN 1 S1-29**
+
+```
+en
+conf t
+hostname ALAN1S1
+vlan 10
+name vlan10
+exit
+interface range fa0/1-24
+switchport mode access 
+switchport access vlan 10
+exit
+interface range gi0/1
+switchport mode trunk
+exit
+```
+
+***
+
+```
+en
+conf t
+hostname ALAN1S2
+vlan 10
+name vlan10
+exit
+interface range fa0/1-24
+switchport mode access 
+switchport access vlan 10
+exit
+interface range gi0/1
+switchport mode trunk
+exit
+```
+
+***
+
+```
+en
+conf t
+hostname ALAN1S29
+vlan 10
+name vlan10
+exit
+interface range fa0/1-24
+switchport mode access 
+switchport access vlan 10
+exit
+interface range gi0/1
+switchport mode trunk
+exit
+```
+***
+
+## **Configuración Switch Troncal A LAN 2**
+```
+en
+conf t
+hostname ALAN2
+vlan 20
+name vlan20
+exit
+interface range gi0/1
+switchport mode trunk
+exit
+
+interface range gi1/1
+switchport mode trunk
+exit
+interface range gi2/1
+switchport mode trunk
+exit
+interface range gi3/1
+switchport mode trunk
+exit
+interface range gi4/1
+switchport mode trunk
+exit
+interface range gi5/1
+switchport mode trunk
+exit
+interface range gi6/1
+switchport mode trunk
+exit
+```
+## **Configuración Switch A LAN 2 S1-20**
+
+```
+en
+conf t
+hostname ALAN2S1
+vlan 20
+name vlan20
+exit
+interface range fa0/1-24
+switchport mode access 
+switchport access vlan 20
+exit
+interface range gi0/1
+switchport mode trunk
+exit
+```
+
+***
+
+```
+en
+conf t
+hostname ALAN2S2
+vlan 20
+name vlan20
+exit
+interface range fa0/1-24
+switchport mode access 
+switchport access vlan 20
+exit
+interface range gi0/1
+switchport mode trunk
+exit
+```
+
+***
+
+```
+en
+conf t
+hostname ALAN1S20
+vlan 20
+name vlan20
+exit
+interface range fa0/1-24
+switchport mode access 
+switchport access vlan 20
+exit
+interface range gi0/1
+switchport mode trunk
+exit
+```
+
+## **Configuración Switch Troncal B LAN 3**
+
+```
 en
 conf t
 hostname BLAN3
 vlan 30
 name vlan30
 exit
+interface range gi0/1
+switchport mode trunk
+exit
+
 interface range gi1/1
 switchport mode trunk
 exit
-interface range gi1/1
-interface range gi1/1
-interface range gi1/1
+interface range gi2/1
+switchport mode trunk
+exit
+interface range gi3/1
+switchport mode trunk
+exit
+interface range gi4/1
+switchport mode trunk
+exit
+interface range gi5/1
+switchport mode trunk
+exit
+interface range gi6/1
+switchport mode trunk
+exit
+```
 
-
+## **Configuración Switch BLAN3S1-6**
+```
 en
 conf t
-hostname BLANS1
+hostname BLAN3S1
 vlan 30
 name vlan30
 exit
@@ -83,10 +330,12 @@ exit
 interface range gi0/1
 switchport mode trunk
 exit
-
+```
+***
+```
 en
 conf t
-hostname BLANS2
+hostname BLAN3S2
 vlan 30
 name vlan30
 exit
@@ -97,7 +346,28 @@ exit
 interface range gi0/1
 switchport mode trunk
 exit
-
+```
+***
+```
+en
+conf t
+hostname BLAN3S3
+```
+```
+en
+conf t
+hostname BLAN3S4
+```
+```
+en
+conf t
+hostname BLAN3S5
+```
+```
+en
+conf t
+hostname BLAN3S6
+```
 ***
 
 # 5. Diseño de pruebas de validación.
