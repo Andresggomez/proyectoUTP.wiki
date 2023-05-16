@@ -52,8 +52,6 @@ Investigar, diseñar e implementar el enrutamiento entre las sedes para la comun
 
 # 4. Descripción de la configuración.
 
-
-
 ## Configuración Router SEDE A-B
 ### **Router SEDE A**
 ```
@@ -83,8 +81,14 @@ interface se0/1/0
 ip ad 172.16.103.145 255.255.255.252
 clock rate 64000
 no sh
+exit
 
-ip route 0.0.0.0 0.0.0.0 172.16.103.146
+router rip
+version 2
+network 172.16.96.0
+network 172.16.100.0
+network 172.16.103.144
+no auto-summary
 ```
 
 ### **Router SEDE B**
@@ -101,12 +105,27 @@ exit
 interface gi0/0
 no sh
 exit
+
+interface gi0/1.40
+encapsulation dot1q 40
+ip ad 172.16.103.142 255.255.255.240
+exit
+interface gi0/1
+no sh
+exit
+
 interface se0/1/0
 ip ad 172.16.103.146 255.255.255.252
 no sh
 exit
 
-ip route 0.0.0.0 0.0.0.0 172.16.103.145
+router rip
+version 2
+network 172.16.102.0
+network 172.16.103.128
+network 172.16.103.144
+no auto-summary
+
 ```
 
 ## **Configuración Switch Troncal A LAN 1**
@@ -179,7 +198,22 @@ exit
 ```
 
 ***
-
+```
+en
+conf t
+hostname ALAN1S5
+vlan 10
+name vlan10
+exit
+interface range fa0/1-24
+switchport mode access 
+switchport access vlan 10
+exit
+interface range gi0/1
+switchport mode trunk
+exit
+```
+***
 ```
 en
 conf t
@@ -269,6 +303,24 @@ exit
 ```
 en
 conf t
+hostname ALAN2S5
+vlan 20
+name vlan20
+exit
+interface range fa0/1-24
+switchport mode access 
+switchport access vlan 20
+exit
+interface range gi0/1
+switchport mode trunk
+exit
+```
+
+***
+
+```
+en
+conf t
 hostname ALAN1S20
 vlan 20
 name vlan20
@@ -278,6 +330,25 @@ switchport mode access
 switchport access vlan 20
 exit
 interface range gi0/1
+switchport mode trunk
+exit
+```
+## **Configuración Switch B SERVICIOS **
+```
+en
+conf t
+hostname BSERVICIOS
+vlan 40
+name vlan40
+exit
+interface range gi0/1
+switchport mode trunk
+exit
+
+interface range gi1/1
+switchport mode trunk
+exit
+interface range gi2/1
 switchport mode trunk
 exit
 ```
@@ -379,6 +450,9 @@ hostname BLAN3S6
 ***
 
 # 7. Problemas encontrados y solución a los mismos.
+1. Problemas de conectividad entre sedes
+2. Problemas para conectar todos los host al switch que va al router de la SEDES A-B
+
 
 ***
 
