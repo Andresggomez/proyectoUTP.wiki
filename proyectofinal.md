@@ -346,10 +346,18 @@ switchport mode trunk
 exit
 
 interface range gi1/1
-switchport mode trunk
+switchport mode access 
+switchport access vlan 40
 exit
+
 interface range gi2/1
-switchport mode trunk
+switchport mode access 
+switchport access vlan 40
+exit
+
+interface range gi3/1
+switchport mode access 
+switchport access vlan 40
 exit
 ```
 
