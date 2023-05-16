@@ -52,6 +52,52 @@ Investigar, diseñar e implementar el enrutamiento entre las sedes para la comun
 
 # 4. Descripción de la configuración.
 
+
+
+### Configuracion LAN 3
+
+en
+conf t
+hostname BLAN3
+vlan 30
+name vlan30
+exit
+interface range gi1/1
+switchport mode trunk
+exit
+interface range gi1/1
+interface range gi1/1
+interface range gi1/1
+
+
+en
+conf t
+hostname BLANS1
+vlan 30
+name vlan30
+exit
+interface range fa0/1-24
+switchport mode access 
+switchport access vlan 30
+exit
+interface range gi0/1
+switchport mode trunk
+exit
+
+en
+conf t
+hostname BLANS2
+vlan 30
+name vlan30
+exit
+interface range fa0/1-24
+switchport mode access 
+switchport access vlan 30
+exit
+interface range gi0/1
+switchport mode trunk
+exit
+
 ***
 
 # 5. Diseño de pruebas de validación.
