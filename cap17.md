@@ -1,4 +1,4 @@
-# 17.8.1 Lab – Diseñar y construir una red de empresa pequeña Respuestas (versión para el instructor)
+# 17.8.1 Lab – Diseñar y construir una red de empresa pequeña Respuestas
 
 ## Objetivos
 Explicar la forma en que se crea, se configura y se verifica una red pequeña de segmentos conectados directamente.
@@ -26,10 +26,6 @@ El registro es fundamental para una buena administración de red. Sin él, los a
 Cree una pequeña red de segmentos conectados directamente, como mínimo 1 router, 2 switches y 2 PC, e incluya una captura de pantalla de la red en su documentación final.
 ***
 
-![red pequeña](https://github.com/Andresggomez/proyectoUTP/assets/53285339/d28ba502-c6c0-4ea5-a022-f300b7b9dfd4)
-
-***
-
 ### 2 : Hacer VLSM con ip de red 192.169.1.0/24 para una sub red de 50 hosts y otra de 100 hosts
 
 Se Configura la red para incluir switches, routers y dispositivos finales usando direccionamiento VLS de red. Se usa direccionamiento lógico IPv4 estático.
@@ -41,6 +37,16 @@ Subnet Name | Needed Size | Allocated Size | Address | Mask | Dec Mask | Assigna
 LAN B | 100 | 126 | 192.169.1.0 | /25 | 255.255.255.128 | 192.169.1.1 - 192.169.1.126 | 192.169.1.127
 LAN A | 50 | 62 | 192.169.1.128 | /26 | 255.255.255.192 | 192.169.1.129 - 192.169.1.190 | 192.169.1.19
 ***
+
+Nombre del dispositivo | IP Address (Dirección IP) | Máscara de subred | default-gateway
+-- | -- | -- |-- |
+R1 | G0/0/0 — 192.169.1.126 | 255.255.255.128 | - |
+R1 | G0/0/1 – 192.169.1.190 | 255.255.255.192 | - |
+BS1 | VLAN  1 – 192.169.1.125   | 255.255.255.128 | 192.169.1.126 |
+AS1 | VLAN1 — 192.169.1.189  | 255.255.255.192 | 192.169.1.190 |
+BS1PC1 | F0 – 192.169.1.1  | 255.255.255.128 | 192.169.1.126 |
+AS1PC2 | F0 — 192.169.1.129 | 255.255.255.192 | 192.169.1.190 |
+ 
 **Configuración nombre y seguridad ssh: R1**
 ```
 Router>en
@@ -103,30 +109,6 @@ BS1(config-if)#exit
 BS1(config)#ip default-gateway 192.169.1.126
 ```
 
-**Configuración nombre, seguridad ssh e IPv4 BS2**
-```
-Switch>en 
-Switch#conf term
-Switch(config)#hostname BS2
-BS2(config)#enable secret ciscoenpass
-BS2(config)#line console 0
-BS2(config-line)#password ciscoconpass
-BS2(config-line)#login
-BS2(config-line)#exit
-BS2(config)#ip domain-name midominio.com
-BS2(config)#user admin secret ciscoadmpas
-BS2(config)#crypto key generate rsa general-keys modulus 1024
-BS2(config)#line vty 0 15
-BS2(config-line)#transport input ssh
-BS2(config-line)#login local
-BS2(config-line)#exit
-
-BS2(config)#int vlan 1
-BS2(config-if)#ip address 192.169.1.123 255.255.255.128
-BS2(config-if)#no shutdown
-BS2(config-if)#exit
-BS2(config)#ip default-gateway 192.169.1.126
-```
 
 **Configuración nombre, seguridad ssh e IPv4 AS1**
 ```
