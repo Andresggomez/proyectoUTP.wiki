@@ -25,7 +25,9 @@ El registro es fundamental para una buena administración de red. Sin él, los a
 
 Cree una pequeña red de segmentos conectados directamente, como mínimo 1 router, 2 switches y 2 PC, e incluya una captura de pantalla de la red en su documentación final.
 ***
+![red pequeña](https://github.com/Andresggomez/proyectoUTP/assets/53285339/47d9c1d0-7943-4dac-b748-dfbebcea90bc)
 
+***
 ### 2 : Hacer VLSM con ip de red 192.169.1.0/24 para una sub red de 50 hosts y otra de 100 hosts
 
 Se Configura la red para incluir switches, routers y dispositivos finales usando direccionamiento VLS de red. Se usa direccionamiento lógico IPv4 estático.
