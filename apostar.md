@@ -6,12 +6,20 @@
 
 ## Áreas de investigación, cursos y certificaciones.
 
+## Ciberseguridad
+
+* [CCST Analista Junior en Ciberseguridad](https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL). Ver toda la documentación sobre cada Curso
+* [CCNA Cisco Certified Network Associate](https://github.com/Andresggomez/proyectoUTP/wiki/Comunicaciones_II). Ver documentación 
+***
+## Repositorio y manejo de versiones 
+
 - [Control de versiones usando Git GitHub](https://github.com/Andresggomez/proyectoUTP/wiki/git). Ver toda la documentación sobre cada Curso
   - **Módulos de estudio .**
     - [Introducción al control de versiones con Git](https://learn.microsoft.com/es-es/training/paths/intro-to-vc-git/)
-    - []()
-
 ***
+
+## Microsoft Azure
+
 - [Microsoft Azure](https://github.com/Andresggomez/proyectoUTP/wiki/MicrosoftAzure). Ver toda la documentación sobre cada Curso
 ***
  - Microsoft Azure [Aspectos básicos de Microsoft Endpoint Manager](https://learn.microsoft.com/es-es/training/paths/endpoint-manager-fundamentals/)
@@ -51,9 +59,5 @@
 ***
   - Microsoft Azure [Servicios de dominio de Active Directory](https://learn.microsoft.com/es-es/training/paths/active-directory-domain-services/)
     - [Implementación y administración de Servicios de certificados de Active Directory](https://learn.microsoft.com/es-es/training/paths/active-directory-domain-services/)
-***
-- Ciberseguridad
-- Directorio activo
-- Guías
 ***
 [Home](https://github.com/Andresggomez/proyectoUTP/wiki)
