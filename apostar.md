@@ -8,7 +8,7 @@
 
 ## Ciberseguridad
 
-* [CCST Analista Junior en Ciberseguridad](https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL). Ver toda la documentación sobre cada Curso
+* [CCST Analista Junior en Ciberseguridad](https://github.com/Andresggomez/proyectoUTP/wiki/CCST). Ver toda la documentación sobre cada Curso en de Cisco [Aquí](https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL)
 * [CCNA Cisco Certified Network Associate](https://github.com/Andresggomez/proyectoUTP/wiki/Comunicaciones_II). Ver documentación 
 ***
 ## Repositorio y manejo de versiones 
