@@ -75,7 +75,7 @@ Laboratorios físicos del Parcial II
 - [x] 15.4.8 Observar la resolución de nombres DNS
 - [ ] 16.2.6 Investigación de amenazas de seguridad de red
 - [ ] 16.4.7 Configurar dispositivos de red con SSH
-- [ ] 17.8.1 Diseñar y construir una red de empresa pequeña
+- [x] 17.8.1 Diseñar y construir una red de empresa pequeña
 ***
 
 ## Objetivos
