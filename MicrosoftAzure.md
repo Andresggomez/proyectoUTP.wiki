@@ -46,6 +46,11 @@ Los candidatos a este examen tienen experiencia con las tecnologías de Azure AD
    * 7.3 [Implementación mediante Microsoft Configuration Manager](https://github.com/Andresggomez/proyectoUTP/wiki/implementacion_mediante_microsoft_configuration_manager)
 
 ### 8. [MD-102 Implementación mediante herramientas basadas en la nube](#)
+  * 8.1 [Implementación de dispositivos con Windows Autopilot](https://github.com/Andresggomez/proyectoUTP/wiki/implementacion_dispositivos_windows_autopilot)
+  * 8.2 [Implementación de métodos de implementación dinámica](https://github.com/Andresggomez/proyectoUTP/wiki/implementacion_metodos_implementacion_dinamica)
+  * 8.3 [Planear una transición a la administración moderna de puntos de conexión](https://github.com/Andresggomez/proyectoUTP/wiki/planear_transicion_administracion_moderna_puntos_deconexion)
+  * 8.4 [Administración de Windows 365](https://github.com/Andresggomez/proyectoUTP/wiki/administracion_windows365)
+  * 8.5 [Administración de Azure Virtual Desktop](https://github.com/Andresggomez/proyectoUTP/wiki/administracion_azure_virtual_desktop)
 
 ***
 
