@@ -68,7 +68,7 @@ Los ingenieros de sistemas deben tener conocimiento sobre modelos de comunicaci�
 - [x] 13.2.7 Utilice Ping y Traceroute para probar la conectividad de red
 - [x] 14.8.1 Comunicaciones de TCP y UDP
 
-Laboratorios físicos del Parcial II
+### Laboratorios físicos del Parcial II
 - [x] 10.4.4 Armar una red con un switch y un router
 - [x] 11.10.2 Diseño e implementación de un esquema de direccionamiento VLSM
 - [x] 12.9.2 Configuración de direcciones IPv6 en dispositivos de red
