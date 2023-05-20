@@ -130,7 +130,7 @@ Se explica que el propósito principal de la guerra cibernética es obtener vent
 En resumen, se proporciona información sobre la guerra cibernética, se menciona el caso de Stuxnet como ejemplo y se aborda el propósito de este tipo de guerra. También se enfatiza la importancia de los profesionales en ciberseguridad para proteger a las naciones y gobiernos de los ciberataques.
 
 
-## Modulo 2: Ataques, conceptos y técnicas
+## Módulo 2: Ataques, conceptos y técnicas
 
 ### 2.1 Analizando un ciberataque
 
@@ -241,3 +241,100 @@ Ejemplo: Project Zero de Google, un equipo dedicado a encontrar vulnerabilidades
 Recuerda que las vulnerabilidades de seguridad pueden representar riesgos significativos y es importante mantener tanto el hardware como el software actualizados para protegerse contra posibles ataques.
 
 ## 2.4 El panorama de la ciberseguridad
+
+### 2.4.1 Criptomoneda:
+La criptomoneda es dinero digital que se utiliza para realizar transacciones en línea mediante el uso de técnicas de cifrado para asegurar la seguridad de las transacciones. Es un medio de intercambio digital descentralizado que utiliza la criptografía para garantizar la seguridad de las transacciones y controlar la creación de nuevas unidades. Bancos, gobiernos y empresas están comenzando a reconocer la importancia de las criptomonedas y están adoptando esta forma de dinero.
+
+### 2.4.2 Criptojacking:
+
+El criptojacking es una amenaza emergente en la que un software malicioso se instala en un dispositivo (como una computadora, teléfono móvil o servidor) sin el conocimiento o consentimiento del usuario, y utiliza los recursos de ese dispositivo para minar criptomonedas. Los ciberdelincuentes aprovechan los recursos de procesamiento de la víctima para realizar cálculos intensivos necesarios para la minería de criptomonedas, lo que puede ralentizar el rendimiento del dispositivo y consumir energía de manera significativa. Muchas veces, las víctimas no se dan cuenta de que han sido víctimas de criptojacking hasta que experimentan problemas de rendimiento o reciben facturas de electricidad inesperadamente altas.
+
+El criptojacking es una forma de ataque cibernético lucrativa para los ciberdelincuentes, ya que pueden obtener ganancias monetarias utilizando los recursos de otras personas sin su conocimiento. Para protegerse contra el criptojacking, es importante mantener actualizados los programas de seguridad, evitar hacer clic en enlaces sospechosos o descargar software de fuentes no confiables, y utilizar soluciones de seguridad que puedan detectar y bloquear este tipo de amenazas.
+
+## Módulo 3: Proteja sus datos y privacidad
+
+#####  3.1 Protegiendo sus dispositivos y su red
+
+En esta sección, se abordan diferentes aspectos de la seguridad en línea y cómo proteger sus dispositivos y redes. Algunos de los puntos clave son:
+
+### 3.1.1 ¿Qué opina?
+Al recibir una nueva computadora portátil, es importante tomar medidas para asegurarla antes de usarla. Algunas acciones recomendadas son: verificar la presencia y activación de un antivirus, cambiar la contraseña del usuario, conectarla a una red segura y asegurarse de tener instalados los programas necesarios.
+
+### 3.1.2 Protegiendo sus Dispositivos Informáticos
+Para proteger la seguridad de sus dispositivos informáticos, se sugieren las siguientes medidas: encender el firewall, instalar un antivirus y antiespía, administrar el sistema operativo o navegador web, y configurar la protección de contraseñas. Es importante proteger los dispositivos con contraseñas y cifrar la información almacenada.
+
+### 3.1.3 Seguridad de redes inalámbricas en el hogar
+Para asegurar la red inalámbrica en el hogar, se recomienda cambiar el SSID y la contraseña predeterminada del enrutador inalámbrico, habilitar el cifrado WPA2 y mantener los dispositivos actualizados. Se menciona la vulnerabilidad conocida como KRACK y se ofrecen consejos para mitigarla, como usar una conexión por cable o una red privada virtual (VPN) confiable.
+
+### 3.1.4 Riesgos del Wi-Fi público
+Cuando se utiliza una red Wi-Fi pública, se advierte sobre los riesgos asociados y se ofrecen recomendaciones para protegerse. Estas incluyen evitar enviar información personal, desactivar el uso compartido de archivos y multimedia en el dispositivo, y utilizar un servicio de VPN encriptado para proteger la conexión.
+
+### 3.1.5 Seguridad de contraseñas
+Se aborda la importancia de utilizar contraseñas seguras y se plantea un escenario en el que se consulta la opinión de un colega sobre el uso de contraseñas. Se enfatiza la necesidad de seguir buenas prácticas de seguridad y evitar malas prácticas, como reutilizar contraseñas o almacenarlas sin protección.
+
+### 3.1.6 Una Contraseña Segura
+Se proporcionan consejos sencillos para elegir una contraseña segura, como utilizar combinaciones de letras, números y caracteres especiales, evitar información personal predecible y evitar contraseñas comunes o fáciles de adivinar.
+
+### 3.1.7 Usar una frase de contraseña
+Se recomienda considerar el uso de frases de contraseña en lugar de contraseñas tradicionales, ya que son más largas y más difíciles de adivinar. Se ofrecen consejos para crear una frase de contraseña efectiva.
+
+### 3.1.8 Guías para las contraseñas
+Se mencionan las guías de contraseñas publicadas por el Instituto Nacional de Normas y Tecnología (NIST) de los Estados Unidos, que ofrecen requisitos mejorados para crear contraseñas seguras.
+
+Estas medidas y recomendaciones ayudan a proteger la seguridad de los dispositivos y las redes, y a evitar la exposición de información personal y ataques cibernéticos.
+
+## 3.2 Mantenimiento de datos
+
+El mantenimiento de datos implica tomar medidas para proteger la información y garantizar su seguridad. Algunas de las prácticas comunes incluyen el cifrado de datos, realizar copias de seguridad y eliminar datos de forma permanente.
+
+### 3.2.1 ¿Qué es el cifrado?
+
+El cifrado es el proceso de convertir la información en un formato ilegible para personas no autorizadas. Solo aquellos con la clave de cifrado o contraseña pueden descifrar los datos y acceder a ellos en su formato original. El cifrado no impide que los datos sean interceptados, pero evita que los no autorizados los vean o accedan a ellos.
+
+### 3.2.2 ¿Cómo se cifran los datos?
+
+Se utilizan programas de software para cifrar archivos, carpetas e incluso unidades completas. En Windows, se puede utilizar el sistema de encriptación de archivos (EFS) para cifrar datos. Cada usuario tiene una cuenta específica y solo el usuario que cifra los datos puede acceder a ellos después de ser encriptados con EFS.
+
+### 3.2.3 Realizar una copia de seguridad de los datos
+
+Realizar copias de seguridad de los datos es importante para evitar la pérdida irreemplazable de información. Se necesita una ubicación de almacenamiento adicional y los datos se copian en ella periódicamente y de forma automática. Algunas opciones para almacenar copias de seguridad incluyen la red doméstica, una ubicación secundaria o la nube.
+
+### 3.2.4 ¿Realmente se han ido?
+
+Cuando se eliminan archivos, como arrastrarlos a la papelera de reciclaje y vaciarla, es posible que aún se puedan recuperar. Es importante comprender que eliminar archivos de esta manera solo los vuelve inaccesibles desde el sistema operativo, pero no se eliminan permanentemente.
+
+### 3.2.5 ¿Cómo se eliminan los datos de forma permanente?
+
+Para eliminar los datos de forma permanente, es necesario sobrescribirlos con información aleatoria utilizando herramientas específicas diseñadas para este propósito. Algunos programas recomendados son SDelete de Microsoft, Shred para Linux y Secure Empty Trash para Mac OS X. La única forma de garantizar que los datos no sean recuperables es destruir físicamente el disco duro o el dispositivo de almacenamiento.
+
+También es importante recordar eliminar cualquier copia de seguridad en la nube para asegurarse de que los datos no sean accesibles.
+
+## 3.3 ¿Aquién le pertenecen sus datos?
+
+### 3.3.1 Términos del servicio: Un contrato legalmente vinculante que rige las reglas de la relación entre usted, el proveedor del servicio y otras personas que utilizan el servicio.
+
+### 3.3.2 Comprender los términos: Los Términos de servicio incluyen secciones que abarcan los derechos y responsabilidades del usuario, las exenciones de responsabilidad y los términos de modificación de la cuenta. La política de seguridad describe las medidas que la empresa toma para proteger los datos obtenidos de usted.
+
+### 3.3.3 ¿Qué está aceptando?: Al aceptar los Términos de servicio, está aceptando las reglas y condiciones establecidas en el contrato.
+
+### 3.3.4 Política de uso de datos: La afirmación indica que usted otorga una licencia a la empresa para utilizar su contenido de acuerdo con su configuración de privacidad y aplicación, pero usted sigue siendo propietario de su contenido.
+
+### 3.3.5 Configuración de privacidad: Si no estableció la configuración de privacidad antes de aceptar los términos, se aplicará la configuración predeterminada, lo que puede permitir que cualquier persona vea información sobre usted y acceda a su perfil.
+
+### 3.3.6 Antes de registrarse: Antes de suscribirse a un servicio en línea, debe tener en cuenta factores como leer el acuerdo de los términos de servicio, conocer sus derechos en relación con sus datos, solicitar una copia de sus datos, comprender qué puede hacer el proveedor con los datos que carga y qué sucede con sus datos cuando cierra su cuenta.
+
+### 3.3.7 Proteja sus datos: Para protegerse al celebrar un acuerdo con un proveedor de servicios en línea, debe tomar medidas adecuadas como leer y comprender los términos de servicio, establecer configuraciones de privacidad adecuadas, ser consciente de sus derechos en relación con sus datos y tomar medidas de seguridad para salvaguardar su cuenta y datos personales.
+
+
+## 3.4 Protección de la privacidad en línea
+
+### 3.4.1 Autenticación en Dos Factores: La autenticación en dos factores agrega una capa adicional de seguridad a los inicios de sesión en línea mediante la verificación de identidad a través de un segundo token, que puede ser un objeto físico, un escaneo biométrico o un código de verificación enviado por SMS o correo electrónico.
+
+### 3.4.2 Autorización abierta: OAuth es un protocolo que permite el acceso a aplicaciones de terceros sin exponer las contraseñas de los usuarios, lo que facilita el inicio de sesión y la integración con otras plataformas.
+
+### 3.4.3 Social Sharing (compartir en redes sociales): Al compartir contenido en redes sociales, es importante seleccionar cuidadosamente la información que se desea compartir, como el nombre e información de contacto del gerente, nombre de la organización, números de teléfono, direcciones de correo electrónico y foto de perfil.
+
+### 3.4.4 No se deje engañar: Se advierte sobre los riesgos de los correos electrónicos falsificados y se destaca la importancia de ser consciente de posibles violaciones de datos y proteger la reputación personal.
+
+### 3.4.5 Privacidad de correo electrónico y navegadores web: Se menciona que se puede minimizar la exposición de datos personales habilitando el modo de navegación privada en los navegadores web populares, como InPrivate en Internet Explorer, Incognito en Google Chrome, Pestaña privada o ventana privada en Mozilla Firefox, y Navegación privada en Safari.
+
