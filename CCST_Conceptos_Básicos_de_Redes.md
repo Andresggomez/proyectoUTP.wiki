@@ -114,3 +114,28 @@ El rendimiento de una red puede verse afectado incluso por un segmento con un an
 * Cuando un host inicia la comunicación, utiliza la dirección del host de destino para especificar a dónde se debe enviar el mensaje.
 
 ## 2.3 Opciones de Conectividad al ISP
+
+### 2.3.1 Servicios del ISP:
+
+Un ISP actúa como el enlace entre la red doméstica y la Internet.
+Puede ser un proveedor de cable local, un proveedor de telefonía fija, una red celular o un proveedor independiente que alquila ancho de banda.
+Los ISP también ofrecen servicios adicionales como cuentas de correo electrónico, almacenamiento en red, hosting de sitios web y servicios de copia de respaldo o seguridad.
+
+### 2.3.2 Conexiones de ISP:
+
+La interconexión de los ISP forma una red compleja de cables de fibra óptica, conmutadores y enrutadores.
+Para los usuarios domésticos, la conexión al ISP suele ser a través de un enrutador.
+El enrutador proporciona seguridad y conectividad para hosts cableados e inalámbricos.
+
+### 2.3.3 Conexiones de Cable y DSL:
+
+Las conexiones comunes para usuarios domésticos incluyen el servicio de cable y DSL.
+El servicio de cable utiliza el mismo cable coaxial que la señal de televisión por cable.
+El DSL utiliza la Línea de Suscriptor Digital a través de una línea telefónica.
+
+### 2.3.4 Opciones de Conectividad Adicionales (incompleto):
+
+Otras opciones de conexión incluyen redes celulares, satélites y teléfonos de marcación.
+En áreas metropolitanas, se utilizan cables de fibra óptica para ofrecer velocidades de ancho de banda más altas.
+
+
