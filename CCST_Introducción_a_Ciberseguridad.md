@@ -80,7 +80,7 @@ En resumen, se enfatiza la importancia de tomar medidas adecuadas para protegers
 
 ## 1.3 ¿Qué fue tomado?
 
-## 1.3.1 Escenario 1:
+###· 1.3.1 Escenario 1:
 En este escenario, se menciona que las brechas de seguridad son comunes y los atacantes buscan formas de infiltrarse en las organizaciones. El titular de noticias de seguridad menciona una violación masiva de datos en una cadena hotelera. Los piratas informáticos obtuvieron acceso a la base de datos de clientes utilizando los datos de inicio de sesión de un empleado. No se cree que los hackers hayan accedido a contraseñas de cuentas o información financiera. Se alienta a los huéspedes a verificar si se vieron afectados por la violación consultando el portal web de la cadena hotelera.
 
 ### 1.3.2 ¿Qué ocurrió?:
@@ -311,30 +311,43 @@ También es importante recordar eliminar cualquier copia de seguridad en la nube
 
 ## 3.3 ¿Aquién le pertenecen sus datos?
 
-### 3.3.1 Términos del servicio: Un contrato legalmente vinculante que rige las reglas de la relación entre usted, el proveedor del servicio y otras personas que utilizan el servicio.
+### 3.3.1 Términos del servicio
+Un contrato legalmente vinculante que rige las reglas de la relación entre usted, el proveedor del servicio y otras personas que utilizan el servicio.
 
-### 3.3.2 Comprender los términos: Los Términos de servicio incluyen secciones que abarcan los derechos y responsabilidades del usuario, las exenciones de responsabilidad y los términos de modificación de la cuenta. La política de seguridad describe las medidas que la empresa toma para proteger los datos obtenidos de usted.
+### 3.3.2 Comprender los términos
+Los Términos de servicio incluyen secciones que abarcan los derechos y responsabilidades del usuario, las exenciones de responsabilidad y los términos de modificación de la cuenta. La política de seguridad describe las medidas que la empresa toma para proteger los datos obtenidos de usted.
 
-### 3.3.3 ¿Qué está aceptando?: Al aceptar los Términos de servicio, está aceptando las reglas y condiciones establecidas en el contrato.
+### 3.3.3 ¿Qué está aceptando?
+Al aceptar los Términos de servicio, está aceptando las reglas y condiciones establecidas en el contrato.
 
-### 3.3.4 Política de uso de datos: La afirmación indica que usted otorga una licencia a la empresa para utilizar su contenido de acuerdo con su configuración de privacidad y aplicación, pero usted sigue siendo propietario de su contenido.
+### 3.3.4 Política de uso de datos
+La afirmación indica que usted otorga una licencia a la empresa para utilizar su contenido de acuerdo con su configuración de privacidad y aplicación, pero usted sigue siendo propietario de su contenido.
 
-### 3.3.5 Configuración de privacidad: Si no estableció la configuración de privacidad antes de aceptar los términos, se aplicará la configuración predeterminada, lo que puede permitir que cualquier persona vea información sobre usted y acceda a su perfil.
+### 3.3.5 Configuración de privacidad
+Si no estableció la configuración de privacidad antes de aceptar los términos, se aplicará la configuración predeterminada, lo que puede permitir que cualquier persona vea información sobre usted y acceda a su perfil.
 
-### 3.3.6 Antes de registrarse: Antes de suscribirse a un servicio en línea, debe tener en cuenta factores como leer el acuerdo de los términos de servicio, conocer sus derechos en relación con sus datos, solicitar una copia de sus datos, comprender qué puede hacer el proveedor con los datos que carga y qué sucede con sus datos cuando cierra su cuenta.
+### 3.3.6 Antes de registrarse
+Antes de suscribirse a un servicio en línea, debe tener en cuenta factores como leer el acuerdo de los términos de servicio, conocer sus derechos en relación con sus datos, solicitar una copia de sus datos, comprender qué puede hacer el proveedor con los datos que carga y qué sucede con sus datos cuando cierra su cuenta.
 
-### 3.3.7 Proteja sus datos: Para protegerse al celebrar un acuerdo con un proveedor de servicios en línea, debe tomar medidas adecuadas como leer y comprender los términos de servicio, establecer configuraciones de privacidad adecuadas, ser consciente de sus derechos en relación con sus datos y tomar medidas de seguridad para salvaguardar su cuenta y datos personales.
+### 3.3.7 Proteja sus datos
+Para protegerse al celebrar un acuerdo con un proveedor de servicios en línea, debe tomar medidas adecuadas como leer y comprender los términos de servicio, establecer configuraciones de privacidad adecuadas, ser consciente de sus derechos en relación con sus datos y tomar medidas de seguridad para salvaguardar su cuenta y datos personales.
 
 
 ## 3.4 Protección de la privacidad en línea
 
-### 3.4.1 Autenticación en Dos Factores: La autenticación en dos factores agrega una capa adicional de seguridad a los inicios de sesión en línea mediante la verificación de identidad a través de un segundo token, que puede ser un objeto físico, un escaneo biométrico o un código de verificación enviado por SMS o correo electrónico.
+### 3.4.1 Autenticación en Dos Factores
+La autenticación en dos factores agrega una capa adicional de seguridad a los inicios de sesión en línea mediante la verificación de identidad a través de un segundo token, que puede ser un objeto físico, un escaneo biométrico o un código de verificación enviado por SMS o correo electrónico.
 
-### 3.4.2 Autorización abierta: OAuth es un protocolo que permite el acceso a aplicaciones de terceros sin exponer las contraseñas de los usuarios, lo que facilita el inicio de sesión y la integración con otras plataformas.
+### 3.4.2 Autorización abierta 
+OAuth es un protocolo que permite el acceso a aplicaciones de terceros sin exponer las contraseñas de los usuarios, lo que facilita el inicio de sesión y la integración con otras plataformas.
 
-### 3.4.3 Social Sharing (compartir en redes sociales): Al compartir contenido en redes sociales, es importante seleccionar cuidadosamente la información que se desea compartir, como el nombre e información de contacto del gerente, nombre de la organización, números de teléfono, direcciones de correo electrónico y foto de perfil.
+### 3.4.3 Social Sharing (compartir en redes sociales) 
+Al compartir contenido en redes sociales, es importante seleccionar cuidadosamente la información que se desea compartir, como el nombre e información de contacto del gerente, nombre de la organización, números de teléfono, direcciones de correo electrónico y foto de perfil.
 
-### 3.4.4 No se deje engañar: Se advierte sobre los riesgos de los correos electrónicos falsificados y se destaca la importancia de ser consciente de posibles violaciones de datos y proteger la reputación personal.
+### 3.4.4 No se deje engañar
+Se advierte sobre los riesgos de los correos electrónicos falsificados y se destaca la importancia de ser consciente de posibles violaciones de datos y proteger la reputación personal.
 
-### 3.4.5 Privacidad de correo electrónico y navegadores web: Se menciona que se puede minimizar la exposición de datos personales habilitando el modo de navegación privada en los navegadores web populares, como InPrivate en Internet Explorer, Incognito en Google Chrome, Pestaña privada o ventana privada en Mozilla Firefox, y Navegación privada en Safari.
+### 3.4.5 Privacidad de correo electrónico y navegadores web
+Se menciona que se puede minimizar la exposición de datos personales habilitando el modo de navegación privada en los navegadores web populares, como InPrivate en Internet Explorer, Incognito en Google Chrome, Pestaña privada o ventana privada en Mozilla Firefox, y Navegación privada en Safari.
 
+## Módulo 4: Protegiendo a la organización 
