@@ -7,7 +7,7 @@ Esta carrera profesional en ciberseguridad lo prepara para la certificación de 
 ### **CURSOS** : 
 1. **[Introducción a Ciberseguridad](https://github.com/Andresggomez/proyectoUTP/wiki/CCST_Introducci%C3%B3n_a_Ciberseguridad):** Explore el apasionante campo de la ciberseguridad y por qué la ciberseguridad es una carrera preparada para el futuro.
 
-2. **[Conceptos Básicos de Redes](https://github.com/Andresggomez/proyectoUTP/wiki/CCST_Conceptos Básicos de Redes):** Comience a aprender los conceptos básicos de redes de computadoras y descubra cómo funcionan las redes.
+2. **[Conceptos Básicos de Redes](https://github.com/Andresggomez/proyectoUTP/wiki/CCST_Conceptos_Básicos_de_Redes):** Comience a aprender los conceptos básicos de redes de computadoras y descubra cómo funcionan las redes.
 
 3. **[Dispositivos de Red y Configuración Inicial]():** Continúe aprendiendo lo esencial sobre redes y desarrolle sus habilidades básicas.
 
