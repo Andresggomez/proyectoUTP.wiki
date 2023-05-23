@@ -351,3 +351,179 @@ Se advierte sobre los riesgos de los correos electrónicos falsificados y se des
 Se menciona que se puede minimizar la exposición de datos personales habilitando el modo de navegación privada en los navegadores web populares, como InPrivate en Internet Explorer, Incognito en Google Chrome, Pestaña privada o ventana privada en Mozilla Firefox, y Navegación privada en Safari.
 
 ## Módulo 4: Protegiendo a la organización 
+
+En esta sección se presenta una descripción de los dispositivos y tecnologías utilizados en ciberseguridad. Estos dispositivos y tecnologías son fundamentales para proteger las redes y sistemas de una organización contra amenazas y ataques maliciosos. A continuación, se proporciona un resumen de los puntos clave de cada subsección:
+
+### 4.1.1 Dispositivos de seguridad:
+
+* **Routers:** Proporcionan capacidades básicas de filtrado de tráfico y se utilizan para interconectar diferentes segmentos de red.
+Cortafuegos 
+* **Firewalls:** Analizan el tráfico de red y bloquean comportamientos maliciosos, aplicando políticas de seguridad sofisticadas.
+Sistemas de prevención de intrusiones 
+* **IPS:** Utilizan firmas de tráfico para bloquear ataques maliciosos.
+Redes privadas virtuales 
+* **VPN:** Permiten a los empleados remotos acceder de forma segura a la red de la organización a través de un túnel cifrado.
+Antimalware o antivirus: Identifican y bloquean la ejecución de código malicioso mediante firmas o análisis de comportamiento de las aplicaciones.
+
+Otros dispositivos de seguridad: Incluyen dispositivos de seguridad web y de correo electrónico, dispositivos de descifrado, servidores de control de acceso de clientes y sistemas de gestión de seguridad.
+
+### 4.1.2 ¿Cuál es?:
+
+* ISR 4000 de Cisco: Router.
+* Serie Firepower 4100 de Cisco: Firewall.
+* AnyConnect Secure Mobility Client de Cisco: VPN.
+* AMP de Cisco: Protección contra malware.
+
+### 4.1.3 Cortafuegos (firewalls):
+Se presentan diferentes tipos de cortafuegos, como los de la capa de red, transporte, aplicación, capa sensible al contexto, servidor proxy, firewall basado en el host y cortafuegos de traducción de direcciones de red (NAT).
+
+### 4.1.4 ¿Cuál?:
+
+* Una pequeña red de área local interna con computadoras requiere acceso a Internet mediante una sola conexión a Internet: **Firewall NAT**.
+
+* De forma predeterminada, Windows intenta bloquear el acceso a las aplicaciones que se ejecutan en equipos con Windows desde otros equipos de la red: **Firewall basado en el host.**
+
+* A los empleados que usan computadoras en la red no se les permite el acceso a URL específicas, como sitios de juegos de apuestas: **Servidor proxy.**
+
+### 4.1.5 Análisis de puertos:
+El escaneo de puertos es un proceso de comprobación de una computadora, un servidor u otro host de red para conocer los puertos abiertos. Puede usarse maliciosamente como una herramienta de reconocimiento para identificar el sistema operativo y los servicios que se ejecutan en una computadora o host, o un administrador de red puede usarlo de manera inofensiva para verificar las políticas de seguridad de la red.
+
+### 4.1.6 ¿Qué significa?:
+Se describe el significado de un resultado de escaneo de puertos "abierto" y cómo puede implicar que un servicio en la red puede ser accedido por otros dispositivos y potencialmente explotado si contiene vulnerabilidades.
+
+### 4.1.7 Sistemas de detección y prevención de intrusiones:
+Se presentan los **sistemas de detección de intrusiones** (IDS) y los **sistemas de prevención de intrusiones** (IPS) como medidas de seguridad para detectar y prevenir actividades maliciosas en una red.
+
+* **IDS**: Su función principal es escanear los datos de la red en busca de tráfico malicioso mediante el análisis de reglas o firmas de ataques almacenadas en una base de datos. Cuando se encuentra una coincidencia con un patrón malicioso, el IDS registra la detección y genera una alerta para que un administrador de red tome acciones apropiadas. Sin embargo, el IDS no realiza acciones para prevenir o detener los ataques; su objetivo principal es detectar, registrar y generar informes sobre posibles intrusiones. Para evitar retrasos en la red debido al análisis realizado por el IDS (latencia), generalmente se coloca fuera de línea, separado del tráfico de red normal. Esto se logra mediante la copia o duplicación de los datos utilizando un switch, que luego se envían al IDS para su detección sin afectar directamente la red en funcionamiento.
+
+* **IPS**: Un Sistema de Prevención de Intrusiones (IPS) tiene la capacidad de bloquear o negar el tráfico de acuerdo con reglas predefinidas o mediante la detección de firmas maliciosas. Snort es uno de los IPS/IDS más reconocidos, y su versión comercial es Sourcefire, desarrollada por Cisco.
+
+### 4.1.8 Detección en tiempo real:
+Hoy en día, muchas organizaciones tienen dificultades para detectar ataques de forma inmediata, a menudo descubriéndolos días o meses después de ocurridos. La detección en tiempo real de ataques requiere un análisis activo mediante el uso de firewalls y dispositivos de red IDS/IPS. También es importante utilizar sistemas de detección de malware de próxima generación, tanto en servidores como en clientes, que estén conectados a centros de amenazas globales en línea. Estos sistemas deben ser capaces de detectar anomalías de red mediante el análisis del comportamiento.
+
+DDoS (Ataque de Denegación de Servicio Distribuido) es una de las mayores amenazas que requiere detección y respuesta en tiempo real. Para muchas organizaciones, los ataques DDoS paralizan los servidores y la disponibilidad de la red. Estos ataques son difíciles de defender debido a que se originan en cientos o miles de hosts zombis y pueden parecer tráfico legítimo.
+
+### 4.1.9 Protección contra software malicioso:
+Para defenderse de ataques de día cero y amenazas avanzadas persistentes (APT), se recomienda utilizar soluciones avanzadas de detección de malware a nivel empresarial, como la Red de amenazas de protección contra malware avanzada (AMP) de Cisco. Esta solución, que puede implementarse en servidores o dispositivos de seguridad de red, analiza millones de archivos y los compara con otros artefactos de malware para detectar comportamientos que puedan indicar una APT. Proporciona una visión global de los ataques de malware, campañas y su distribución.
+
+### 4.1.10 Mejores prácticas de seguridad:
+Existen diversas prácticas recomendadas para garantizar la seguridad de las organizaciones. 
+
+Algunas de ellas incluyen: 
+
+Práctica | Descripción
+-- | --
+Realizar evaluaciones de riesgos | Evaluar y analizar los riesgos potenciales que pueden afectar la seguridad de la organización, identificando las amenazas y vulnerabilidades existentes.
+Establecer políticas de seguridad | Definir y establecer políticas claras y específicas que guíen las acciones y comportamientos relacionados con la seguridad de la información en la organización.
+Implementar medidas de seguridad físicas | Aplicar medidas de protección física, como el control de acceso a las instalaciones, el uso de sistemas de seguridad (cámaras, alarmas, etc.), y el resguardo adecuado de los equipos y medios de almacenamiento.
+Adoptar medidas de seguridad en recursos humanos | Establecer procedimientos y políticas de seguridad relacionadas con el personal de la organización, como la asignación de privilegios y accesos según roles, la concientización y capacitación en seguridad, y la gestión de incidentes de seguridad.
+Realizar copias de seguridad y pruebas | Realizar respaldos periódicos de los datos críticos y realizar pruebas de recuperación de datos para garantizar que los procedimientos de respaldo y recuperación sean efectivos y confiables.
+Mantener actualizaciones y parches de seguridad | Mantener actualizados los sistemas operativos, aplicaciones y dispositivos con los últimos parches de seguridad y actualizaciones, para corregir vulnerabilidades conocidas y protegerse de amenazas conocidas.
+Emplear controles de acceso | Establecer mecanismos de control de acceso que limiten el acceso a los sistemas y recursos de información solo a usuarios autorizados, utilizando contraseñas seguras, autenticación de dos factores, cifrado, entre otros.
+Realizar pruebas regulares de respuesta a incidentes | Simular y evaluar la respuesta de la organización ante posibles incidentes de seguridad, identificando áreas de mejora y ajustando los planes de respuesta en consecuencia.
+Implementar herramientas de administración y monitoreo de redes | Utilizar soluciones de administración y monitoreo de redes para detectar y prevenir actividades maliciosas, supervisar el tráfico de red, identificar patrones de comportamiento sospechosos y tomar acciones correctivas.
+Utilizar dispositivos de seguridad de red | Implementar dispositivos de seguridad de red, como firewalls, sistemas de detección de intrusiones (IDS) y sistemas de prevención de intrusiones (IPS), para proteger la infraestructura de red y filtrar el tráfico no deseado.
+Implementar soluciones integrales de seguridad para endpoints | Utilizar soluciones de seguridad para los dispositivos finales (endpoints), como antivirus, antimalware, cortafuegos personales y sistemas de prevención de pérdida de datos (DLP), para protegerlos de amenazas y garantizar la seguridad de la información.
+Educar a los usuarios y cifrar datos | Brindar capacitación y concientización en seguridad de la información a todos los usuarios de la organización, promoviendo buenas prácticas de seguridad y fomentando el uso de técnicas de cifrado para proteger los datos confidenciales y sensibles.
+
+
+## 4.2 Comportamiento a seguir en la ciberseguridad
+
+### 4.2.1 Seguridad basada en el comportamiento:
+
+La seguridad basada en el comportamiento implica capturar y analizar el flujo de comunicación para detectar cambios en los patrones normales de comportamiento que puedan indicar un ataque.
+Herramientas como **Honeypots:** La función principal de un honeypot es recolectar información sobre las técnicas, tácticas y herramientas utilizadas por los atacantes. Al atraer a los atacantes, los administradores de seguridad pueden observar y analizar sus acciones para entender mejor las amenazas y fortalecer las medidas de seguridad.
+
+La arquitectura de solución Cisco Cyber Threat Defense son utilizadas para detectar amenazas basadas en el comportamiento.
+
+### 4.2.2 NetFlow:
+
+NetFlow es una tecnología utilizada para recopilar información sobre el flujo de datos en una red, incluyendo quiénes están en la red, qué dispositivos se están utilizando y cuándo y cómo se accede a la red.
+Los dispositivos equipados con NetFlow proporcionan datos sobre el tráfico de red, que se envían a los recopiladores de NetFlow para su análisis.
+
+### 4.2.3 Pruebas de Penetración:
+
+Las pruebas de penetración son evaluaciones que buscan identificar vulnerabilidades en sistemas, redes u organizaciones.
+Las pruebas de penetración se realizan en cinco pasos: 
+
+1.** Planificación:** En esta etapa, se establece el alcance de la prueba, se determinan los objetivos, se definen los sistemas o redes a evaluar y se acuerda el marco de tiempo para realizar las pruebas. También se deben obtener los permisos y autorizaciones necesarias antes de iniciar la evaluación.
+
+2.** Escaneo:** En esta fase, se utilizan herramientas y técnicas para recopilar información sobre el objetivo de la prueba, como identificar los sistemas en la red, los servicios y puertos abiertos, las vulnerabilidades conocidas, entre otros. El escaneo puede incluir exploraciones de puertos, exploración de vulnerabilidades y búsqueda de información sobre los objetivos.
+
+3.** Obtención de acceso:** Una vez identificadas las posibles vulnerabilidades, se intenta explotarlas para obtener acceso no autorizado a los sistemas o redes evaluados. Esto puede incluir intentos de robo de contraseñas, explotación de fallos de seguridad, inyección de código malicioso u otras técnicas para ganar acceso privilegiado.
+
+4. **Mantenimiento del acceso:** Una vez que se ha obtenido acceso a los sistemas, se busca mantener ese acceso de manera encubierta y persistente. Esto implica el uso de técnicas de ocultamiento, creación de puertas traseras o instalación de malware que permita al evaluador mantener el control de los sistemas comprometidos.
+
+5. **Análisis y reportes:** En esta etapa final, se recopilan los datos obtenidos durante la prueba, se analizan los resultados y se prepara un informe detallado que incluye las vulnerabilidades encontradas, las técnicas utilizadas, las recomendaciones de mitigación y las posibles soluciones. Este informe es fundamental para que los responsables de la seguridad tomen las medidas adecuadas para corregir las vulnerabilidades identificadas.
+
+### 4.2.4 Su turno:
+
+En la prueba de lápiz interna, se deben seguir los siguientes pasos en orden: huella en la red, identificación de vulnerabilidades, aprovechamiento de vulnerabilidades, recopilación de información sin ser detectado y reporte de hallazgos al equipo.
+
+### 4.2.5 Reducción del impacto:
+
+Las organizaciones deben estar preparadas para contener el daño en caso de una violación de seguridad.
+Algunas medidas a tomar incluyen comunicar el problema, ser sincero y responsable, encontrar la causa, aplicar lecciones aprendidas y educar a los empleados, socios y clientes sobre la prevención de futuras infracciones.
+
+### 4.2.6 ¿Qué es la gestión de riesgos?:
+
+La gestión de riesgos es el proceso de identificar y evaluar continuamente los riesgos con el objetivo de reducir su impacto.
+Se deben identificar las amenazas, determinar su gravedad, desarrollar un plan de acción y revisar continuamente los riesgos reducidos.
+Recuerda que este resumen no incluye todos los detalles del texto original y se centra en los puntos principales de cada sección.
+
+## 4.3 Enfoque de Cisco para la ciberseguridad
+
+### 4.3.1 CSIRT de Cisco
+Cisco cuenta con un Equipo de respuesta a incidentes de seguridad informática (CSIRT) que ofrece evaluación proactiva de amenazas, planificación de mitigación y análisis de tendencias de incidentes. Colabora con otras organizaciones para mantenerse actualizado sobre los nuevos desarrollos en ciberseguridad.
+
+### 4.3.2 Libro de estrategias de seguridad 
+Se menciona la importancia de tener un libro de estrategias de seguridad que contenga información sobre la identificación de riesgos, aplicación de salvaguardias, plan de respuesta a incidentes y medidas de seguridad posteriores a una brecha de seguridad.
+
+4.3.3 Herramientas para la prevención y detección de incidentes
+Se presentan dos herramientas utilizadas en ciberseguridad, como el sistema de gestión de eventos y seguridad de información (SIEM) que recopila y analiza datos para detectar ataques, y el sistema de prevención de pérdida de datos (DLP) que evita el robo o fuga de datos confidenciales.
+
+* **DLP**: Un  **sistema de prevención de pérdida de datos** está diseñado para evitar que los datos confidenciales se roben o escapen de una red. Supervisa y protege los datos en tres estados diferentes: datos en uso (datos a los que acceden un usuario), datos en movimiento (datos que viajan a través de la red) y datos en reposo (datos almacenados en una red o dispositivo informático) .
+
+* **SIEM**: Un **sistema de gestión de eventos y seguridad de información** recopila y analiza alertas de seguridad, registros y otros datos históricos y en tiempo real de los dispositivos de seguridad en la red para facilitar la detección temprana de ataques cibernéticos.
+
+
+### 4.3.4 ISE y TrustSec de Cisco
+Se menciona el uso de Cisco Identity Services Engine (ISE) y TrustSec para controlar el acceso de los usuarios a los recursos de red mediante la creación de políticas de control de acceso basadas en roles.
+
+### 4.3.5 Predicar con el ejemplo
+Esta subsección no proporciona un resumen, sino que plantea una actividad de emparejamiento de descripciones con términos de ciberseguridad, como IPS, DLP, SIEM e IDS.
+
+## Módulo 5.1 Cuestiones legales y éticas
+
+### 5.1.1 Cuestiones legales en ciberseguridad
+Los profesionales de la ciberseguridad deben operar dentro de los límites de la ley y utilizar sus habilidades de manera ética. Aunque pueden tener las habilidades para realizar acciones ilegales, es importante actuar dentro de la legalidad y utilizar sus habilidades para proteger y defender sistemas y redes.
+
+### 5.1.2 Cuestiones éticas en ciberseguridad
+En el campo de la ciberseguridad, también es importante considerar cuestiones éticas. En un escenario donde se descubre una filtración de datos causada por un colega, es fundamental tomar decisiones éticas. Se deben considerar aspectos como la legalidad, la política de la organización, los intereses de la empresa, el impacto en la reputación y si la acción sería aceptable para todos los empleados de la organización.
+
+### 5.1.3 ¿Cómo respondiste?
+Se destaca la importancia de responder afirmativamente a preguntas relacionadas con la legalidad, la política de la organización, los intereses de la empresa y la reputación. Si alguna de estas respuestas es negativa, se debe reconsiderar la acción y buscar asesoramiento de superiores o profesionales legales y de recursos humanos.
+
+### 5.1.4 Cuestiones éticas corporativas
+Muchas organizaciones, incluyendo Cisco, tienen códigos de ética y conducta empresarial para guiar el comportamiento de los empleados. Estos códigos promueven la toma de decisiones éticas y proporcionan pautas para resolver problemas éticos que puedan surgir en el entorno corporativo.
+
+## 5.2 Educación y carreras
+
+### 5.2.1 Conviértase en un gurú de la ciberseguridad
+En el campo de la ciberseguridad, hay una amplia variedad de trabajos disponibles. Incluso si está en las etapas iniciales de su carrera, es recomendable explorar motores de búsqueda de empleo y plataformas profesionales para tener una idea de las oportunidades laborales en todo el mundo.
+
+### 5.2.2 Certificaciones profesionales
+
+* Obtener certificaciones en ciberseguridad puede ser beneficioso para verificar sus habilidades y conocimientos, así como para impulsar su carrera. Algunas certificaciones comunes incluyen conceptos básicos de seguridad:
+* Microsoft Technology Associate (MTA)
+* Asociado certificado en ciberseguridad de Palo Alto Networks
+* Certificado de fundamentos de ciberseguridad ISACA CSX
+* CompTIA Security
+* Council Certified Ethical Hacker (CEH)
+* Profesional certificado en seguridad de los sistemas informáticos (CISSP)
+* Cisco Certified CyberOps Associate
+
+Las certificaciones pueden requerir habilidades especializadas y son una forma de destacarse en el campo de la ciberseguridad.
+
+### 5.2.3 Trayectorias profesionales en ciberseguridad
+La herramienta CyberSeek proporciona información detallada sobre la oferta y la demanda en el mercado laboral de ciberseguridad. Puedes explorar una trayectoria profesional interactiva que muestra una variedad de trabajos en ciberseguridad, incluyendo detalles sobre salarios, credenciales y conjuntos de habilidades asociados con cada puesto.
