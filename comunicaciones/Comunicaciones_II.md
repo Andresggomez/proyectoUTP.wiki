@@ -74,7 +74,7 @@ Los ingenieros de sistemas deben tener conocimiento sobre modelos de comunicaci�
 - [x] 12.9.2 Configuración de direcciones IPv6 en dispositivos de red
 - [x] 15.4.8 Observar la resolución de nombres DNS
 - [ ] 16.2.6 Investigación de amenazas de seguridad de red
-- [ ] 16.4.7 Configurar dispositivos de red con SSH
+- [x] 16.4.7 Configurar dispositivos de red con SSH
 - [x] 17.8.1 Diseñar y construir una red de empresa pequeña
 ***
 
