@@ -1,10 +1,7 @@
-# PRACTICAS EMPRESARIALES APOSTAR S.A
+# PRACTICAS EMPRESARIALES APOSTAR S.A | Áreas de investigación, cursos y certificaciones
 
 
-### Actividades, tareas y cursos realizados durante la practica universitaria en centro de trabajo [Apostar S.A](https://www.apostar.com.co/inicio)
-***
-
-## Áreas de investigación, cursos y certificaciones.
+## Actividades, tareas y cursos realizados durante la practica universitaria en centro de trabajo [Apostar S.A](https://www.apostar.com.co/inicio)
 
 ## VoIP Asterisk v16 FreePBX v15 Dinstar DWG2000E
 
