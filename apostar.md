@@ -6,6 +6,12 @@
 
 ## Áreas de investigación, cursos y certificaciones.
 
+## VoIP Asterisk v16 FreePBX v15 Dinstar DWG2000E
+
+* [Guía de configuración de servidor y dispositivos](https://github.com/Andresggomez/proyectoUTP/wiki/voip)
+
+***
+
 ## Ciberseguridad
 
 * [CCST Analista Junior en Ciberseguridad](https://github.com/Andresggomez/proyectoUTP/wiki/CCST). Ver toda la documentación sobre cada Curso en de Cisco [Aquí](https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL)
